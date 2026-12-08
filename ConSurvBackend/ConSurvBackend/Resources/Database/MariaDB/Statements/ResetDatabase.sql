@@ -1,2 +1,0 @@
-DROP DATABASE ConSurvDatabase;
-CREATE DATABASE ConSurvDatabase;

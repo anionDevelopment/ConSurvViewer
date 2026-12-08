@@ -1,1 +1,1 @@
-ConSurv
+ConSurvViewer

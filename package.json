@@ -1,10 +1,7 @@
 {
-  "name": "ConSurv",
+  "name": "ConSurvViewer",
   "scripts": {
     "prepare": "husky"
   },
-  "version": "3.0.41",
-  "dependencies": {
-    "@angular/cli": "21.2.4"
-  }
+  "version": "3.0.41"
 }
