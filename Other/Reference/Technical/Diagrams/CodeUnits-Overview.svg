@@ -1,57 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" data-diagram-type="DESCRIPTION" style="width:735px;height:403px;background:#FFFFFF;" width="735px" height="403px" viewBox="0 0 735 403" zoomAndPan="magnify" preserveAspectRatio="none" contentStyleType="text/css">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" data-diagram-type="DESCRIPTION" style="width:344px;height:190px;background:#FFFFFF;" width="344px" height="190px" viewBox="0 0 344 190" zoomAndPan="magnify" preserveAspectRatio="none" contentStyleType="text/css">
   <defs />
   <g font-family="sans-serif" lengthAdjust="spacing">
     <g class="title" data-source-line="2">
-      <text x="278.255" y="22.995" fill="#000" font-size="14" textLength="171.965" font-weight="700" font-family="'DejaVu Sans'">CodeUnits of ConSurv</text>
+      <text x="55.345" y="22.995" fill="#000" font-size="14" textLength="226.427" font-weight="700" font-family="'DejaVu Sans'">CodeUnits of ConSurvViewer</text>
     </g>
-    <g class="entity" data-qualified-name="ConSurvBackend" id="ent0001" data-source-line="4">
-      <rect x="84.52" y="256.887" width="159.376" height="46.297" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5" />
-      <rect x="223.896" y="261.887" width="15" height="10" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <rect x="221.896" y="263.887" width="4" height="2" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <rect x="221.896" y="267.887" width="4" height="2" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <text x="99.52" y="289.882" fill="#000" font-size="14" textLength="119.376" font-family="'DejaVu Sans'">ConSurvBackend</text>
+    <g class="entity" data-qualified-name="ConSurvViewer" id="ent0001" data-source-line="4">
+      <rect x="94.1" y="44.297" width="146.914" height="46.297" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5" />
+      <rect x="221.014" y="49.297" width="15" height="10" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
+      <rect x="219.014" y="51.297" width="4" height="2" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
+      <rect x="219.014" y="55.297" width="4" height="2" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
+      <text x="109.1" y="77.292" fill="#000" font-size="14" textLength="106.914" font-family="'DejaVu Sans'">ConSurvViewer</text>
     </g>
-    <g class="entity" data-qualified-name="ConSurvBackendNote" id="ent0002" data-source-line="6">
-      <path d="M6,363.187 L6,388.32 A0,0 0 0 0 6,388.32 L322.42,388.32 A0,0 0 0 0 322.42,388.32 L322.42,373.187 L312.42,363.187 L168.21,363.187 L164.21,303.247 L160.21,363.187 L6,363.187 A0,0 0 0 0 6,363.187" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD" />
-      <path d="M312.42,363.187 L312.42,373.187 L322.42,373.187 L312.42,363.187" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD" />
-      <text x="12" y="380.254" fill="#000" font-size="13" textLength="295.42" font-family="'DejaVu Sans'">ConSurvBackend is the backend for ConSurv.</text>
-    </g>
-    <g class="entity" data-qualified-name="ConSurvFrontend" id="ent0004" data-source-line="10">
-      <rect x="217.15" y="150.587" width="162.124" height="46.297" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5" />
-      <rect x="359.274" y="155.587" width="15" height="10" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <rect x="357.274" y="157.587" width="4" height="2" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <rect x="357.274" y="161.587" width="4" height="2" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <text x="232.15" y="183.582" fill="#000" font-size="14" textLength="122.124" font-family="'DejaVu Sans'">ConSurvFrontend</text>
-    </g>
-    <g class="entity" data-qualified-name="ConSurvFrontendNote" id="ent0005" data-source-line="12">
-      <path d="M278.84,267.467 L278.84,292.6 A0,0 0 0 0 278.84,292.6 L595.577,292.6 A0,0 0 0 0 595.577,292.6 L595.577,277.467 L585.577,267.467 L425.35,267.467 L328.37,197.367 L417.35,267.467 L278.84,267.467 A0,0 0 0 0 278.84,267.467" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD" />
-      <path d="M585.577,267.467 L585.577,277.467 L595.577,277.467 L585.577,267.467" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD" />
-      <text x="284.84" y="284.534" fill="#000" font-size="13" textLength="295.737" font-family="'DejaVu Sans'">ConSurvBackend is the frontend for ConSurv.</text>
-    </g>
-    <g class="entity" data-qualified-name="ConSurv" id="ent0007" data-source-line="16">
-      <rect x="248.7" y="44.297" width="99.015" height="46.297" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5" />
-      <rect x="327.715" y="49.297" width="15" height="10" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <rect x="325.715" y="51.297" width="4" height="2" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <rect x="325.715" y="55.297" width="4" height="2" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" />
-      <text x="263.7" y="77.292" fill="#000" font-size="14" textLength="59.015" font-family="'DejaVu Sans'">ConSurv</text>
-    </g>
-    <g class="entity" data-qualified-name="ConSurvNote" id="ent0008" data-source-line="18">
-      <path d="M413.95,161.177 L413.95,186.31 A0,0 0 0 0 413.95,186.31 L720.474,186.31 A0,0 0 0 0 720.474,186.31 L720.474,171.177 L710.474,161.177 L540.37,161.177 L348.18,87.817 L532.37,161.177 L413.95,161.177 A0,0 0 0 0 413.95,161.177" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD" />
-      <path d="M710.474,161.177 L710.474,171.177 L720.474,171.177 L710.474,161.177" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD" />
-      <text x="419.95" y="178.244" fill="#000" font-size="13" textLength="285.524" font-family="'DejaVu Sans'">ConSurv is an IP-cam-management-system.</text>
-    </g>
-    <g class="link" data-entity-1="ent0004" data-entity-2="ent0001" id="lnk10" data-source-line="22" data-link-type="dependency">
-      <path d="M269.13,197.367 C246.66,214.867 219.636,235.896 197.176,253.376" style="stroke:#181818;stroke-width:1;" fill="none" id="ConSurvFrontend-to-ConSurvBackend" />
-      <polygon points="193.23,256.447,202.789,254.076,197.176,253.376,197.876,247.763,193.23,256.447" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;" />
-    </g>
-    <g class="link" data-entity-1="ent0007" data-entity-2="ent0001" id="lnk11" data-source-line="23" data-link-type="dependency">
-      <path d="M261.29,90.817 C240.21,105.377 214.93,126.177 199.21,150.587 C177.94,183.627 170.082,224.463 166.802,251.513" style="stroke:#181818;stroke-width:1;" fill="none" id="ConSurv-to-ConSurvBackend" />
-      <polygon points="166.2,256.477,171.254,248.024,166.802,251.513,163.312,247.061,166.2,256.477" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;" />
-    </g>
-    <g class="link" data-entity-1="ent0007" data-entity-2="ent0004" id="lnk12" data-source-line="24" data-link-type="dependency">
-      <path d="M298.21,91.077 C298.21,108.567 298.21,127.667 298.21,145.157" style="stroke:#181818;stroke-width:1;" fill="none" id="ConSurv-to-ConSurvFrontend" />
-      <polygon points="298.21,150.157,302.21,141.157,298.21,145.157,294.21,141.157,298.21,150.157" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;" />
+    <g class="entity" data-qualified-name="ConSurvViewerNote" id="ent0002" data-source-line="6">
+      <path d="M6,150.597 L6,175.73 A0,0 0 0 0 6,175.73 L329.117,175.73 A0,0 0 0 0 329.117,175.73 L329.117,160.597 L319.117,150.597 L171.56,150.597 L167.56,90.657 L163.56,150.597 L6,150.597 A0,0 0 0 0 6,150.597" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD" />
+      <path d="M319.117,150.597 L319.117,160.597 L329.117,160.597 L319.117,150.597" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD" />
+      <text x="12" y="167.664" fill="#000" font-size="13" textLength="302.117" font-family="'DejaVu Sans'">ConSurvViewer is an android-app for ConSurv.</text>
     </g>
   </g>
 </svg>
