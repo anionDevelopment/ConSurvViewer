@@ -1,2 +1,9 @@
 [extend]
 useDefault = true
+
+[[allowlists]]
+description = "Dummy access token used as test data in test_app_state.dart and in generated copies of that file"
+regexTarget = "secret"
+regexes = [
+    '''^consurv_00112233aabbccdd$''',
+]
