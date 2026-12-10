@@ -1,26 +1,122 @@
-import 'package:con_surv_viewer/app_settings.dart';
+import 'package:con_surv_viewer/app_state.dart';
 import 'package:con_surv_viewer/main.dart';
+import 'package:con_surv_viewer/servers/con_surv_server.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
-import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
+
+import 'support/test_app_state.dart';
 
 void main() {
-  testWidgets('opens the settings-page with the theme-switch', (WidgetTester tester) async {
-    // Fakes the platform-side of "shared_preferences", so that AppSettings.load() does not need a real
-    // platform-channel in a test (see lib/app_settings.dart).
-    SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
-    final AppSettings settings = await AppSettings.load();
+  Future<void> openPageInTheHamburgerMenu(WidgetTester tester, String page) async {
+    await tester.tap(find.byTooltip('Open navigation menu'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.descendant(of: find.byType(NavigationDrawer), matching: find.text(page)));
+    await tester.pumpAndSettle();
+  }
 
-    await tester.pumpWidget(ConSurvViewer(settings: settings));
+  testWidgets('the hamburger-menu opens the settings-page with the theme-switch and leads back home', (WidgetTester tester) async {
+    final AppState state = await createTestAppState();
+    await tester.pumpWidget(ConSurvViewer(state: state));
     expect(find.text('ConSurvViewer'), findsOneWidget);
 
-    await tester.tap(find.text('Settings'));
-    await tester.pumpAndSettle();
+    await openPageInTheHamburgerMenu(tester, 'Settings');
 
     expect(find.text('Theme'), findsOneWidget);
     expect(find.text('Follow system'), findsOneWidget);
     expect(find.text('Light'), findsOneWidget);
     expect(find.text('Dark'), findsOneWidget);
+    expect(find.text('Servers'), findsOneWidget);
+
+    await openPageInTheHamburgerMenu(tester, 'Home');
+
+    expect(find.text('Theme'), findsNothing);
+    expect(find.text('No server is configured yet. Add one on the settings-page.'), findsOneWidget);
+  });
+
+  testWidgets('a server is added on the settings-page and shown on the home-page', (WidgetTester tester) async {
+    final AppState state = await createTestAppState(statuses: exampleStatuses);
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await openPageInTheHamburgerMenu(tester, 'Settings');
+
+    await tester.tap(find.text('Add server'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.widgetWithText(TextFormField, 'Name'), 'Home');
+    await tester.enterText(find.widgetWithText(TextFormField, 'Url'), 'https://surveillance.example.com');
+    await tester.enterText(find.widgetWithText(TextFormField, 'Access-token'), 'consurv_0123456789abcdef');
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+
+    final ConSurvServer added = state.servers.servers.single;
+    expect(added.name, 'Home');
+    expect(added.url, 'https://surveillance.example.com');
+    expect(added.accessToken, 'consurv_0123456789abcdef');
+    expect(find.text('Home'), findsOneWidget);
+
+    await openPageInTheHamburgerMenu(tester, 'Home');
+
+    expect(find.text('https://surveillance.example.com'), findsOneWidget);
+  });
+
+  testWidgets('a server is not saved without valid values', (WidgetTester tester) async {
+    final AppState state = await createTestAppState();
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await openPageInTheHamburgerMenu(tester, 'Settings');
+    await tester.tap(find.text('Add server'));
+    await tester.pumpAndSettle();
+
+    await tester.enterText(find.widgetWithText(TextFormField, 'Url'), 'surveillance.example.com');
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('A name is required.'), findsOneWidget);
+    expect(find.text('An url which begins with "https://" or "http://" is required.'), findsOneWidget);
+    expect(find.text('An access-token is required.'), findsOneWidget);
+    expect(state.servers.servers, isEmpty);
+  });
+
+  testWidgets('a server is changed on the settings-page', (WidgetTester tester) async {
+    final AppState state = await createTestAppState(servers: <ConSurvServer>[exampleServers[0]], statuses: exampleStatuses);
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await openPageInTheHamburgerMenu(tester, 'Settings');
+
+    await tester.tap(find.byTooltip('Edit server'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.widgetWithText(TextFormField, 'Name'), 'Main house');
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+
+    expect(state.servers.servers.single, exampleServers[0].copyWith(name: 'Main house'));
+  });
+
+  testWidgets('a server is deleted after the deletion was confirmed', (WidgetTester tester) async {
+    final AppState state = await createTestAppState(servers: <ConSurvServer>[exampleServers[0]], statuses: exampleStatuses);
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await openPageInTheHamburgerMenu(tester, 'Settings');
+
+    await tester.tap(find.byTooltip('Delete server'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Cancel'));
+    await tester.pumpAndSettle();
+    expect(state.servers.servers, hasLength(1));
+
+    await tester.tap(find.byTooltip('Delete server'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Delete'));
+    await tester.pumpAndSettle();
+    expect(state.servers.servers, isEmpty);
+  });
+
+  testWidgets('only an available server opens its server-instance-page', (WidgetTester tester) async {
+    final AppState state = await createTestAppState(servers: exampleServers, statuses: exampleStatuses);
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Office'));
+    await tester.pumpAndSettle();
+    expect(find.text('Office (https://office.example.com) available'), findsNothing);
+
+    await tester.tap(find.text('Home'));
+    await tester.pumpAndSettle();
+    expect(find.text('Home (https://surveillance.example.com) available'), findsOneWidget);
   });
 }

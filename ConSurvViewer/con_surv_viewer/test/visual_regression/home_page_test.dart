@@ -1,24 +1,35 @@
-import 'package:con_surv_viewer/app_settings.dart';
-import 'package:con_surv_viewer/main.dart';
+import 'package:con_surv_viewer/app_state.dart';
+import 'package:con_surv_viewer/home_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
-import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
+import '../support/test_app_state.dart';
 import 'visual_regression.dart';
 
 void main() {
   testWidgets(
     'the home-page looks like its baseline',
     (WidgetTester tester) async {
-      // Fakes the platform-side of "shared_preferences", so that AppSettings.load() does not need a real
-      // platform-channel in a test (see lib/app_settings.dart).
-      SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
-      final AppSettings settings = await AppSettings.load();
+      // One server in every state which the status-indicator can show.
+      final AppState state = await createTestAppState(servers: exampleServers, statuses: exampleStatuses);
       await expectAppToLookLikeBaseline(
         tester,
-        wrapWithApp(HomePage(settings: settings)),
+        wrapWithApp(HomePage(state: state)),
         'home-page',
+        surfaceSize: const Size(1000, 1200),
+      );
+    },
+    tags: visualRegressionTestTag,
+  );
+
+  testWidgets(
+    'the home-page without servers looks like its baseline',
+    (WidgetTester tester) async {
+      final AppState state = await createTestAppState();
+      await expectAppToLookLikeBaseline(
+        tester,
+        wrapWithApp(HomePage(state: state)),
+        'home-page-without-servers',
         surfaceSize: const Size(1000, 1200),
       );
     },

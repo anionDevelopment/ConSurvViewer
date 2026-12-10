@@ -19,6 +19,25 @@ The only code-unit is `ConSurvViewer`, a flutter-app. The flutter-package is loc
 on an android-task-runner, which is why the build needs the environment-variables `Runner_Android_URL`,
 `Runner_Android_Username` and `Runner_Android_Password`.
 
+## Structure of the app
+
+- **`lib/app_state.dart`** holds the state which every page shares: the settings, the configured servers and their
+  status. It is created once in `main.dart` and handed to every page, so that a test can hand over a state with fixed
+  values (see `test/support/test_app_state.dart`).
+- **`lib/app_drawer.dart`** is the hamburger-menu (home-page and settings-page).
+- **`lib/servers`** contains everything about the configured ConSurv-servers:
+  - `ServerRepository` holds the servers and stores them via a `ServerStorage`. On the device that is
+    `DeviceServerStorage`: name and url via `shared_preferences`, the access-token via `flutter_secure_storage`
+    (encrypted with a key of the Android-keystore). Never store an access-token anywhere else.
+  - `ServerStatusMonitor` keeps the status of every server and checks a server again when it changes;
+    `ConSurvServerStatusChecker` does the check by requesting `API/v3/CameraController/Cameras` with the header
+    `X-AccessToken`. An access-token of ConSurv is not accepted by the `UserController` of ConSurv, so never check a
+    server with a request of that controller.
+  - `ServerStatusIndicator` shows the status like Grafmon does: green check-mark (available), yellow warning
+    (access-token not accepted or tls-problem), red cross (not reachable), grey clock (checking).
+- The tests never use the network or the platform: they use `InMemoryServerStorage` and `FixedServerStatusChecker`
+  from `test/support/test_app_state.dart`, whose example-servers show every status.
+
 The folder `fastlane/metadata/android/en-US` in the root of the repository contains the metadata of the
 store-listing which F-Droid reads. Its texts are maintained by hand, its folder `images` is synchronized by
 `ConSurvViewer/Other/OnBuildingFinished.py` and must not be edited by hand.

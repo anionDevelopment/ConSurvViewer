@@ -43,3 +43,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# The logo is copied here by Other/CommonTasks.py from the resources of the product
+/assets/ConSurvViewerLogo.png

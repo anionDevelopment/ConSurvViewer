@@ -14,3 +14,4 @@ Resources/Constants/CommitId.*
 Resources/Constants/CurrentTimestamp.*
 Resources/CodeAnalysisResult/*.sarif
 Resources/AndroidAppBundleTool/*
+Resources/Logo

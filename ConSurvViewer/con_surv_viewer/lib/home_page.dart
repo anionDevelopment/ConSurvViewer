@@ -1,0 +1,61 @@
+import 'package:flutter/material.dart';
+
+import 'app_drawer.dart';
+import 'app_state.dart';
+import 'server_instance_page.dart';
+import 'servers/con_surv_server.dart';
+import 'servers/server_status.dart';
+import 'servers/server_status_indicator.dart';
+
+/// The first page of the app. It lists the configured servers with their status; a server which is available opens
+/// its [ServerInstancePage]. Pulling the list down checks all servers again.
+class HomePage extends StatelessWidget {
+  const HomePage({super.key, required this.state});
+
+  final AppState state;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('ConSurvViewer')),
+      drawer: AppDrawer(state: state, currentDestination: AppDrawerDestination.home),
+      // Keeps the content out of the area the system draws its own bars into (the app is drawn edge-to-edge).
+      body: SafeArea(
+        child: ListenableBuilder(
+          listenable: Listenable.merge(<Listenable>[state.servers, state.serverStatuses]),
+          builder: (BuildContext context, Widget? child) {
+            final List<ConSurvServer> servers = state.servers.servers;
+            return RefreshIndicator(
+              onRefresh: state.serverStatuses.refresh,
+              child: ListView(
+                // Allows pulling down also when the list is shorter than the page.
+                physics: const AlwaysScrollableScrollPhysics(),
+                children: servers.isEmpty
+                    ? <Widget>[
+                        const Padding(
+                          padding: EdgeInsets.all(16),
+                          child: Text('No server is configured yet. Add one on the settings-page.'),
+                        ),
+                      ]
+                    : servers.map((ConSurvServer server) => _buildServer(context, server)).toList(),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+
+  Widget _buildServer(BuildContext context, ConSurvServer server) {
+    final ServerStatus status = state.serverStatuses.statusOf(server.id);
+    return ListTile(
+      leading: ServerStatusIndicator(status: status),
+      title: Text(server.name),
+      subtitle: Text(server.url),
+      enabled: status.isAvailable,
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (BuildContext context) => ServerInstancePage(server: server)),
+      ),
+    );
+  }
+}

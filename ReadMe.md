@@ -2,7 +2,7 @@
 
 ## Purpose
 
-`ConSurvViewer` is an android-app for `ConSurv` (abbreviation for "Continuous surveillance"), an IP-camera-management-system.
+`ConSurvViewer` is an android-app for [ConSurv](https://github.com/anionDevelopment/ConSurv).
 
 ## Features
 
