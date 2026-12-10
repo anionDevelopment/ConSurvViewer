@@ -3,29 +3,10 @@
 ## Purpose
 
 Records the architectural constraints which every change to this product has to respect. They are not derivable from the
-source-code itself: they state where logic is allowed to live, what decides whether the product is in a healthy state, and
+source-code itself: they state what decides whether the product is in a healthy state and
 how the codeunits of this repository may depend on each other.
 
 ## Requirements
-
-### Requirement: Domain-logic lives only in the business-logic-service
-
-Domain-logic SHALL exist only in the business-logic-service (`ConSurvBackend/ConSurvBackend/Services/BusinessLogicService.cs`). Controllers, middlewares,
-persistence-implementations, views and background-services SHALL delegate to it instead of deciding anything about the
-domain themselves.
-
-#### Scenario: A controller needs a decision about the domain
-
-- **WHEN** a controller needs a decision which depends on the domain - a permission, a state-transition, a calculation, a
-  validation-rule
-- **THEN** that decision is implemented in the business-logic-service, and the controller only calls it and maps its result
-  to a response
-
-#### Scenario: A persistence-implementation needs a decision about the domain
-
-- **WHEN** a persistence-implementation would have to decide something about the domain
-- **THEN** the decision is moved to the business-logic-service, because there is more than one persistence-implementation
-  and a decision which lives in one of them makes the product behave differently depending on which one is used
 
 ### Requirement: "scbuildcodeunits" is the single source of truth for the state of the pipeline
 
@@ -47,7 +28,7 @@ is in a healthy state. Whether the pipeline of this product is green SHALL be de
 ### Requirement: A codeunit only accesses codeunits which it declares as its dependencies
 
 A codeunit SHALL NOT access the source-code of another codeunit unless that other codeunit is declared as a dependent
-codeunit in its `<codeunit-name>.codeunit.xml`. The codeunits of this repository are: ConSurv, ConSurvApp, ConSurvBackend, ConSurvFrontend.
+codeunit in its `<codeunit-name>.codeunit.xml`. The only codeunit of this repository is ConSurvViewer.
 
 #### Scenario: A codeunit needs functionality of another codeunit
 

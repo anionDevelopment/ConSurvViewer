@@ -1,13 +1,10 @@
-Other/Resources/CA
 Other/Resources/PlantUML
-Other/Resources/DevelopmentCertificate
 Other/Resources/CycloneDXCLI
-ConSurvApp/con_surv_app/coverage/lcov.info
+ConSurvViewer/con_surv_viewer/coverage/lcov.info
 
 CLAUDE.local.md
 .claude/settings.local.json
 .claude/*.lock
 Other/Logs
-ConSurvBackend/tmp
 Other/Resources/Artifacts
 /.notes/

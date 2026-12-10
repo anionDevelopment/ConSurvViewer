@@ -1,0 +1,7 @@
+ConSurv (short for "continuous surveillance") is a self-hosted ip-camera-management-system. It records the streams of ip-cameras and shows them live.
+
+This app is the client for ConSurv on Android.
+
+* Choose whether the app follows the theme of the system or always uses the light or the dark theme.
+* Manage your ConSurv-servers: add, change and delete them with their url and an access-token. The access-tokens are stored encrypted on the device.
+* See at a glance which of your servers are available.

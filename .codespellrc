@@ -1,6 +1,5 @@
 [codespell]
 # Skip generated/vendored content: VCS, build output, dependencies, caches, generated artifacts and reference output, logs/metrics, and binary/minified/lock files.
-# "ConSurvBackend/.gitignore" is the standard Visual Studio template (patterns like "[Rr]elease" and the tool-name "Paket") and "ConSurvFrontend/package-lock.json" contains integrity-hashes; both are listed with their full path because the build passes an explicit file-list to codespell. ".codespellrc" itself is skipped because its comments name these false positives.
-skip = ./.codespellrc,./ConSurvBackend/.gitignore,./ConSurvFrontend/package-lock.json,./.git,*/Other/Artifacts,*/Other/Metrics,*/Other/Logs,*/Other/Resources/DependentCodeUnits,*/TestCoverageHistory,*/TestCoverageBadges,./.ScriptCollection/Cache,*/bin,*/obj,*/dist,*/build,*/out,*/node_modules,*/.venv,*/venv,*/packages,*/vendor,*/__pycache__,*/.pytest_cache,*/.mypy_cache,*/.angular,*/.vs,*.min.js,*.min.css,*.map,*.svg,*.lock,package-lock.json,*.woff,*.woff2,*.ttf,*.eot,*.pdf,*.log
-# iif: RxJS operator name (conditional Observable), not a misspelling of "if".
-ignore-words-list = consurv,iif
+# ".codespellrc" itself is skipped because its comments name false positives.
+skip = ./.codespellrc,./.git,*/Other/Artifacts,*/Other/Metrics,*/Other/Logs,*/Other/Resources/DependentCodeUnits,*/TestCoverageHistory,*/TestCoverageBadges,./.ScriptCollection/Cache,*/bin,*/obj,*/dist,*/build,*/out,*/node_modules,*/.venv,*/venv,*/packages,*/vendor,*/__pycache__,*/.pytest_cache,*/.mypy_cache,*/.angular,*/.vs,*.min.js,*.min.css,*.map,*.svg,*.lock,package-lock.json,*.woff,*.woff2,*.ttf,*.eot,*.pdf,*.log
+ignore-words-list = consurv
