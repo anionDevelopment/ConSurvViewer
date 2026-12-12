@@ -1,6 +1,7 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app_state.dart';
+import 'codeunit_version.dart';
 import 'settings_page.dart';
 
 /// The logo of the product, see the "assets"-section of pubspec.yaml.
@@ -22,6 +23,7 @@ class AppDrawer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return NavigationDrawer(
+      footer: _buildVersion(context),
       selectedIndex: currentDestination.index,
       onDestinationSelected: (int index) => _open(context, AppDrawerDestination.values[index]),
       children: <Widget>[
@@ -39,6 +41,20 @@ class AppDrawer extends StatelessWidget {
         const NavigationDrawerDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: Text('Home')),
         const NavigationDrawerDestination(icon: Icon(Icons.settings_outlined), selectedIcon: Icon(Icons.settings), label: Text('Settings')),
       ],
+    );
+  }
+
+  Widget _buildVersion(BuildContext context) {
+    final ThemeData theme = Theme.of(context);
+    return SafeArea(
+      top: false,
+      child: Align(
+        alignment: AlignmentDirectional.centerStart,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(28, 8, 16, 12),
+          child: Text('v$codeunitVersion', style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+        ),
+      ),
     );
   }
 

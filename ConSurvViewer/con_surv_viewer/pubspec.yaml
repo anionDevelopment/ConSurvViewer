@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 3.1.4+3001004
+version: 3.1.5+3001005
 
 environment:
   # Pinned to the exact Dart-SDK of Flutter 3.50.1, which is the version the "SCBuilder"-image
@@ -42,6 +42,9 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: 1.0.8
+
+  # The material design widgets of flutter. They replace the deprecated "package:flutter/material.dart".
+  material_ui: 1.13.0
 
   # Persists the user-settings (the selected theme-mode, see lib/app_settings.dart) and the names and urls of the
   # configured ConSurv-servers (see lib/servers/server_storage.dart).

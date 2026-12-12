@@ -51,13 +51,13 @@ class ConSurvServerStatusChecker implements ServerStatusChecker {
       }
       return ServerStatus.unreachable('The server answered with the unexpected status ${response.statusCode}.');
     } on TlsException catch (exception) {
-      return ServerStatus.accessFailed('The tls-connection could not be established: ${exception.message}');
+      return ServerStatus.accessFailed('The tls-connection could not be established: $exception');
     } on TimeoutException {
       return ServerStatus.unreachable('The server did not answer within ${timeout.inSeconds} seconds.');
     } on SocketException catch (exception) {
-      return ServerStatus.unreachable('The server is not reachable: ${exception.message}');
+      return ServerStatus.unreachable('The server is not reachable: $exception');
     } on HttpException catch (exception) {
-      return ServerStatus.unreachable('The request failed: ${exception.message}');
+      return ServerStatus.unreachable('The request failed: $exception');
     } finally {
       client.close(force: true);
     }

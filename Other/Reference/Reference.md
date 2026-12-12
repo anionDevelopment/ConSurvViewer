@@ -12,6 +12,9 @@ The ids `feat-1` to `feat-26` were used by ConSurv, from which this product was 
 | feat-29 | available   | Managing several ConSurv-servers (name, url and access-token) on the settings-page; the access-tokens are stored encrypted on the device.                                                     |
 | feat-30 | available   | Indicator of the availability of every configured server (available, access-token not accepted or tls-problem, not reachable).                                                                |
 | feat-31 | available   | Home-page which lists the configured servers and opens a page per available server.                                                                                                           |
+| feat-32 | available   | Trusting the certificate-authorities which the user installed on the device.                                                                                                                  |
+| feat-33 | available   | Showing the complete error of a failed server-check, selectable and copyable.                                                                                                                 |
+| feat-34 | available   | Showing the version of the app in the hamburger-menu.                                                                                                                                         |
 
 ## Findings
 

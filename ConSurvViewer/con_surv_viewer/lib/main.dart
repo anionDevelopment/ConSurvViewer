@@ -1,9 +1,12 @@
-import 'package:flutter/material.dart';
+import 'dart:io';
+
+import 'package:material_ui/material_ui.dart';
 
 import 'app_settings.dart';
 import 'app_state.dart';
 import 'app_theme.dart';
 import 'home_page.dart';
+import 'security/user_certificates.dart';
 import 'servers/server_repository.dart';
 import 'servers/server_status_checker.dart';
 import 'servers/server_status_monitor.dart';
@@ -11,6 +14,8 @@ import 'servers/server_storage.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  // Applies to every connection of the app and has to happen before the first one is opened.
+  await trustUserCertificates(SecurityContext.defaultContext);
   final AppSettings settings = await AppSettings.load();
   final ServerRepository servers = await ServerRepository.load(DeviceServerStorage());
   final ServerStatusMonitor serverStatuses = ServerStatusMonitor(servers, ConSurvServerStatusChecker());

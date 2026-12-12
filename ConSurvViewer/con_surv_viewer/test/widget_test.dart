@@ -1,8 +1,10 @@
 import 'package:con_surv_viewer/app_state.dart';
+import 'package:con_surv_viewer/codeunit_version.dart';
 import 'package:con_surv_viewer/main.dart';
 import 'package:con_surv_viewer/servers/con_surv_server.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/test_app_state.dart';
 
@@ -104,6 +106,38 @@ void main() {
     await tester.tap(find.text('Delete'));
     await tester.pumpAndSettle();
     expect(state.servers.servers, isEmpty);
+  });
+
+  testWidgets('the hamburger-menu shows the version', (WidgetTester tester) async {
+    final AppState state = await createTestAppState();
+    await tester.pumpWidget(ConSurvViewer(state: state));
+
+    await tester.tap(find.byTooltip('Open navigation menu'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('v$codeunitVersion'), findsOneWidget);
+  });
+
+  testWidgets('pressing the icon of a failed check shows the error, which can be copied', (WidgetTester tester) async {
+    final List<String> copiedTexts = <String>[];
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(SystemChannels.platform, (MethodCall call) async {
+      if (call.method == 'Clipboard.setData') {
+        copiedTexts.add((call.arguments as Map<Object?, Object?>)['text']! as String);
+      }
+      return null;
+    });
+    addTearDown(() => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(SystemChannels.platform, null));
+    final AppState state = await createTestAppState(servers: exampleServers, statuses: exampleStatuses);
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await tester.pumpAndSettle();
+    final String message = exampleStatuses['Office']!.message;
+
+    await tester.tap(find.byTooltip('Access-token not accepted or tls-problem'));
+    await tester.pumpAndSettle();
+
+    expect(find.widgetWithText(SelectableText, message), findsOneWidget);
+    await tester.tap(find.text('Copy'));
+    expect(copiedTexts, <String>[message]);
   });
 
   testWidgets('only an available server opens its server-instance-page', (WidgetTester tester) async {
