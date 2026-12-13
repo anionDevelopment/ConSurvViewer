@@ -17,11 +17,11 @@ void main() {
 
   test('a language with a country is restored after a restart of the app', () async {
     final AppSettings settings = (await createTestAppState()).settings;
-    await settings.setLocale(const Locale('zh', 'CN'));
+    await settings.setLocale(const Locale('zh', 'SG'));
 
     final AppSettings restarted = await AppSettings.load();
 
-    expect(restarted.locale, const Locale('zh', 'CN'));
+    expect(restarted.locale, const Locale('zh', 'SG'));
   });
 
   test('following the operating-system again is restored after a restart of the app', () async {
