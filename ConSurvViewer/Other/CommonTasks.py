@@ -2,6 +2,7 @@ import glob
 import os
 import shutil
 from PIL import Image
+from ScriptCollection.GeneralUtilities import GeneralUtilities
 from ScriptCollection.TFCPS.Flutter.TFCPS_CodeUnitSpecific_Flutter import TFCPS_CodeUnitSpecific_Flutter_Functions,TFCPS_CodeUnitSpecific_Flutter_CLI
 
 LOGO_NAME = "ConSurvViewerLogo"
@@ -79,6 +80,6 @@ def common_tasks():
     write_version_file(os.path.join(codeunit_folder, "con_surv_viewer"), version)
     tf.tfcps_Tools_General.copy_product_resource_to_codeunit_resource_folder(codeunit_folder, "Logo")
     use_logo_as_app_icon(codeunit_folder, os.path.join(codeunit_folder, "con_surv_viewer"))
-
+    tf.organize_translations("con_surv_viewer/lib/l10n",GeneralUtilities.get_common_supported_ui_languages_for_flutter(True))
 if __name__ == "__main__":
     common_tasks()

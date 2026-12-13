@@ -108,6 +108,20 @@ void main() {
     expect(state.servers.servers, isEmpty);
   });
 
+  testWidgets('the chosen language is applied to the app', (WidgetTester tester) async {
+    final AppState state = await createTestAppState();
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await openPageInTheHamburgerMenu(tester, 'Settings');
+
+    await tester.tap(find.text('System default'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Deutsch'));
+    await tester.pumpAndSettle();
+
+    expect(state.settings.locale, const Locale('de'));
+    expect(find.text('Deutsch'), findsOneWidget);
+  });
+
   testWidgets('the hamburger-menu shows the version', (WidgetTester tester) async {
     final AppState state = await createTestAppState();
     await tester.pumpWidget(ConSurvViewer(state: state));
@@ -130,7 +144,7 @@ void main() {
     final AppState state = await createTestAppState(servers: exampleServers, statuses: exampleStatuses);
     await tester.pumpWidget(ConSurvViewer(state: state));
     await tester.pumpAndSettle();
-    final String message = exampleStatuses['Office']!.message;
+    const String message = 'The server did not accept the access-token: 401';
 
     await tester.tap(find.byTooltip('Access-token not accepted or tls-problem'));
     await tester.pumpAndSettle();
@@ -147,10 +161,10 @@ void main() {
 
     await tester.tap(find.text('Office'));
     await tester.pumpAndSettle();
-    expect(find.text('Office (https://office.example.com) available'), findsNothing);
+    expect(find.text('Office (https://office.example.com): Available'), findsNothing);
 
     await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();
-    expect(find.text('Home (https://surveillance.example.com) available'), findsOneWidget);
+    expect(find.text('Home (https://surveillance.example.com): Available'), findsOneWidget);
   });
 }

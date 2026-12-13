@@ -68,7 +68,8 @@ void main() {
     final ServerStatus result = await ConSurvServerStatusChecker().check(serverAt(urlOfTheServer()));
 
     expect(result.state, ServerState.unreachable);
-    expect(result.message, contains('404'));
+    expect(result.problem, ServerProblem.unexpectedStatus);
+    expect(result.detail, '404');
   });
 
   test('a server which does not listen is unreachable', () async {

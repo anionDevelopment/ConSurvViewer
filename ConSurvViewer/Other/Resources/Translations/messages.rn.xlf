@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="rn">
+  <file id="flutterl10n" original="app_en.arb">
+    <unit id="home">
+      <segment state="initial" subState="sc:fallback">
+        <source>Home</source>
+        <target>Home</target>
+      </segment>
+    </unit>
+    <unit id="settings">
+      <segment state="initial" subState="sc:fallback">
+        <source>Settings</source>
+        <target>Settings</target>
+      </segment>
+    </unit>
+    <unit id="noServerConfigured">
+      <segment state="initial" subState="sc:fallback">
+        <source>No server is configured yet. Add one on the settings-page.</source>
+        <target>No server is configured yet. Add one on the settings-page.</target>
+      </segment>
+    </unit>
+    <unit id="theme">
+      <segment state="initial" subState="sc:fallback">
+        <source>Theme</source>
+        <target>Theme</target>
+      </segment>
+    </unit>
+    <unit id="themeSystem">
+      <segment state="initial" subState="sc:fallback">
+        <source>Follow system</source>
+        <target>Follow system</target>
+      </segment>
+    </unit>
+    <unit id="themeLight">
+      <segment state="initial" subState="sc:fallback">
+        <source>Light</source>
+        <target>Light</target>
+      </segment>
+    </unit>
+    <unit id="themeDark">
+      <segment state="initial" subState="sc:fallback">
+        <source>Dark</source>
+        <target>Dark</target>
+      </segment>
+    </unit>
+    <unit id="language">
+      <segment state="initial" subState="sc:fallback">
+        <source>Language</source>
+        <target>Language</target>
+      </segment>
+    </unit>
+    <unit id="languageSystem">
+      <segment state="initial" subState="sc:fallback">
+        <source>System default</source>
+        <target>System default</target>
+      </segment>
+    </unit>
+    <unit id="servers">
+      <segment state="initial" subState="sc:fallback">
+        <source>Servers</source>
+        <target>Servers</target>
+      </segment>
+    </unit>
+    <unit id="addServer">
+      <segment state="initial" subState="sc:fallback">
+        <source>Add server</source>
+        <target>Add server</target>
+      </segment>
+    </unit>
+    <unit id="editServer">
+      <segment state="initial" subState="sc:fallback">
+        <source>Edit server</source>
+        <target>Edit server</target>
+      </segment>
+    </unit>
+    <unit id="deleteServer">
+      <segment state="initial" subState="sc:fallback">
+        <source>Delete server</source>
+        <target>Delete server</target>
+      </segment>
+    </unit>
+    <unit id="deleteServerQuestion">
+      <segment state="initial" subState="sc:fallback">
+        <source>Delete this server and its access-token from this device?</source>
+        <target>Delete this server and its access-token from this device?</target>
+      </segment>
+    </unit>
+    <unit id="cancel">
+      <segment state="initial" subState="sc:fallback">
+        <source>Cancel</source>
+        <target>Cancel</target>
+      </segment>
+    </unit>
+    <unit id="delete">
+      <segment state="initial" subState="sc:fallback">
+        <source>Delete</source>
+        <target>Delete</target>
+      </segment>
+    </unit>
+    <unit id="save">
+      <segment state="initial" subState="sc:fallback">
+        <source>Save</source>
+        <target>Save</target>
+      </segment>
+    </unit>
+    <unit id="copy">
+      <segment state="initial" subState="sc:fallback">
+        <source>Copy</source>
+        <target>Copy</target>
+      </segment>
+    </unit>
+    <unit id="close">
+      <segment state="initial" subState="sc:fallback">
+        <source>Close</source>
+        <target>Close</target>
+      </segment>
+    </unit>
+    <unit id="serverName">
+      <segment state="initial" subState="sc:fallback">
+        <source>Name</source>
+        <target>Name</target>
+      </segment>
+    </unit>
+    <unit id="serverUrl">
+      <segment state="initial" subState="sc:fallback">
+        <source>Url</source>
+        <target>Url</target>
+      </segment>
+    </unit>
+    <unit id="accessToken">
+      <segment state="initial" subState="sc:fallback">
+        <source>Access-token</source>
+        <target>Access-token</target>
+      </segment>
+    </unit>
+    <unit id="accessTokenHelp">
+      <segment state="initial" subState="sc:fallback">
+        <source>Generate it on the settings-page of the web-ui of the server.</source>
+        <target>Generate it on the settings-page of the web-ui of the server.</target>
+      </segment>
+    </unit>
+    <unit id="showAccessToken">
+      <segment state="initial" subState="sc:fallback">
+        <source>Show access-token</source>
+        <target>Show access-token</target>
+      </segment>
+    </unit>
+    <unit id="hideAccessToken">
+      <segment state="initial" subState="sc:fallback">
+        <source>Hide access-token</source>
+        <target>Hide access-token</target>
+      </segment>
+    </unit>
+    <unit id="nameRequired">
+      <segment state="initial" subState="sc:fallback">
+        <source>A name is required.</source>
+        <target>A name is required.</target>
+      </segment>
+    </unit>
+    <unit id="urlRequired">
+      <segment state="initial" subState="sc:fallback">
+        <source>An url which begins with "https://" or "http://" is required.</source>
+        <target>An url which begins with "https://" or "http://" is required.</target>
+      </segment>
+    </unit>
+    <unit id="accessTokenRequired">
+      <segment state="initial" subState="sc:fallback">
+        <source>An access-token is required.</source>
+        <target>An access-token is required.</target>
+      </segment>
+    </unit>
+    <unit id="serverAvailable">
+      <segment state="initial" subState="sc:fallback">
+        <source>Available</source>
+        <target>Available</target>
+      </segment>
+    </unit>
+    <unit id="serverAccessFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>Access-token not accepted or tls-problem</source>
+        <target>Access-token not accepted or tls-problem</target>
+      </segment>
+    </unit>
+    <unit id="serverNotReachable">
+      <segment state="initial" subState="sc:fallback">
+        <source>Not reachable</source>
+        <target>Not reachable</target>
+      </segment>
+    </unit>
+    <unit id="serverChecking">
+      <segment state="initial" subState="sc:fallback">
+        <source>Checking</source>
+        <target>Checking</target>
+      </segment>
+    </unit>
+    <unit id="problemInvalidUrl">
+      <segment state="initial" subState="sc:fallback">
+        <source>The url of the server is not a valid http- or https-url</source>
+        <target>The url of the server is not a valid http- or https-url</target>
+      </segment>
+    </unit>
+    <unit id="problemAccessTokenNotAccepted">
+      <segment state="initial" subState="sc:fallback">
+        <source>The server did not accept the access-token</source>
+        <target>The server did not accept the access-token</target>
+      </segment>
+    </unit>
+    <unit id="problemUnexpectedStatus">
+      <segment state="initial" subState="sc:fallback">
+        <source>The server answered with an unexpected status</source>
+        <target>The server answered with an unexpected status</target>
+      </segment>
+    </unit>
+    <unit id="problemTls">
+      <segment state="initial" subState="sc:fallback">
+        <source>The tls-connection could not be established</source>
+        <target>The tls-connection could not be established</target>
+      </segment>
+    </unit>
+    <unit id="problemTimeout">
+      <segment state="initial" subState="sc:fallback">
+        <source>The server did not answer in time</source>
+        <target>The server did not answer in time</target>
+      </segment>
+    </unit>
+    <unit id="problemNotReachable">
+      <segment state="initial" subState="sc:fallback">
+        <source>The server is not reachable</source>
+        <target>The server is not reachable</target>
+      </segment>
+    </unit>
+    <unit id="problemRequestFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The request failed</source>
+        <target>The request failed</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

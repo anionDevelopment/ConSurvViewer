@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
+  <file id="flutterl10n" original="app_en.arb">
+    <unit id="home">
+      <segment state="initial">
+        <source>Home</source>
+      </segment>
+    </unit>
+    <unit id="settings">
+      <segment state="initial">
+        <source>Settings</source>
+      </segment>
+    </unit>
+    <unit id="noServerConfigured">
+      <segment state="initial">
+        <source>No server is configured yet. Add one on the settings-page.</source>
+      </segment>
+    </unit>
+    <unit id="theme">
+      <segment state="initial">
+        <source>Theme</source>
+      </segment>
+    </unit>
+    <unit id="themeSystem">
+      <segment state="initial">
+        <source>Follow system</source>
+      </segment>
+    </unit>
+    <unit id="themeLight">
+      <segment state="initial">
+        <source>Light</source>
+      </segment>
+    </unit>
+    <unit id="themeDark">
+      <segment state="initial">
+        <source>Dark</source>
+      </segment>
+    </unit>
+    <unit id="language">
+      <segment state="initial">
+        <source>Language</source>
+      </segment>
+    </unit>
+    <unit id="languageSystem">
+      <segment state="initial">
+        <source>System default</source>
+      </segment>
+    </unit>
+    <unit id="servers">
+      <segment state="initial">
+        <source>Servers</source>
+      </segment>
+    </unit>
+    <unit id="addServer">
+      <segment state="initial">
+        <source>Add server</source>
+      </segment>
+    </unit>
+    <unit id="editServer">
+      <segment state="initial">
+        <source>Edit server</source>
+      </segment>
+    </unit>
+    <unit id="deleteServer">
+      <segment state="initial">
+        <source>Delete server</source>
+      </segment>
+    </unit>
+    <unit id="deleteServerQuestion">
+      <segment state="initial">
+        <source>Delete this server and its access-token from this device?</source>
+      </segment>
+    </unit>
+    <unit id="cancel">
+      <segment state="initial">
+        <source>Cancel</source>
+      </segment>
+    </unit>
+    <unit id="delete">
+      <segment state="initial">
+        <source>Delete</source>
+      </segment>
+    </unit>
+    <unit id="save">
+      <segment state="initial">
+        <source>Save</source>
+      </segment>
+    </unit>
+    <unit id="copy">
+      <segment state="initial">
+        <source>Copy</source>
+      </segment>
+    </unit>
+    <unit id="close">
+      <segment state="initial">
+        <source>Close</source>
+      </segment>
+    </unit>
+    <unit id="serverName">
+      <segment state="initial">
+        <source>Name</source>
+      </segment>
+    </unit>
+    <unit id="serverUrl">
+      <segment state="initial">
+        <source>Url</source>
+      </segment>
+    </unit>
+    <unit id="accessToken">
+      <segment state="initial">
+        <source>Access-token</source>
+      </segment>
+    </unit>
+    <unit id="accessTokenHelp">
+      <segment state="initial">
+        <source>Generate it on the settings-page of the web-ui of the server.</source>
+      </segment>
+    </unit>
+    <unit id="showAccessToken">
+      <segment state="initial">
+        <source>Show access-token</source>
+      </segment>
+    </unit>
+    <unit id="hideAccessToken">
+      <segment state="initial">
+        <source>Hide access-token</source>
+      </segment>
+    </unit>
+    <unit id="nameRequired">
+      <segment state="initial">
+        <source>A name is required.</source>
+      </segment>
+    </unit>
+    <unit id="urlRequired">
+      <segment state="initial">
+        <source>An url which begins with "https://" or "http://" is required.</source>
+      </segment>
+    </unit>
+    <unit id="accessTokenRequired">
+      <segment state="initial">
+        <source>An access-token is required.</source>
+      </segment>
+    </unit>
+    <unit id="serverAvailable">
+      <segment state="initial">
+        <source>Available</source>
+      </segment>
+    </unit>
+    <unit id="serverAccessFailed">
+      <segment state="initial">
+        <source>Access-token not accepted or tls-problem</source>
+      </segment>
+    </unit>
+    <unit id="serverNotReachable">
+      <segment state="initial">
+        <source>Not reachable</source>
+      </segment>
+    </unit>
+    <unit id="serverChecking">
+      <segment state="initial">
+        <source>Checking</source>
+      </segment>
+    </unit>
+    <unit id="problemInvalidUrl">
+      <segment state="initial">
+        <source>The url of the server is not a valid http- or https-url</source>
+      </segment>
+    </unit>
+    <unit id="problemAccessTokenNotAccepted">
+      <segment state="initial">
+        <source>The server did not accept the access-token</source>
+      </segment>
+    </unit>
+    <unit id="problemUnexpectedStatus">
+      <segment state="initial">
+        <source>The server answered with an unexpected status</source>
+      </segment>
+    </unit>
+    <unit id="problemTls">
+      <segment state="initial">
+        <source>The tls-connection could not be established</source>
+      </segment>
+    </unit>
+    <unit id="problemTimeout">
+      <segment state="initial">
+        <source>The server did not answer in time</source>
+      </segment>
+    </unit>
+    <unit id="problemNotReachable">
+      <segment state="initial">
+        <source>The server is not reachable</source>
+      </segment>
+    </unit>
+    <unit id="problemRequestFailed">
+      <segment state="initial">
+        <source>The request failed</source>
+      </segment>
+    </unit>
+  </file>
+</xliff>

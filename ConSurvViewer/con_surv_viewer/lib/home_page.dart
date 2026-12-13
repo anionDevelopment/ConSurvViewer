@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'app_drawer.dart';
 import 'app_state.dart';
+import 'l10n/generated/app_localizations.dart';
 import 'server_instance_page.dart';
 import 'servers/con_surv_server.dart';
 import 'servers/server_status.dart';
@@ -16,6 +17,7 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context)!;
     return Scaffold(
       appBar: AppBar(title: const Text('ConSurvViewer')),
       drawer: AppDrawer(state: state, currentDestination: AppDrawerDestination.home),
@@ -32,9 +34,9 @@ class HomePage extends StatelessWidget {
                 physics: const AlwaysScrollableScrollPhysics(),
                 children: servers.isEmpty
                     ? <Widget>[
-                        const Padding(
-                          padding: EdgeInsets.all(16),
-                          child: Text('No server is configured yet. Add one on the settings-page.'),
+                        Padding(
+                          padding: const EdgeInsets.all(16),
+                          child: Text(l10n.noServerConfigured),
                         ),
                       ]
                     : servers.map((ConSurvServer server) => _buildServer(context, server)).toList(),

@@ -1,0 +1,159 @@
+{
+  "@@locale": "en",
+  "home": "Home",
+  "@home": {
+    "description": "Entry of the menu."
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Entry of the menu and title of the settings-page."
+  },
+  "noServerConfigured": "No server is configured yet. Add one on the settings-page.",
+  "@noServerConfigured": {
+    "description": "Shown on the home-page if the list of the servers is empty."
+  },
+  "theme": "Theme",
+  "@theme": {
+    "description": "Heading of the theme-section of the settings-page."
+  },
+  "themeSystem": "Follow system",
+  "@themeSystem": {
+    "description": "Theme-option which follows the theme of the operating-system."
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "Theme-option for the light theme."
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "Theme-option for the dark theme."
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Heading of the language-section of the settings-page and title of the dialog which chooses the language."
+  },
+  "languageSystem": "System default",
+  "@languageSystem": {
+    "description": "Language-option which follows the language of the operating-system."
+  },
+  "servers": "Servers",
+  "@servers": {
+    "description": "Heading of the server-section of the settings-page."
+  },
+  "addServer": "Add server",
+  "@addServer": {
+    "description": "Button which adds a server and title of the page which does that."
+  },
+  "editServer": "Edit server",
+  "@editServer": {
+    "description": "Hover-text of the button which changes a server and title of the page which does that."
+  },
+  "deleteServer": "Delete server",
+  "@deleteServer": {
+    "description": "Hover-text of the button which deletes a server and title of the confirmation."
+  },
+  "deleteServerQuestion": "Delete this server and its access-token from this device?",
+  "@deleteServerQuestion": {
+    "description": "Confirmation before a server is deleted. The name of the server is shown below it."
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Button which closes a dialog without doing anything."
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Button which confirms a deletion."
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Button which saves the entered values."
+  },
+  "copy": "Copy",
+  "@copy": {
+    "description": "Button which copies an error-message."
+  },
+  "close": "Close",
+  "@close": {
+    "description": "Button which closes a dialog."
+  },
+  "serverName": "Name",
+  "@serverName": {
+    "description": "Label of the field for the name of a server."
+  },
+  "serverUrl": "Url",
+  "@serverUrl": {
+    "description": "Label of the field for the url of a server."
+  },
+  "accessToken": "Access-token",
+  "@accessToken": {
+    "description": "Label of the field for the access-token of a server."
+  },
+  "accessTokenHelp": "Generate it on the settings-page of the web-ui of the server.",
+  "@accessTokenHelp": {
+    "description": "Explanation below the field for the access-token."
+  },
+  "showAccessToken": "Show access-token",
+  "@showAccessToken": {
+    "description": "Hover-text of the button which makes the access-token visible."
+  },
+  "hideAccessToken": "Hide access-token",
+  "@hideAccessToken": {
+    "description": "Hover-text of the button which hides the access-token."
+  },
+  "nameRequired": "A name is required.",
+  "@nameRequired": {
+    "description": "Validation-message of the server-form."
+  },
+  "urlRequired": "An url which begins with \"https://\" or \"http://\" is required.",
+  "@urlRequired": {
+    "description": "Validation-message of the server-form."
+  },
+  "accessTokenRequired": "An access-token is required.",
+  "@accessTokenRequired": {
+    "description": "Validation-message of the server-form."
+  },
+  "serverAvailable": "Available",
+  "@serverAvailable": {
+    "description": "Status of a server which can be used."
+  },
+  "serverAccessFailed": "Access-token not accepted or tls-problem",
+  "@serverAccessFailed": {
+    "description": "Status of a server which can not be accessed."
+  },
+  "serverNotReachable": "Not reachable",
+  "@serverNotReachable": {
+    "description": "Status of a server which can not be reached."
+  },
+  "serverChecking": "Checking",
+  "@serverChecking": {
+    "description": "Status of a server whose check is running."
+  },
+  "problemInvalidUrl": "The url of the server is not a valid http- or https-url",
+  "@problemInvalidUrl": {
+    "description": "Why the check of a server failed. The url is shown next to it."
+  },
+  "problemAccessTokenNotAccepted": "The server did not accept the access-token",
+  "@problemAccessTokenNotAccepted": {
+    "description": "Why the check of a server failed. The status-code is shown next to it."
+  },
+  "problemUnexpectedStatus": "The server answered with an unexpected status",
+  "@problemUnexpectedStatus": {
+    "description": "Why the check of a server failed. The status-code is shown next to it."
+  },
+  "problemTls": "The tls-connection could not be established",
+  "@problemTls": {
+    "description": "Why the check of a server failed. The error is shown next to it."
+  },
+  "problemTimeout": "The server did not answer in time",
+  "@problemTimeout": {
+    "description": "Why the check of a server failed. The time which was waited is shown next to it."
+  },
+  "problemNotReachable": "The server is not reachable",
+  "@problemNotReachable": {
+    "description": "Why the check of a server failed. The error is shown next to it."
+  },
+  "problemRequestFailed": "The request failed",
+  "@problemRequestFailed": {
+    "description": "Why the check of a server failed. The error is shown next to it."
+  }
+}

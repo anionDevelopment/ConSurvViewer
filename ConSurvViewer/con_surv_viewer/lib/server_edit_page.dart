@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'l10n/generated/app_localizations.dart';
 import 'servers/con_surv_server.dart';
 import 'servers/server_repository.dart';
 
@@ -34,8 +35,9 @@ class _ServerEditPageState extends State<ServerEditPage> {
 
   @override
   Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context)!;
     return Scaffold(
-      appBar: AppBar(title: Text(widget.server == null ? 'Add server' : 'Edit server')),
+      appBar: AppBar(title: Text(widget.server == null ? l10n.addServer : l10n.editServer)),
       body: SafeArea(
         child: Form(
           key: _formKey,
@@ -44,38 +46,38 @@ class _ServerEditPageState extends State<ServerEditPage> {
             children: <Widget>[
               TextFormField(
                 controller: _name,
-                decoration: const InputDecoration(labelText: 'Name'),
-                validator: (String? value) => (value ?? '').trim().isEmpty ? 'A name is required.' : null,
+                decoration: InputDecoration(labelText: l10n.serverName),
+                validator: (String? value) => (value ?? '').trim().isEmpty ? l10n.nameRequired : null,
               ),
               const SizedBox(height: 16),
               TextFormField(
                 controller: _url,
-                decoration: const InputDecoration(labelText: 'Url', hintText: 'https://surveillance.example.com'),
+                decoration: InputDecoration(labelText: l10n.serverUrl, hintText: 'https://surveillance.example.com'),
                 keyboardType: TextInputType.url,
                 autocorrect: false,
-                validator: _validateUrl,
+                validator: (String? value) => _isHttpUrl(value) ? null : l10n.urlRequired,
               ),
               const SizedBox(height: 16),
               TextFormField(
                 controller: _accessToken,
                 decoration: InputDecoration(
-                  labelText: 'Access-token',
-                  helperText: 'Generate it on the settings-page of the web-ui of the server.',
+                  labelText: l10n.accessToken,
+                  helperText: l10n.accessTokenHelp,
                   suffixIcon: IconButton(
                     icon: Icon(_accessTokenIsVisible ? Icons.visibility_off : Icons.visibility),
-                    tooltip: _accessTokenIsVisible ? 'Hide access-token' : 'Show access-token',
+                    tooltip: _accessTokenIsVisible ? l10n.hideAccessToken : l10n.showAccessToken,
                     onPressed: () => setState(() => _accessTokenIsVisible = !_accessTokenIsVisible),
                   ),
                 ),
                 obscureText: !_accessTokenIsVisible,
                 autocorrect: false,
                 enableSuggestions: false,
-                validator: (String? value) => (value ?? '').trim().isEmpty ? 'An access-token is required.' : null,
+                validator: (String? value) => (value ?? '').trim().isEmpty ? l10n.accessTokenRequired : null,
               ),
               const SizedBox(height: 24),
               Align(
                 alignment: Alignment.centerLeft,
-                child: FilledButton(onPressed: _save, child: const Text('Save')),
+                child: FilledButton(onPressed: _save, child: Text(l10n.save)),
               ),
             ],
           ),
@@ -84,12 +86,9 @@ class _ServerEditPageState extends State<ServerEditPage> {
     );
   }
 
-  static String? _validateUrl(String? value) {
+  static bool _isHttpUrl(String? value) {
     final Uri? uri = Uri.tryParse((value ?? '').trim());
-    if (uri == null || !(uri.isScheme('http') || uri.isScheme('https')) || uri.host.isEmpty) {
-      return 'An url which begins with "https://" or "http://" is required.';
-    }
-    return null;
+    return uri != null && (uri.isScheme('http') || uri.isScheme('https')) && uri.host.isNotEmpty;
   }
 
   Future<void> _save() async {

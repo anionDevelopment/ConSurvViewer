@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'app_state.dart';
 import 'codeunit_version.dart';
+import 'l10n/generated/app_localizations.dart';
 import 'settings_page.dart';
 
 /// The logo of the product, see the "assets"-section of pubspec.yaml.
@@ -22,6 +23,7 @@ class AppDrawer extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context)!;
     return NavigationDrawer(
       footer: _buildVersion(context),
       selectedIndex: currentDestination.index,
@@ -38,8 +40,8 @@ class AppDrawer extends StatelessWidget {
             ],
           ),
         ),
-        const NavigationDrawerDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: Text('Home')),
-        const NavigationDrawerDestination(icon: Icon(Icons.settings_outlined), selectedIcon: Icon(Icons.settings), label: Text('Settings')),
+        NavigationDrawerDestination(icon: const Icon(Icons.home_outlined), selectedIcon: const Icon(Icons.home), label: Text(l10n.home)),
+        NavigationDrawerDestination(icon: const Icon(Icons.settings_outlined), selectedIcon: const Icon(Icons.settings), label: Text(l10n.settings)),
       ],
     );
   }

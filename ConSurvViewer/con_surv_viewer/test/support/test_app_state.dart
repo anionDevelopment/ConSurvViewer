@@ -50,8 +50,8 @@ const List<ConSurvServer> exampleServers = <ConSurvServer>[
 /// The statuses of [exampleServers]: available, access failed, unreachable and checking.
 final Map<String, ServerStatus> exampleStatuses = <String, ServerStatus>{
   'Home': ServerStatus.available,
-  'Office': ServerStatus.accessFailed('The server did not accept the access-token (status 401).'),
-  'Holiday home': ServerStatus.unreachable('The server is not reachable.'),
+  'Office': ServerStatus.accessFailed(ServerProblem.accessTokenNotAccepted, '401'),
+  'Holiday home': ServerStatus.unreachable(ServerProblem.notReachable, 'SocketException: Connection refused'),
 };
 
 /// Creates the state of the app with the given servers and the statuses which their checks report. The settings are

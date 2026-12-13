@@ -12,6 +12,16 @@ tasks:
       - basebuildallcodeunits
       - bb
 
+  Translate:
+    desc: "Translate"
+    silent: true
+    dir: "./ConSurvViewer/Other"
+    cmds:
+      - "python Translate.py {{.CLI_ARGS}}"
+    aliases:
+      - translate
+      - t
+
   UpdateVisualRegressionBaselines:
     desc: "Update: Visual-regression-baselines"
     silent: true
