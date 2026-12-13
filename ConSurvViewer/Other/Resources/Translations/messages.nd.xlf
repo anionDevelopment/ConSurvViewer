@@ -122,7 +122,7 @@
       </segment>
     </unit>
     <unit id="serverUrl">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Url</source>
         <target>Url</target>
       </segment>
