@@ -18,8 +18,6 @@ ca
 cs
 da
 de
-de
-de
 de-AT
 de-CH
 dv
@@ -37,7 +35,6 @@ es-EC
 es-MX
 es-VE
 et
-fa
 fa
 fi
 fil

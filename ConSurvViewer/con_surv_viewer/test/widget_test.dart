@@ -115,6 +115,8 @@ void main() {
 
     await tester.tap(find.text('System default'));
     await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('Deutsch'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Deutsch'));
     await tester.pumpAndSettle();
 
