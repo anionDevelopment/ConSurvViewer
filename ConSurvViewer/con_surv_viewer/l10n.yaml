@@ -1,0 +1,9 @@
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-dir: lib/l10n/generated
+
+# Every generated localization-file starts with this comment, which takes it out of the test-coverage of the codeunit
+# ("flutter test --coverage" honors it). Those files are generated and hold one getter per translatable text for every
+# language, so their lines would decide the coverage of the codeunit instead of the code which is really written here.
+header: "// coverage:ignore-file"

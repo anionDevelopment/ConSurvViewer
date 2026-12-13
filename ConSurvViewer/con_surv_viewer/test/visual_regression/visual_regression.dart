@@ -21,9 +21,11 @@ import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:con_surv_viewer/app_theme.dart';
-import 'package:flutter/material.dart';
+import 'package:con_surv_viewer/l10n/generated/app_localizations.dart';
+import 'package:con_surv_viewer/main.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
+import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart' as path;
 
 /// The tag every visual-regression-testcase has to be declared with. See the library-comment above.
@@ -66,6 +68,9 @@ Widget _buildApp(Widget child, bool showDebugBanner) {
     theme: buildThemeOfTheApp(Brightness.light),
     darkTheme: buildThemeOfTheApp(Brightness.dark),
     themeMode: ThemeMode.system,
+    // The baselines show the english texts, which is what a test uses without a locale of its own.
+    localizationsDelegates: localizationsDelegatesOfTheApp,
+    supportedLocales: AppLocalizations.supportedLocales,
     home: child,
   );
 }

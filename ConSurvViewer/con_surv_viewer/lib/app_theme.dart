@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The seed the app's color-scheme is derived from. Both theme-modes use the same seed so the light- and the
 /// dark-appearance stay consistent; Material derives all other color-roles from it (see [buildThemeOfTheApp]).

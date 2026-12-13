@@ -2,8 +2,8 @@ import 'package:con_surv_viewer/app_state.dart';
 import 'package:con_surv_viewer/server_edit_page.dart';
 import 'package:con_surv_viewer/server_instance_page.dart';
 import 'package:con_surv_viewer/settings_page.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../support/test_app_state.dart';
 import 'visual_regression.dart';

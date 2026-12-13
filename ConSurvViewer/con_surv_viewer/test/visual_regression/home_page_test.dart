@@ -1,7 +1,7 @@
 import 'package:con_surv_viewer/app_state.dart';
 import 'package:con_surv_viewer/home_page.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../support/test_app_state.dart';
 import 'visual_regression.dart';

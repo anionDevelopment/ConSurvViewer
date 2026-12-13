@@ -32,7 +32,7 @@ class ConSurvServerStatusChecker implements ServerStatusChecker {
   Future<ServerStatus> check(ConSurvServer server) async {
     final Uri? baseUri = Uri.tryParse(server.url);
     if (baseUri == null || !(baseUri.isScheme('http') || baseUri.isScheme('https')) || baseUri.host.isEmpty) {
-      return ServerStatus.unreachable('The url "${server.url}" is not a valid http- or https-url.');
+      return ServerStatus.unreachable(ServerProblem.invalidUrl, server.url);
     }
     final Uri uri = baseUri.replace(
       path: '${_withoutTrailingSlash(baseUri.path)}/API/v$apiMajorVersion/CameraController/Cameras',
@@ -47,17 +47,17 @@ class ConSurvServerStatusChecker implements ServerStatusChecker {
         return ServerStatus.available;
       }
       if (response.statusCode == HttpStatus.unauthorized || response.statusCode == HttpStatus.forbidden) {
-        return ServerStatus.accessFailed('The server did not accept the access-token (status ${response.statusCode}).');
+        return ServerStatus.accessFailed(ServerProblem.accessTokenNotAccepted, '${response.statusCode}');
       }
-      return ServerStatus.unreachable('The server answered with the unexpected status ${response.statusCode}.');
+      return ServerStatus.unreachable(ServerProblem.unexpectedStatus, '${response.statusCode}');
     } on TlsException catch (exception) {
-      return ServerStatus.accessFailed('The tls-connection could not be established: ${exception.message}');
+      return ServerStatus.accessFailed(ServerProblem.tls, '$exception');
     } on TimeoutException {
-      return ServerStatus.unreachable('The server did not answer within ${timeout.inSeconds} seconds.');
+      return ServerStatus.unreachable(ServerProblem.timeout, '${timeout.inSeconds} s');
     } on SocketException catch (exception) {
-      return ServerStatus.unreachable('The server is not reachable: ${exception.message}');
+      return ServerStatus.unreachable(ServerProblem.notReachable, '$exception');
     } on HttpException catch (exception) {
-      return ServerStatus.unreachable('The request failed: ${exception.message}');
+      return ServerStatus.unreachable(ServerProblem.requestFailed, '$exception');
     } finally {
       client.close(force: true);
     }
