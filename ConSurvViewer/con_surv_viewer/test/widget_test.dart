@@ -1,5 +1,6 @@
 import 'package:con_surv_viewer/app_state.dart';
 import 'package:con_surv_viewer/codeunit_version.dart';
+import 'package:con_surv_viewer/l10n/generated/app_localizations.dart';
 import 'package:con_surv_viewer/main.dart';
 import 'package:con_surv_viewer/servers/con_surv_server.dart';
 import 'package:flutter/services.dart';
@@ -115,13 +116,14 @@ void main() {
 
     await tester.tap(find.text('System default'));
     await tester.pumpAndSettle();
-    await tester.ensureVisible(find.text('Deutsch'));
+    await tester.ensureVisible(find.text('German'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Deutsch'));
+    await tester.tap(find.text('German'));
     await tester.pumpAndSettle();
 
+    final AppLocalizations german = await AppLocalizations.delegate.load(const Locale('de'));
     expect(state.settings.locale, const Locale('de'));
-    expect(find.text('Deutsch'), findsOneWidget);
+    expect(find.text(german.cultureNameDe), findsOneWidget);
   });
 
   testWidgets('the hamburger-menu shows the version', (WidgetTester tester) async {

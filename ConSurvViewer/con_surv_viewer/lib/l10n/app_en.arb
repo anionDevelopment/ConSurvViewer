@@ -155,5 +155,621 @@
   "problemRequestFailed": "The request failed",
   "@problemRequestFailed": {
     "description": "Why the check of a server failed. The error is shown next to it."
+  },
+  "cultureNameAf": "Afrikaans",
+  "@cultureNameAf": {
+    "description": "Name of the language or regional variant with the language-tag af in the language-dialog of the settings-page."
+  },
+  "cultureNameAm": "Amharic",
+  "@cultureNameAm": {
+    "description": "Name of the language or regional variant with the language-tag am in the language-dialog of the settings-page."
+  },
+  "cultureNameAr": "Arabic",
+  "@cultureNameAr": {
+    "description": "Name of the language or regional variant with the language-tag ar in the language-dialog of the settings-page."
+  },
+  "cultureNameArDz": "Arabic (Algeria)",
+  "@cultureNameArDz": {
+    "description": "Name of the language or regional variant with the language-tag ar-DZ in the language-dialog of the settings-page."
+  },
+  "cultureNameArEg": "Arabic (Egypt)",
+  "@cultureNameArEg": {
+    "description": "Name of the language or regional variant with the language-tag ar-EG in the language-dialog of the settings-page."
+  },
+  "cultureNameArIq": "Arabic (Iraq)",
+  "@cultureNameArIq": {
+    "description": "Name of the language or regional variant with the language-tag ar-IQ in the language-dialog of the settings-page."
+  },
+  "cultureNameArLy": "Arabic (Libya)",
+  "@cultureNameArLy": {
+    "description": "Name of the language or regional variant with the language-tag ar-LY in the language-dialog of the settings-page."
+  },
+  "cultureNameArMa": "Arabic (Morocco)",
+  "@cultureNameArMa": {
+    "description": "Name of the language or regional variant with the language-tag ar-MA in the language-dialog of the settings-page."
+  },
+  "cultureNameArSd": "Arabic (Sudan)",
+  "@cultureNameArSd": {
+    "description": "Name of the language or regional variant with the language-tag ar-SD in the language-dialog of the settings-page."
+  },
+  "cultureNameArSy": "Arabic (Syria)",
+  "@cultureNameArSy": {
+    "description": "Name of the language or regional variant with the language-tag ar-SY in the language-dialog of the settings-page."
+  },
+  "cultureNameArTn": "Arabic (Tunisia)",
+  "@cultureNameArTn": {
+    "description": "Name of the language or regional variant with the language-tag ar-TN in the language-dialog of the settings-page."
+  },
+  "cultureNameArYe": "Arabic (Yemen)",
+  "@cultureNameArYe": {
+    "description": "Name of the language or regional variant with the language-tag ar-YE in the language-dialog of the settings-page."
+  },
+  "cultureNameAy": "Aymara",
+  "@cultureNameAy": {
+    "description": "Name of the language or regional variant with the language-tag ay in the language-dialog of the settings-page."
+  },
+  "cultureNameAz": "Azerbaijani",
+  "@cultureNameAz": {
+    "description": "Name of the language or regional variant with the language-tag az in the language-dialog of the settings-page."
+  },
+  "cultureNameBe": "Belarusian",
+  "@cultureNameBe": {
+    "description": "Name of the language or regional variant with the language-tag be in the language-dialog of the settings-page."
+  },
+  "cultureNameBg": "Bulgarian",
+  "@cultureNameBg": {
+    "description": "Name of the language or regional variant with the language-tag bg in the language-dialog of the settings-page."
+  },
+  "cultureNameBi": "Bislama",
+  "@cultureNameBi": {
+    "description": "Name of the language or regional variant with the language-tag bi in the language-dialog of the settings-page."
+  },
+  "cultureNameBn": "Bengali",
+  "@cultureNameBn": {
+    "description": "Name of the language or regional variant with the language-tag bn in the language-dialog of the settings-page."
+  },
+  "cultureNameBs": "Bosnian",
+  "@cultureNameBs": {
+    "description": "Name of the language or regional variant with the language-tag bs in the language-dialog of the settings-page."
+  },
+  "cultureNameCa": "Catalan",
+  "@cultureNameCa": {
+    "description": "Name of the language or regional variant with the language-tag ca in the language-dialog of the settings-page."
+  },
+  "cultureNameCs": "Czech",
+  "@cultureNameCs": {
+    "description": "Name of the language or regional variant with the language-tag cs in the language-dialog of the settings-page."
+  },
+  "cultureNameDa": "Danish",
+  "@cultureNameDa": {
+    "description": "Name of the language or regional variant with the language-tag da in the language-dialog of the settings-page."
+  },
+  "cultureNameDe": "German",
+  "@cultureNameDe": {
+    "description": "Name of the language or regional variant with the language-tag de in the language-dialog of the settings-page."
+  },
+  "cultureNameDeAt": "German (Austria)",
+  "@cultureNameDeAt": {
+    "description": "Name of the language or regional variant with the language-tag de-AT in the language-dialog of the settings-page."
+  },
+  "cultureNameDeCh": "German (Switzerland)",
+  "@cultureNameDeCh": {
+    "description": "Name of the language or regional variant with the language-tag de-CH in the language-dialog of the settings-page."
+  },
+  "cultureNameDv": "Maldivian",
+  "@cultureNameDv": {
+    "description": "Name of the language or regional variant with the language-tag dv in the language-dialog of the settings-page."
+  },
+  "cultureNameDz": "Dzongkha",
+  "@cultureNameDz": {
+    "description": "Name of the language or regional variant with the language-tag dz in the language-dialog of the settings-page."
+  },
+  "cultureNameEl": "Greek",
+  "@cultureNameEl": {
+    "description": "Name of the language or regional variant with the language-tag el in the language-dialog of the settings-page."
+  },
+  "cultureNameEn": "English",
+  "@cultureNameEn": {
+    "description": "Name of the language or regional variant with the language-tag en in the language-dialog of the settings-page."
+  },
+  "cultureNameEnCa": "English (Canada)",
+  "@cultureNameEnCa": {
+    "description": "Name of the language or regional variant with the language-tag en-CA in the language-dialog of the settings-page."
+  },
+  "cultureNameEnGb": "English (United Kingdom)",
+  "@cultureNameEnGb": {
+    "description": "Name of the language or regional variant with the language-tag en-GB in the language-dialog of the settings-page."
+  },
+  "cultureNameEnIn": "English (India)",
+  "@cultureNameEnIn": {
+    "description": "Name of the language or regional variant with the language-tag en-IN in the language-dialog of the settings-page."
+  },
+  "cultureNameEs": "Spanish",
+  "@cultureNameEs": {
+    "description": "Name of the language or regional variant with the language-tag es in the language-dialog of the settings-page."
+  },
+  "cultureNameEsAr": "Spanish (Argentina)",
+  "@cultureNameEsAr": {
+    "description": "Name of the language or regional variant with the language-tag es-AR in the language-dialog of the settings-page."
+  },
+  "cultureNameEsBo": "Spanish (Bolivia)",
+  "@cultureNameEsBo": {
+    "description": "Name of the language or regional variant with the language-tag es-BO in the language-dialog of the settings-page."
+  },
+  "cultureNameEsCl": "Spanish (Chile)",
+  "@cultureNameEsCl": {
+    "description": "Name of the language or regional variant with the language-tag es-CL in the language-dialog of the settings-page."
+  },
+  "cultureNameEsCo": "Spanish (Colombia)",
+  "@cultureNameEsCo": {
+    "description": "Name of the language or regional variant with the language-tag es-CO in the language-dialog of the settings-page."
+  },
+  "cultureNameEsCr": "Spanish (Costa Rica)",
+  "@cultureNameEsCr": {
+    "description": "Name of the language or regional variant with the language-tag es-CR in the language-dialog of the settings-page."
+  },
+  "cultureNameEsCu": "Spanish (Cuba)",
+  "@cultureNameEsCu": {
+    "description": "Name of the language or regional variant with the language-tag es-CU in the language-dialog of the settings-page."
+  },
+  "cultureNameEsDo": "Spanish (Dominican Republic)",
+  "@cultureNameEsDo": {
+    "description": "Name of the language or regional variant with the language-tag es-DO in the language-dialog of the settings-page."
+  },
+  "cultureNameEsEc": "Spanish (Ecuador)",
+  "@cultureNameEsEc": {
+    "description": "Name of the language or regional variant with the language-tag es-EC in the language-dialog of the settings-page."
+  },
+  "cultureNameEsGt": "Spanish (Guatemala)",
+  "@cultureNameEsGt": {
+    "description": "Name of the language or regional variant with the language-tag es-GT in the language-dialog of the settings-page."
+  },
+  "cultureNameEsHn": "Spanish (Honduras)",
+  "@cultureNameEsHn": {
+    "description": "Name of the language or regional variant with the language-tag es-HN in the language-dialog of the settings-page."
+  },
+  "cultureNameEsMx": "Spanish (Mexico)",
+  "@cultureNameEsMx": {
+    "description": "Name of the language or regional variant with the language-tag es-MX in the language-dialog of the settings-page."
+  },
+  "cultureNameEsNi": "Spanish (Nicaragua)",
+  "@cultureNameEsNi": {
+    "description": "Name of the language or regional variant with the language-tag es-NI in the language-dialog of the settings-page."
+  },
+  "cultureNameEsPa": "Spanish (Panama)",
+  "@cultureNameEsPa": {
+    "description": "Name of the language or regional variant with the language-tag es-PA in the language-dialog of the settings-page."
+  },
+  "cultureNameEsPe": "Spanish (Peru)",
+  "@cultureNameEsPe": {
+    "description": "Name of the language or regional variant with the language-tag es-PE in the language-dialog of the settings-page."
+  },
+  "cultureNameEsPy": "Spanish (Paraguay)",
+  "@cultureNameEsPy": {
+    "description": "Name of the language or regional variant with the language-tag es-PY in the language-dialog of the settings-page."
+  },
+  "cultureNameEsSv": "Spanish (El Salvador)",
+  "@cultureNameEsSv": {
+    "description": "Name of the language or regional variant with the language-tag es-SV in the language-dialog of the settings-page."
+  },
+  "cultureNameEsUy": "Spanish (Uruguay)",
+  "@cultureNameEsUy": {
+    "description": "Name of the language or regional variant with the language-tag es-UY in the language-dialog of the settings-page."
+  },
+  "cultureNameEsVe": "Spanish (Venezuela)",
+  "@cultureNameEsVe": {
+    "description": "Name of the language or regional variant with the language-tag es-VE in the language-dialog of the settings-page."
+  },
+  "cultureNameEt": "Estonian",
+  "@cultureNameEt": {
+    "description": "Name of the language or regional variant with the language-tag et in the language-dialog of the settings-page."
+  },
+  "cultureNameFa": "Persian (Farsi)",
+  "@cultureNameFa": {
+    "description": "Name of the language or regional variant with the language-tag fa in the language-dialog of the settings-page."
+  },
+  "cultureNameFaAf": "Persian (Farsi) (Afghanistan)",
+  "@cultureNameFaAf": {
+    "description": "Name of the language or regional variant with the language-tag fa-AF in the language-dialog of the settings-page."
+  },
+  "cultureNameFi": "Finnish",
+  "@cultureNameFi": {
+    "description": "Name of the language or regional variant with the language-tag fi in the language-dialog of the settings-page."
+  },
+  "cultureNameFil": "Filipino",
+  "@cultureNameFil": {
+    "description": "Name of the language or regional variant with the language-tag fil in the language-dialog of the settings-page."
+  },
+  "cultureNameFj": "Fijian",
+  "@cultureNameFj": {
+    "description": "Name of the language or regional variant with the language-tag fj in the language-dialog of the settings-page."
+  },
+  "cultureNameFr": "French",
+  "@cultureNameFr": {
+    "description": "Name of the language or regional variant with the language-tag fr in the language-dialog of the settings-page."
+  },
+  "cultureNameFrCa": "French (Canada)",
+  "@cultureNameFrCa": {
+    "description": "Name of the language or regional variant with the language-tag fr-CA in the language-dialog of the settings-page."
+  },
+  "cultureNameGa": "Irish",
+  "@cultureNameGa": {
+    "description": "Name of the language or regional variant with the language-tag ga in the language-dialog of the settings-page."
+  },
+  "cultureNameGn": "Guaraní",
+  "@cultureNameGn": {
+    "description": "Name of the language or regional variant with the language-tag gn in the language-dialog of the settings-page."
+  },
+  "cultureNameGu": "Gujarati",
+  "@cultureNameGu": {
+    "description": "Name of the language or regional variant with the language-tag gu in the language-dialog of the settings-page."
+  },
+  "cultureNameHa": "Hausa",
+  "@cultureNameHa": {
+    "description": "Name of the language or regional variant with the language-tag ha in the language-dialog of the settings-page."
+  },
+  "cultureNameHe": "Hebrew",
+  "@cultureNameHe": {
+    "description": "Name of the language or regional variant with the language-tag he in the language-dialog of the settings-page."
+  },
+  "cultureNameHi": "Hindi",
+  "@cultureNameHi": {
+    "description": "Name of the language or regional variant with the language-tag hi in the language-dialog of the settings-page."
+  },
+  "cultureNameHo": "Hiri Motu",
+  "@cultureNameHo": {
+    "description": "Name of the language or regional variant with the language-tag ho in the language-dialog of the settings-page."
+  },
+  "cultureNameHr": "Croatian",
+  "@cultureNameHr": {
+    "description": "Name of the language or regional variant with the language-tag hr in the language-dialog of the settings-page."
+  },
+  "cultureNameHt": "Haitian Creole",
+  "@cultureNameHt": {
+    "description": "Name of the language or regional variant with the language-tag ht in the language-dialog of the settings-page."
+  },
+  "cultureNameHu": "Hungarian",
+  "@cultureNameHu": {
+    "description": "Name of the language or regional variant with the language-tag hu in the language-dialog of the settings-page."
+  },
+  "cultureNameHy": "Armenian",
+  "@cultureNameHy": {
+    "description": "Name of the language or regional variant with the language-tag hy in the language-dialog of the settings-page."
+  },
+  "cultureNameHz": "Herero",
+  "@cultureNameHz": {
+    "description": "Name of the language or regional variant with the language-tag hz in the language-dialog of the settings-page."
+  },
+  "cultureNameId": "Indonesian",
+  "@cultureNameId": {
+    "description": "Name of the language or regional variant with the language-tag id in the language-dialog of the settings-page."
+  },
+  "cultureNameIs": "Icelandic",
+  "@cultureNameIs": {
+    "description": "Name of the language or regional variant with the language-tag is in the language-dialog of the settings-page."
+  },
+  "cultureNameIt": "Italian",
+  "@cultureNameIt": {
+    "description": "Name of the language or regional variant with the language-tag it in the language-dialog of the settings-page."
+  },
+  "cultureNameJa": "Japanese",
+  "@cultureNameJa": {
+    "description": "Name of the language or regional variant with the language-tag ja in the language-dialog of the settings-page."
+  },
+  "cultureNameJv": "Javanese",
+  "@cultureNameJv": {
+    "description": "Name of the language or regional variant with the language-tag jv in the language-dialog of the settings-page."
+  },
+  "cultureNameKa": "Georgian",
+  "@cultureNameKa": {
+    "description": "Name of the language or regional variant with the language-tag ka in the language-dialog of the settings-page."
+  },
+  "cultureNameKg": "Kikongo",
+  "@cultureNameKg": {
+    "description": "Name of the language or regional variant with the language-tag kg in the language-dialog of the settings-page."
+  },
+  "cultureNameKk": "Kazakh",
+  "@cultureNameKk": {
+    "description": "Name of the language or regional variant with the language-tag kk in the language-dialog of the settings-page."
+  },
+  "cultureNameKm": "Khmer",
+  "@cultureNameKm": {
+    "description": "Name of the language or regional variant with the language-tag km in the language-dialog of the settings-page."
+  },
+  "cultureNameKn": "Kannada",
+  "@cultureNameKn": {
+    "description": "Name of the language or regional variant with the language-tag kn in the language-dialog of the settings-page."
+  },
+  "cultureNameKo": "Korean",
+  "@cultureNameKo": {
+    "description": "Name of the language or regional variant with the language-tag ko in the language-dialog of the settings-page."
+  },
+  "cultureNameKu": "Kurdish",
+  "@cultureNameKu": {
+    "description": "Name of the language or regional variant with the language-tag ku in the language-dialog of the settings-page."
+  },
+  "cultureNameKy": "Kyrgyz",
+  "@cultureNameKy": {
+    "description": "Name of the language or regional variant with the language-tag ky in the language-dialog of the settings-page."
+  },
+  "cultureNameLa": "Latin",
+  "@cultureNameLa": {
+    "description": "Name of the language or regional variant with the language-tag la in the language-dialog of the settings-page."
+  },
+  "cultureNameLb": "Luxembourgish",
+  "@cultureNameLb": {
+    "description": "Name of the language or regional variant with the language-tag lb in the language-dialog of the settings-page."
+  },
+  "cultureNameLn": "Lingala",
+  "@cultureNameLn": {
+    "description": "Name of the language or regional variant with the language-tag ln in the language-dialog of the settings-page."
+  },
+  "cultureNameLo": "Lao",
+  "@cultureNameLo": {
+    "description": "Name of the language or regional variant with the language-tag lo in the language-dialog of the settings-page."
+  },
+  "cultureNameLt": "Lithuanian",
+  "@cultureNameLt": {
+    "description": "Name of the language or regional variant with the language-tag lt in the language-dialog of the settings-page."
+  },
+  "cultureNameLv": "Latvian",
+  "@cultureNameLv": {
+    "description": "Name of the language or regional variant with the language-tag lv in the language-dialog of the settings-page."
+  },
+  "cultureNameMg": "Malagasy",
+  "@cultureNameMg": {
+    "description": "Name of the language or regional variant with the language-tag mg in the language-dialog of the settings-page."
+  },
+  "cultureNameMh": "Marshallese",
+  "@cultureNameMh": {
+    "description": "Name of the language or regional variant with the language-tag mh in the language-dialog of the settings-page."
+  },
+  "cultureNameMi": "Māori",
+  "@cultureNameMi": {
+    "description": "Name of the language or regional variant with the language-tag mi in the language-dialog of the settings-page."
+  },
+  "cultureNameMk": "Macedonian",
+  "@cultureNameMk": {
+    "description": "Name of the language or regional variant with the language-tag mk in the language-dialog of the settings-page."
+  },
+  "cultureNameMn": "Mongolian",
+  "@cultureNameMn": {
+    "description": "Name of the language or regional variant with the language-tag mn in the language-dialog of the settings-page."
+  },
+  "cultureNameMr": "Marathi",
+  "@cultureNameMr": {
+    "description": "Name of the language or regional variant with the language-tag mr in the language-dialog of the settings-page."
+  },
+  "cultureNameMs": "Malay",
+  "@cultureNameMs": {
+    "description": "Name of the language or regional variant with the language-tag ms in the language-dialog of the settings-page."
+  },
+  "cultureNameMt": "Maltese",
+  "@cultureNameMt": {
+    "description": "Name of the language or regional variant with the language-tag mt in the language-dialog of the settings-page."
+  },
+  "cultureNameMy": "Burmese",
+  "@cultureNameMy": {
+    "description": "Name of the language or regional variant with the language-tag my in the language-dialog of the settings-page."
+  },
+  "cultureNameNa": "Nauru",
+  "@cultureNameNa": {
+    "description": "Name of the language or regional variant with the language-tag na in the language-dialog of the settings-page."
+  },
+  "cultureNameNb": "Norwegian Bokmål",
+  "@cultureNameNb": {
+    "description": "Name of the language or regional variant with the language-tag nb in the language-dialog of the settings-page."
+  },
+  "cultureNameNd": "Northern Ndebele",
+  "@cultureNameNd": {
+    "description": "Name of the language or regional variant with the language-tag nd in the language-dialog of the settings-page."
+  },
+  "cultureNameNe": "Nepali",
+  "@cultureNameNe": {
+    "description": "Name of the language or regional variant with the language-tag ne in the language-dialog of the settings-page."
+  },
+  "cultureNameNg": "Ndonga",
+  "@cultureNameNg": {
+    "description": "Name of the language or regional variant with the language-tag ng in the language-dialog of the settings-page."
+  },
+  "cultureNameNl": "Dutch",
+  "@cultureNameNl": {
+    "description": "Name of the language or regional variant with the language-tag nl in the language-dialog of the settings-page."
+  },
+  "cultureNameNn": "Norwegian Nynorsk",
+  "@cultureNameNn": {
+    "description": "Name of the language or regional variant with the language-tag nn in the language-dialog of the settings-page."
+  },
+  "cultureNameNr": "Southern Ndebele",
+  "@cultureNameNr": {
+    "description": "Name of the language or regional variant with the language-tag nr in the language-dialog of the settings-page."
+  },
+  "cultureNameNy": "Chewa",
+  "@cultureNameNy": {
+    "description": "Name of the language or regional variant with the language-tag ny in the language-dialog of the settings-page."
+  },
+  "cultureNamePa": "Punjabi",
+  "@cultureNamePa": {
+    "description": "Name of the language or regional variant with the language-tag pa in the language-dialog of the settings-page."
+  },
+  "cultureNamePl": "Polish",
+  "@cultureNamePl": {
+    "description": "Name of the language or regional variant with the language-tag pl in the language-dialog of the settings-page."
+  },
+  "cultureNamePs": "Pashto",
+  "@cultureNamePs": {
+    "description": "Name of the language or regional variant with the language-tag ps in the language-dialog of the settings-page."
+  },
+  "cultureNamePt": "Portuguese",
+  "@cultureNamePt": {
+    "description": "Name of the language or regional variant with the language-tag pt in the language-dialog of the settings-page."
+  },
+  "cultureNamePtAo": "Portuguese (Angola)",
+  "@cultureNamePtAo": {
+    "description": "Name of the language or regional variant with the language-tag pt-AO in the language-dialog of the settings-page."
+  },
+  "cultureNamePtBr": "Portuguese (Brazil)",
+  "@cultureNamePtBr": {
+    "description": "Name of the language or regional variant with the language-tag pt-BR in the language-dialog of the settings-page."
+  },
+  "cultureNamePtMz": "Portuguese (Mozambique)",
+  "@cultureNamePtMz": {
+    "description": "Name of the language or regional variant with the language-tag pt-MZ in the language-dialog of the settings-page."
+  },
+  "cultureNameQu": "Quechua",
+  "@cultureNameQu": {
+    "description": "Name of the language or regional variant with the language-tag qu in the language-dialog of the settings-page."
+  },
+  "cultureNameRm": "Romansh",
+  "@cultureNameRm": {
+    "description": "Name of the language or regional variant with the language-tag rm in the language-dialog of the settings-page."
+  },
+  "cultureNameRn": "Kirundi",
+  "@cultureNameRn": {
+    "description": "Name of the language or regional variant with the language-tag rn in the language-dialog of the settings-page."
+  },
+  "cultureNameRo": "Romanian",
+  "@cultureNameRo": {
+    "description": "Name of the language or regional variant with the language-tag ro in the language-dialog of the settings-page."
+  },
+  "cultureNameRu": "Russian",
+  "@cultureNameRu": {
+    "description": "Name of the language or regional variant with the language-tag ru in the language-dialog of the settings-page."
+  },
+  "cultureNameRw": "Kinyarwanda",
+  "@cultureNameRw": {
+    "description": "Name of the language or regional variant with the language-tag rw in the language-dialog of the settings-page."
+  },
+  "cultureNameSg": "Sango",
+  "@cultureNameSg": {
+    "description": "Name of the language or regional variant with the language-tag sg in the language-dialog of the settings-page."
+  },
+  "cultureNameSi": "Sinhala",
+  "@cultureNameSi": {
+    "description": "Name of the language or regional variant with the language-tag si in the language-dialog of the settings-page."
+  },
+  "cultureNameSk": "Slovak",
+  "@cultureNameSk": {
+    "description": "Name of the language or regional variant with the language-tag sk in the language-dialog of the settings-page."
+  },
+  "cultureNameSl": "Slovene",
+  "@cultureNameSl": {
+    "description": "Name of the language or regional variant with the language-tag sl in the language-dialog of the settings-page."
+  },
+  "cultureNameSm": "Samoan",
+  "@cultureNameSm": {
+    "description": "Name of the language or regional variant with the language-tag sm in the language-dialog of the settings-page."
+  },
+  "cultureNameSn": "Shona",
+  "@cultureNameSn": {
+    "description": "Name of the language or regional variant with the language-tag sn in the language-dialog of the settings-page."
+  },
+  "cultureNameSo": "Somali",
+  "@cultureNameSo": {
+    "description": "Name of the language or regional variant with the language-tag so in the language-dialog of the settings-page."
+  },
+  "cultureNameSq": "Albanian",
+  "@cultureNameSq": {
+    "description": "Name of the language or regional variant with the language-tag sq in the language-dialog of the settings-page."
+  },
+  "cultureNameSr": "Serbian",
+  "@cultureNameSr": {
+    "description": "Name of the language or regional variant with the language-tag sr in the language-dialog of the settings-page."
+  },
+  "cultureNameSs": "Swazi",
+  "@cultureNameSs": {
+    "description": "Name of the language or regional variant with the language-tag ss in the language-dialog of the settings-page."
+  },
+  "cultureNameSt": "Sotho",
+  "@cultureNameSt": {
+    "description": "Name of the language or regional variant with the language-tag st in the language-dialog of the settings-page."
+  },
+  "cultureNameSu": "Sundanese",
+  "@cultureNameSu": {
+    "description": "Name of the language or regional variant with the language-tag su in the language-dialog of the settings-page."
+  },
+  "cultureNameSv": "Swedish",
+  "@cultureNameSv": {
+    "description": "Name of the language or regional variant with the language-tag sv in the language-dialog of the settings-page."
+  },
+  "cultureNameSw": "Swahili",
+  "@cultureNameSw": {
+    "description": "Name of the language or regional variant with the language-tag sw in the language-dialog of the settings-page."
+  },
+  "cultureNameTa": "Tamil",
+  "@cultureNameTa": {
+    "description": "Name of the language or regional variant with the language-tag ta in the language-dialog of the settings-page."
+  },
+  "cultureNameTe": "Telugu",
+  "@cultureNameTe": {
+    "description": "Name of the language or regional variant with the language-tag te in the language-dialog of the settings-page."
+  },
+  "cultureNameTg": "Tajik",
+  "@cultureNameTg": {
+    "description": "Name of the language or regional variant with the language-tag tg in the language-dialog of the settings-page."
+  },
+  "cultureNameTh": "Thai",
+  "@cultureNameTh": {
+    "description": "Name of the language or regional variant with the language-tag th in the language-dialog of the settings-page."
+  },
+  "cultureNameTi": "Tigrinya",
+  "@cultureNameTi": {
+    "description": "Name of the language or regional variant with the language-tag ti in the language-dialog of the settings-page."
+  },
+  "cultureNameTk": "Turkmen",
+  "@cultureNameTk": {
+    "description": "Name of the language or regional variant with the language-tag tk in the language-dialog of the settings-page."
+  },
+  "cultureNameTn": "Tswana",
+  "@cultureNameTn": {
+    "description": "Name of the language or regional variant with the language-tag tn in the language-dialog of the settings-page."
+  },
+  "cultureNameTo": "Tongan",
+  "@cultureNameTo": {
+    "description": "Name of the language or regional variant with the language-tag to in the language-dialog of the settings-page."
+  },
+  "cultureNameTr": "Turkish",
+  "@cultureNameTr": {
+    "description": "Name of the language or regional variant with the language-tag tr in the language-dialog of the settings-page."
+  },
+  "cultureNameTs": "Tsonga",
+  "@cultureNameTs": {
+    "description": "Name of the language or regional variant with the language-tag ts in the language-dialog of the settings-page."
+  },
+  "cultureNameUk": "Ukrainian",
+  "@cultureNameUk": {
+    "description": "Name of the language or regional variant with the language-tag uk in the language-dialog of the settings-page."
+  },
+  "cultureNameUr": "Urdu",
+  "@cultureNameUr": {
+    "description": "Name of the language or regional variant with the language-tag ur in the language-dialog of the settings-page."
+  },
+  "cultureNameUz": "Uzbek",
+  "@cultureNameUz": {
+    "description": "Name of the language or regional variant with the language-tag uz in the language-dialog of the settings-page."
+  },
+  "cultureNameVe": "Venda",
+  "@cultureNameVe": {
+    "description": "Name of the language or regional variant with the language-tag ve in the language-dialog of the settings-page."
+  },
+  "cultureNameVi": "Vietnamese",
+  "@cultureNameVi": {
+    "description": "Name of the language or regional variant with the language-tag vi in the language-dialog of the settings-page."
+  },
+  "cultureNameXh": "Xhosa",
+  "@cultureNameXh": {
+    "description": "Name of the language or regional variant with the language-tag xh in the language-dialog of the settings-page."
+  },
+  "cultureNameZh": "Chinese",
+  "@cultureNameZh": {
+    "description": "Name of the language or regional variant with the language-tag zh in the language-dialog of the settings-page."
+  },
+  "cultureNameZhSg": "Chinese (Singapore)",
+  "@cultureNameZhSg": {
+    "description": "Name of the language or regional variant with the language-tag zh-SG in the language-dialog of the settings-page."
+  },
+  "cultureNameZu": "Zulu",
+  "@cultureNameZu": {
+    "description": "Name of the language or regional variant with the language-tag zu in the language-dialog of the settings-page."
   }
 }

@@ -235,5 +235,929 @@
         <target>Maombi yashindwa</target>
       </segment>
     </unit>
+    <unit id="cultureNameAf">
+      <segment state="translated">
+        <source>Afrikaans</source>
+        <target>Waafrika wa Afrika</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAm">
+      <segment state="translated">
+        <source>Amharic</source>
+        <target>Amharic</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAr">
+      <segment state="translated">
+        <source>Arabic</source>
+        <target>Kiarabu</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArDz">
+      <segment state="translated">
+        <source>Arabic (Algeria)</source>
+        <target>Lugha ya Kiarabu (Algeria)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArEg">
+      <segment state="translated">
+        <source>Arabic (Egypt)</source>
+        <target>Kiarabu (Misri)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArIq">
+      <segment state="translated">
+        <source>Arabic (Iraq)</source>
+        <target>Kiarabu (Iraq)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArLy">
+      <segment state="translated">
+        <source>Arabic (Libya)</source>
+        <target>Lugha ya Kiarabu (Libya)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArMa">
+      <segment state="translated">
+        <source>Arabic (Morocco)</source>
+        <target>Lugha ya Kiarabu (Morocco)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArSd">
+      <segment state="translated">
+        <source>Arabic (Sudan)</source>
+        <target>Lugha ya Kiarabu (Sudan)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArSy">
+      <segment state="translated">
+        <source>Arabic (Syria)</source>
+        <target>Kiarabu (Syria)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArTn">
+      <segment state="translated">
+        <source>Arabic (Tunisia)</source>
+        <target>Lugha ya Kiarabu (Tunisia)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArYe">
+      <segment state="translated">
+        <source>Arabic (Yemen)</source>
+        <target>Lugha ya Kiarabu (en)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAy">
+      <segment state="translated">
+        <source>Aymara</source>
+        <target>Ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAz">
+      <segment state="translated">
+        <source>Azerbaijani</source>
+        <target>Azerbaijani</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBe">
+      <segment state="translated">
+        <source>Belarusian</source>
+        <target>Belarusi ya Belarusi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBg">
+      <segment state="translated">
+        <source>Bulgarian</source>
+        <target>Kibulgaria</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBi">
+      <segment state="translated">
+        <source>Bislama</source>
+        <target>Bishanga</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBn">
+      <segment state="translated">
+        <source>Bengali</source>
+        <target>Bengali ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBs">
+      <segment state="translated">
+        <source>Bosnian</source>
+        <target>Bosnia ya Kati</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameCa">
+      <segment state="translated">
+        <source>Catalan</source>
+        <target>Kikatalani</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameCs">
+      <segment state="translated">
+        <source>Czech</source>
+        <target>Jamhuri ya Czech</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDa">
+      <segment state="translated">
+        <source>Danish</source>
+        <target>Denmark ya Denmark</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDe">
+      <segment state="translated">
+        <source>German</source>
+        <target>Ujerumani</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDeAt">
+      <segment state="translated">
+        <source>German (Austria)</source>
+        <target>Ujerumani (Austria)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDeCh">
+      <segment state="translated">
+        <source>German (Switzerland)</source>
+        <target>Nchi ya Ujerumani (Switzerland)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDv">
+      <segment state="translated">
+        <source>Maldivian</source>
+        <target>Kwa mfano</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDz">
+      <segment state="translated">
+        <source>Dzongkha</source>
+        <target>Dzong</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEl">
+      <segment state="translated">
+        <source>Greek</source>
+        <target>Ugiriki ya Ugiriki</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEn">
+      <segment state="translated">
+        <source>English</source>
+        <target>Kiingereza</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEnCa">
+      <segment state="translated">
+        <source>English (Canada)</source>
+        <target>Kiingereza (Kanada)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEnGb">
+      <segment state="translated">
+        <source>English (United Kingdom)</source>
+        <target>Kiingereza (Uingereza)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEnIn">
+      <segment state="translated">
+        <source>English (India)</source>
+        <target>Kiingereza (India)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEs">
+      <segment state="translated">
+        <source>Spanish</source>
+        <target>Kihispania</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsAr">
+      <segment state="translated">
+        <source>Spanish (Argentina)</source>
+        <target>Kihispania (Argentina)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsBo">
+      <segment state="translated">
+        <source>Spanish (Bolivia)</source>
+        <target>Kihispania (kwa Kihispania)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsCl">
+      <segment state="translated">
+        <source>Spanish (Chile)</source>
+        <target>Kihispania (Chile)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsCo">
+      <segment state="translated">
+        <source>Spanish (Colombia)</source>
+        <target>Kihispania (Colombia)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsCr">
+      <segment state="translated">
+        <source>Spanish (Costa Rica)</source>
+        <target>Nchi ya Hispania (Costa Rica)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsCu">
+      <segment state="translated">
+        <source>Spanish (Cuba)</source>
+        <target>Kihispania (Cuba)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsDo">
+      <segment state="translated">
+        <source>Spanish (Dominican Republic)</source>
+        <target>Jamhuri ya Dominika (Jamhuri ya Dominika)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsEc">
+      <segment state="translated">
+        <source>Spanish (Ecuador)</source>
+        <target>Lugha ya Kihispania (Ecuador)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsGt">
+      <segment state="translated">
+        <source>Spanish (Guatemala)</source>
+        <target>Kihispania (Guatemala)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsHn">
+      <segment state="translated">
+        <source>Spanish (Honduras)</source>
+        <target>Lugha ya Kihispania (Honduras)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsMx">
+      <segment state="translated">
+        <source>Spanish (Mexico)</source>
+        <target>Kihispania (Mexico)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsNi">
+      <segment state="translated">
+        <source>Spanish (Nicaragua)</source>
+        <target>Kihispania (Nicaragua)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsPa">
+      <segment state="translated">
+        <source>Spanish (Panama)</source>
+        <target>Lugha ya Kihispania (Panama)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsPe">
+      <segment state="translated">
+        <source>Spanish (Peru)</source>
+        <target>Lugha ya Kihispania (Peru)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsPy">
+      <segment state="translated">
+        <source>Spanish (Paraguay)</source>
+        <target>Kihispania (Paraguay)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsSv">
+      <segment state="translated">
+        <source>Spanish (El Salvador)</source>
+        <target>Mkoa wa Salvador (El Salvador)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsUy">
+      <segment state="translated">
+        <source>Spanish (Uruguay)</source>
+        <target>Lugha ya Kihispania (Uruguay)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsVe">
+      <segment state="translated">
+        <source>Spanish (Venezuela)</source>
+        <target>Kihispania (Venezuela)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEt">
+      <segment state="translated">
+        <source>Estonian</source>
+        <target>Estonia ya Kale</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFa">
+      <segment state="translated">
+        <source>Persian (Farsi)</source>
+        <target>Kiajemi (Farsi)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFaAf">
+      <segment state="translated">
+        <source>Persian (Farsi) (Afghanistan)</source>
+        <target>Kiajemi (Farsi) (Afghanistan)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFi">
+      <segment state="translated">
+        <source>Finnish</source>
+        <target>Kifinlandi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFil">
+      <segment state="translated">
+        <source>Filipino</source>
+        <target>Ufilipino ya Ufilipino</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFj">
+      <segment state="translated">
+        <source>Fijian</source>
+        <target>Visiwa vya Fiji</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFr">
+      <segment state="translated">
+        <source>French</source>
+        <target>Kifaransa</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFrCa">
+      <segment state="translated">
+        <source>French (Canada)</source>
+        <target>Kifaransa (Canada)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameGa">
+      <segment state="translated">
+        <source>Irish</source>
+        <target>Ireland ya Ireland</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameGn">
+      <segment state="translated">
+        <source>Guaraní</source>
+        <target>Mkoa wa Guaraní</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameGu">
+      <segment state="translated">
+        <source>Gujarati</source>
+        <target>Mkoa wa Gujarati</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHa">
+      <segment state="translated">
+        <source>Hausa</source>
+        <target>Hausa</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHe">
+      <segment state="translated">
+        <source>Hebrew</source>
+        <target>Kiebrania</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHi">
+      <segment state="translated">
+        <source>Hindi</source>
+        <target>Hindi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHo">
+      <segment state="translated">
+        <source>Hiri Motu</source>
+        <target>Hiri Motu</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHr">
+      <segment state="translated">
+        <source>Croatian</source>
+        <target>Kroatia ya Kroatia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHt">
+      <segment state="translated">
+        <source>Haitian Creole</source>
+        <target>Dini ya Haiti</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHu">
+      <segment state="translated">
+        <source>Hungarian</source>
+        <target>Lugha za Hungaria</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHy">
+      <segment state="translated">
+        <source>Armenian</source>
+        <target>Armenia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHz">
+      <segment state="translated">
+        <source>Herero</source>
+        <target>Here ya go</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameId">
+      <segment state="translated">
+        <source>Indonesian</source>
+        <target>Indonesia ya Indonesia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameIs">
+      <segment state="translated">
+        <source>Icelandic</source>
+        <target>Kisiwa cha Iceland</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameIt">
+      <segment state="translated">
+        <source>Italian</source>
+        <target>Italia ya Italia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameJa">
+      <segment state="translated">
+        <source>Japanese</source>
+        <target>Kijapani</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameJv">
+      <segment state="translated">
+        <source>Javanese</source>
+        <target>Ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKa">
+      <segment state="translated">
+        <source>Georgian</source>
+        <target>Kijiografia ya Georgia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKg">
+      <segment state="translated">
+        <source>Kikongo</source>
+        <target>Kikongo</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKk">
+      <segment state="translated">
+        <source>Kazakh</source>
+        <target>Kazakh wa Kazakh</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKm">
+      <segment state="translated">
+        <source>Khmer</source>
+        <target>Khmer</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKn">
+      <segment state="translated">
+        <source>Kannada</source>
+        <target>Kanisha</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKo">
+      <segment state="translated">
+        <source>Korean</source>
+        <target>Korea ya Kusini</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKu">
+      <segment state="translated">
+        <source>Kurdish</source>
+        <target>Wakurdi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKy">
+      <segment state="translated">
+        <source>Kyrgyz</source>
+        <target>Kiko</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLa">
+      <segment state="translated">
+        <source>Latin</source>
+        <target>Kilatini</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLb">
+      <segment state="translated">
+        <source>Luxembourgish</source>
+        <target>Luxemburg yaendelea</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLn">
+      <segment state="translated">
+        <source>Lingala</source>
+        <target>Lugha ya Lingala</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLo">
+      <segment state="translated">
+        <source>Lao</source>
+        <target>Lao</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLt">
+      <segment state="translated">
+        <source>Lithuanian</source>
+        <target>Kilithuania</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLv">
+      <segment state="translated">
+        <source>Latvian</source>
+        <target>Latvia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMg">
+      <segment state="translated">
+        <source>Malagasy</source>
+        <target>Nchi za Madagaska</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMh">
+      <segment state="translated">
+        <source>Marshallese</source>
+        <target>Visiwa vya Marshall</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMi">
+      <segment state="translated">
+        <source>Māori</source>
+        <target>Kuwa</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMk">
+      <segment state="translated">
+        <source>Macedonian</source>
+        <target>Makedonia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMn">
+      <segment state="translated">
+        <source>Mongolian</source>
+        <target>Mongolia ya Kati</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMr">
+      <segment state="translated">
+        <source>Marathi</source>
+        <target>Marathi ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMs">
+      <segment state="translated">
+        <source>Malay</source>
+        <target>Malaysia ya Malaysia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMt">
+      <segment state="translated">
+        <source>Maltese</source>
+        <target>Malumbano</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMy">
+      <segment state="translated">
+        <source>Burmese</source>
+        <target>Burma ya Myanmar</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNa">
+      <segment state="translated">
+        <source>Nauru</source>
+        <target>Nauruuru</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNb">
+      <segment state="translated">
+        <source>Norwegian Bokmål</source>
+        <target>Mkoa wa Bokmål</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNd">
+      <segment state="translated">
+        <source>Northern Ndebele</source>
+        <target>Kaskazini Ndebele</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNe">
+      <segment state="translated">
+        <source>Nepali</source>
+        <target>Nchi ya Nepali</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNg">
+      <segment state="translated">
+        <source>Ndonga</source>
+        <target>Ndonga</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNl">
+      <segment state="translated">
+        <source>Dutch</source>
+        <target>Uholanzi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNn">
+      <segment state="translated">
+        <source>Norwegian Nynorsk</source>
+        <target>Mkoa wa Ninorsk</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNr">
+      <segment state="translated">
+        <source>Southern Ndebele</source>
+        <target>Mkoa wa Ndebele</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNy">
+      <segment state="translated">
+        <source>Chewa</source>
+        <target>Chewa</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePa">
+      <segment state="translated">
+        <source>Punjabi</source>
+        <target>Punjabi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePl">
+      <segment state="translated">
+        <source>Polish</source>
+        <target>Polisi wa Poland</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePs">
+      <segment state="translated">
+        <source>Pashto</source>
+        <target>Pashto ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePt">
+      <segment state="translated">
+        <source>Portuguese</source>
+        <target>Kireno cha Kireno</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePtAo">
+      <segment state="translated">
+        <source>Portuguese (Angola)</source>
+        <target>Lugha ya Kireno (Angola)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePtBr">
+      <segment state="translated">
+        <source>Portuguese (Brazil)</source>
+        <target>Kireno (Brazil)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePtMz">
+      <segment state="translated">
+        <source>Portuguese (Mozambique)</source>
+        <target>Lugha ya Kireno (Mozambique)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameQu">
+      <segment state="translated">
+        <source>Quechua</source>
+        <target>Que ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRm">
+      <segment state="translated">
+        <source>Romansh</source>
+        <target>Warumi wa</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRn">
+      <segment state="translated">
+        <source>Kirundi</source>
+        <target>Kirundi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRo">
+      <segment state="translated">
+        <source>Romanian</source>
+        <target>Kiromania</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRu">
+      <segment state="translated">
+        <source>Russian</source>
+        <target>Urusi ya Urusi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRw">
+      <segment state="translated">
+        <source>Kinyarwanda</source>
+        <target>Kinyarwanda</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSg">
+      <segment state="translated">
+        <source>Sango</source>
+        <target>Mji wa Sango</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSi">
+      <segment state="translated">
+        <source>Sinhala</source>
+        <target>Wa</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSk">
+      <segment state="translated">
+        <source>Slovak</source>
+        <target>Slovakia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSl">
+      <segment state="translated">
+        <source>Slovene</source>
+        <target>Sloveni</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSm">
+      <segment state="translated">
+        <source>Samoan</source>
+        <target>Samoa ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSn">
+      <segment state="translated">
+        <source>Shona</source>
+        <target>Shona</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSo">
+      <segment state="translated">
+        <source>Somali</source>
+        <target>Somalia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSq">
+      <segment state="translated">
+        <source>Albanian</source>
+        <target>Albania ya Albania</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSr">
+      <segment state="translated">
+        <source>Serbian</source>
+        <target>Serbia</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSs">
+      <segment state="translated">
+        <source>Swazi</source>
+        <target>Swazi</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSt">
+      <segment state="translated">
+        <source>Sotho</source>
+        <target>Kwa hivyo</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSu">
+      <segment state="translated">
+        <source>Sundanese</source>
+        <target>Watanzania</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSv">
+      <segment state="translated">
+        <source>Swedish</source>
+        <target>Sweden ya Sweden</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSw">
+      <segment state="translated">
+        <source>Swahili</source>
+        <target>Kiswahili</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTa">
+      <segment state="translated">
+        <source>Tamil</source>
+        <target>Tamil</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTe">
+      <segment state="translated">
+        <source>Telugu</source>
+        <target>Telugu</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTg">
+      <segment state="translated">
+        <source>Tajik</source>
+        <target>Tajik</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTh">
+      <segment state="translated">
+        <source>Thai</source>
+        <target>Thai ya Thai</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTi">
+      <segment state="translated">
+        <source>Tigrinya</source>
+        <target>Tigrinya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTk">
+      <segment state="translated">
+        <source>Turkmen</source>
+        <target>Watu wa Turkmen</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTn">
+      <segment state="translated">
+        <source>Tswana</source>
+        <target>Tswana</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTo">
+      <segment state="translated">
+        <source>Tongan</source>
+        <target>Tonga ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTr">
+      <segment state="translated">
+        <source>Turkish</source>
+        <target>Uturuki ya Uturuki</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTs">
+      <segment state="translated">
+        <source>Tsonga</source>
+        <target>Tsonga</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameUk">
+      <segment state="translated">
+        <source>Ukrainian</source>
+        <target>Ukraine</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameUr">
+      <segment state="translated">
+        <source>Urdu</source>
+        <target>Lugha ya Kiurdu</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameUz">
+      <segment state="translated">
+        <source>Uzbek</source>
+        <target>Uzbekistan</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameVe">
+      <segment state="translated">
+        <source>Venda</source>
+        <target>Ya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameVi">
+      <segment state="translated">
+        <source>Vietnamese</source>
+        <target>Vietnam ya Vietnam</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameXh">
+      <segment state="translated">
+        <source>Xhosa</source>
+        <target>Xhosa</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameZh">
+      <segment state="translated">
+        <source>Chinese</source>
+        <target>Kichina</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameZhSg">
+      <segment state="translated">
+        <source>Chinese (Singapore)</source>
+        <target>Lugha ya Kichina (Singapore)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameZu">
+      <segment state="translated">
+        <source>Zulu</source>
+        <target>Zulu</target>
+      </segment>
+    </unit>
   </file>
 </xliff>

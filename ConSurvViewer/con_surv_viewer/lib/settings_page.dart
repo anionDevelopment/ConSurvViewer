@@ -77,7 +77,7 @@ class SettingsPage extends StatelessWidget {
     final Locale? locale = state.settings.locale;
     return ListTile(
       leading: const Icon(Icons.language),
-      title: Text(locale == null ? AppLocalizations.of(context)!.languageSystem : getCultureDisplayName(locale)),
+      title: Text(locale == null ? AppLocalizations.of(context)!.languageSystem : getCultureDisplayName(AppLocalizations.of(context)!, locale)),
       onTap: () => _chooseLanguage(context),
     );
   }
@@ -99,7 +99,7 @@ class SettingsPage extends StatelessWidget {
               children: <Widget>[
                 RadioListTile<Locale?>(title: Text(l10n.languageSystem), value: null),
                 for (final Locale locale in AppLocalizations.supportedLocales)
-                  RadioListTile<Locale?>(title: Text(getCultureDisplayName(locale)), value: locale),
+                  RadioListTile<Locale?>(title: Text(getCultureDisplayName(l10n, locale)), value: locale),
               ],
             ),
           ),
