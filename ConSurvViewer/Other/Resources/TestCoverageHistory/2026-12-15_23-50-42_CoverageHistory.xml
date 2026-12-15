@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<coverage version="1.0" date="2026-12-15_23-50-42" tag="v3.1.6">
+  <assembly name="ConSurvViewer">
+    <class name="ConSurvViewer.app_cultures.dart" coveredlines="162" coverablelines="162" totallines="181" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.app_drawer.dart" coveredlines="27" coverablelines="27" totallines="75" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.app_settings.dart" coveredlines="18" coverablelines="23" totallines="62" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.app_state.dart" coveredlines="1" coverablelines="1" totallines="16" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.app_theme.dart" coveredlines="3" coverablelines="3" totallines="20" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.home_page.dart" coveredlines="28" coverablelines="28" totallines="63" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.main.dart" coveredlines="11" coverablelines="18" totallines="62" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.security.user_certificates.dart" coveredlines="6" coverablelines="6" totallines="21" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.server_edit_page.dart" coveredlines="53" coverablelines="54" totallines="111" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.server_instance_page.dart" coveredlines="7" coverablelines="7" totallines="25" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.servers.con_surv_server.dart" coveredlines="13" coverablelines="15" totallines="43" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.servers.server_repository.dart" coveredlines="26" coverablelines="26" totallines="71" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.servers.server_status_checker.dart" coveredlines="23" coverablelines="27" totallines="69" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.servers.server_status_indicator.dart" coveredlines="28" coverablelines="33" totallines="71" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.servers.server_status_monitor.dart" coveredlines="21" coverablelines="25" totallines="64" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.servers.server_status.dart" coveredlines="4" coverablelines="4" totallines="43" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.servers.server_storage.dart" coveredlines="24" coverablelines="24" totallines="75" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+    <class name="ConSurvViewer.settings_page.dart" coveredlines="81" coverablelines="82" totallines="158" coveredbranches="0" totalbranches="0" coveredcodeelements="0" fullcoveredcodeelements="0" totalcodeelements="0" />
+  </assembly>
+</coverage>

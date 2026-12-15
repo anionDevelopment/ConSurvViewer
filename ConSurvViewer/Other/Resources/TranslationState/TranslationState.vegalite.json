@@ -3307,13 +3307,13 @@
             "language": "th",
             "state": "Initial",
             "state_order": 0,
-            "percentage": 0.7979274611398963
+            "percentage": 0.0
           },
           {
             "language": "th",
             "state": "Translated",
             "state_order": 1,
-            "percentage": 0.20207253886010362
+            "percentage": 1.0
           },
           {
             "language": "th",
@@ -3427,13 +3427,13 @@
             "language": "tr",
             "state": "Initial",
             "state_order": 0,
-            "percentage": 0.7979274611398963
+            "percentage": 0.0
           },
           {
             "language": "tr",
             "state": "Translated",
             "state_order": 1,
-            "percentage": 0.20207253886010362
+            "percentage": 1.0
           },
           {
             "language": "tr",
@@ -3475,13 +3475,13 @@
             "language": "uk",
             "state": "Initial",
             "state_order": 0,
-            "percentage": 0.7979274611398963
+            "percentage": 0.0
           },
           {
             "language": "uk",
             "state": "Translated",
             "state_order": 1,
-            "percentage": 0.20207253886010362
+            "percentage": 1.0
           },
           {
             "language": "uk",
@@ -3499,13 +3499,13 @@
             "language": "ur",
             "state": "Initial",
             "state_order": 0,
-            "percentage": 0.7979274611398963
+            "percentage": 0.0
           },
           {
             "language": "ur",
             "state": "Translated",
             "state_order": 1,
-            "percentage": 0.20207253886010362
+            "percentage": 1.0
           },
           {
             "language": "ur",
@@ -3571,13 +3571,13 @@
             "language": "vi",
             "state": "Initial",
             "state_order": 0,
-            "percentage": 0.7979274611398963
+            "percentage": 0.0
           },
           {
             "language": "vi",
             "state": "Translated",
             "state_order": 1,
-            "percentage": 0.20207253886010362
+            "percentage": 1.0
           },
           {
             "language": "vi",
@@ -4470,7 +4470,7 @@
           },
           {
             "language": "th",
-            "label": "Initial: 80%; Translated: 20%; Reviewed: 0%; Final: 0%"
+            "label": "Initial: 0%; Translated: 100%; Reviewed: 0%; Final: 0%"
           },
           {
             "language": "ti",
@@ -4490,7 +4490,7 @@
           },
           {
             "language": "tr",
-            "label": "Initial: 80%; Translated: 20%; Reviewed: 0%; Final: 0%"
+            "label": "Initial: 0%; Translated: 100%; Reviewed: 0%; Final: 0%"
           },
           {
             "language": "ts",
@@ -4498,11 +4498,11 @@
           },
           {
             "language": "uk",
-            "label": "Initial: 80%; Translated: 20%; Reviewed: 0%; Final: 0%"
+            "label": "Initial: 0%; Translated: 100%; Reviewed: 0%; Final: 0%"
           },
           {
             "language": "ur",
-            "label": "Initial: 80%; Translated: 20%; Reviewed: 0%; Final: 0%"
+            "label": "Initial: 0%; Translated: 100%; Reviewed: 0%; Final: 0%"
           },
           {
             "language": "uz",
@@ -4514,7 +4514,7 @@
           },
           {
             "language": "vi",
-            "label": "Initial: 80%; Translated: 20%; Reviewed: 0%; Final: 0%"
+            "label": "Initial: 0%; Translated: 100%; Reviewed: 0%; Final: 0%"
           },
           {
             "language": "xh",
