@@ -2,237 +2,1161 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="hi">
   <file id="flutterl10n" original="app_en.arb">
     <unit id="home">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Home</source>
-        <target>Home</target>
+        <target>घर</target>
       </segment>
     </unit>
     <unit id="settings">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Settings</source>
-        <target>Settings</target>
+        <target>सेटिंग्स</target>
       </segment>
     </unit>
     <unit id="noServerConfigured">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>No server is configured yet. Add one on the settings-page.</target>
+        <target>सर्वर अभी तक कॉन्फ़िगर नहीं किया गया है। सेटिंग्स पृष्ठ पर एक जोड़ें।.</target>
       </segment>
     </unit>
     <unit id="theme">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Theme</source>
-        <target>Theme</target>
+        <target>विषय</target>
       </segment>
     </unit>
     <unit id="themeSystem">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Follow system</source>
-        <target>Follow system</target>
+        <target>सिस्टम का पालन करें</target>
       </segment>
     </unit>
     <unit id="themeLight">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Light</source>
-        <target>Light</target>
+        <target>प्रकाश</target>
       </segment>
     </unit>
     <unit id="themeDark">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Dark</source>
-        <target>Dark</target>
+        <target>अंधेरा</target>
       </segment>
     </unit>
     <unit id="language">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Language</source>
-        <target>Language</target>
+        <target>भाषा</target>
       </segment>
     </unit>
     <unit id="languageSystem">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>System default</source>
-        <target>System default</target>
+        <target>सिस्टम डिफ़ॉल्ट</target>
       </segment>
     </unit>
     <unit id="servers">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Servers</source>
-        <target>Servers</target>
+        <target>सर्वर</target>
       </segment>
     </unit>
     <unit id="addServer">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add server</source>
-        <target>Add server</target>
+        <target>सर्वर जोड़ें</target>
       </segment>
     </unit>
     <unit id="editServer">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit server</source>
-        <target>Edit server</target>
+        <target>सर्वर संपादित करें</target>
       </segment>
     </unit>
     <unit id="deleteServer">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete server</source>
-        <target>Delete server</target>
+        <target>सर्वर हटाएं</target>
       </segment>
     </unit>
     <unit id="deleteServerQuestion">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Delete this server and its access-token from this device?</target>
+        <target>इस उपकरण से इस सर्वर और इसके एक्सेस टोकन को हटाएं?</target>
       </segment>
     </unit>
     <unit id="cancel">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>रद्द करना</target>
       </segment>
     </unit>
     <unit id="delete">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>डिलीट</target>
       </segment>
     </unit>
     <unit id="save">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save</source>
-        <target>Save</target>
+        <target>सहेजें</target>
       </segment>
     </unit>
     <unit id="copy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Copy</source>
-        <target>Copy</target>
+        <target>कॉपी</target>
       </segment>
     </unit>
     <unit id="close">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Close</source>
-        <target>Close</target>
+        <target>बंद</target>
       </segment>
     </unit>
     <unit id="serverName">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>नाम</target>
       </segment>
     </unit>
     <unit id="serverUrl">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Url</source>
         <target>Url</target>
       </segment>
     </unit>
     <unit id="accessToken">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access-token</source>
-        <target>Access-token</target>
+        <target>प्रवेश टोकन</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Generate it on the settings-page of the web-ui of the server.</target>
+        <target>इसे सर्वर के वेब-ui के सेटिंग-पेज पर जेनरेट करें।.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Show access-token</source>
-        <target>Show access-token</target>
+        <target>एक्सेस टोकन दिखाएं</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hide access-token</source>
-        <target>Hide access-token</target>
+        <target>एक्सेस टोकन छुपाएं</target>
       </segment>
     </unit>
     <unit id="nameRequired">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>A name is required.</source>
-        <target>A name is required.</target>
+        <target>एक नाम की आवश्यकता है।.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>An url which begins with "https://" or "http://" is required.</target>
+        <target>एक यूआरएल जो "https://" या "http://" के साथ शुरू होता है।.</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>An access-token is required.</source>
-        <target>An access-token is required.</target>
+        <target>एक्सेस टोकन की आवश्यकता होती है।.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Available</source>
-        <target>Available</target>
+        <target>उपलब्ध</target>
       </segment>
     </unit>
     <unit id="serverAccessFailed">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Access-token not accepted or tls-problem</target>
+        <target>एक्सेस टोकन स्वीकार नहीं किया जाता है या tls-problem</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not reachable</source>
-        <target>Not reachable</target>
+        <target>पहुंच योग्य नहीं</target>
       </segment>
     </unit>
     <unit id="serverChecking">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Checking</source>
-        <target>Checking</target>
+        <target>जांच</target>
       </segment>
     </unit>
     <unit id="problemInvalidUrl">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>The url of the server is not a valid http- or https-url</target>
+        <target>सर्वर का यूआरएल एक वैध http- या https-url नहीं है</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>The server did not accept the access-token</target>
+        <target>सर्वर ने एक्सेस टोकन स्वीकार नहीं किया</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>The server answered with an unexpected status</target>
+        <target>सर्वर ने अप्रत्याशित स्थिति का उत्तर दिया</target>
       </segment>
     </unit>
     <unit id="problemTls">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>The tls-connection could not be established</target>
+        <target>Tls संयोजन स्थापित नहीं किया जा सकता</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The server did not answer in time</source>
-        <target>The server did not answer in time</target>
+        <target>सर्वर ने समय पर जवाब नहीं दिया</target>
       </segment>
     </unit>
     <unit id="problemNotReachable">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The server is not reachable</source>
-        <target>The server is not reachable</target>
+        <target>सर्वर पहुंच योग्य नहीं है</target>
       </segment>
     </unit>
     <unit id="problemRequestFailed">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The request failed</source>
-        <target>The request failed</target>
+        <target>अनुरोध विफल</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAf">
+      <segment state="translated">
+        <source>Afrikaans</source>
+        <target>Afrikaans</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAm">
+      <segment state="translated">
+        <source>Amharic</source>
+        <target>अम्हारिक</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAr">
+      <segment state="translated">
+        <source>Arabic</source>
+        <target>अरबी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArDz">
+      <segment state="translated">
+        <source>Arabic (Algeria)</source>
+        <target>अरबी (Algeria)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArEg">
+      <segment state="translated">
+        <source>Arabic (Egypt)</source>
+        <target>अरबी (Egypt)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArIq">
+      <segment state="translated">
+        <source>Arabic (Iraq)</source>
+        <target>अरबी (Iraq)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArLy">
+      <segment state="translated">
+        <source>Arabic (Libya)</source>
+        <target>अरबी (Libya)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArMa">
+      <segment state="translated">
+        <source>Arabic (Morocco)</source>
+        <target>अरबी (मोरक्को)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArSd">
+      <segment state="translated">
+        <source>Arabic (Sudan)</source>
+        <target>अरबी (Sudan)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArSy">
+      <segment state="translated">
+        <source>Arabic (Syria)</source>
+        <target>अरबी (Syria)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArTn">
+      <segment state="translated">
+        <source>Arabic (Tunisia)</source>
+        <target>अरबी (Tunisia)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameArYe">
+      <segment state="translated">
+        <source>Arabic (Yemen)</source>
+        <target>अरबी (यीमेन)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAy">
+      <segment state="translated">
+        <source>Aymara</source>
+        <target>Aymara</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameAz">
+      <segment state="translated">
+        <source>Azerbaijani</source>
+        <target>अज़रबैजानी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBe">
+      <segment state="translated">
+        <source>Belarusian</source>
+        <target>बेलारूसी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBg">
+      <segment state="translated">
+        <source>Bulgarian</source>
+        <target>बल्गेरियन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBi">
+      <segment state="translated">
+        <source>Bislama</source>
+        <target>बिस्लामा</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBn">
+      <segment state="translated">
+        <source>Bengali</source>
+        <target>बंगाली</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameBs">
+      <segment state="translated">
+        <source>Bosnian</source>
+        <target>बोस्नियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameCa">
+      <segment state="translated">
+        <source>Catalan</source>
+        <target>कैटलन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameCs">
+      <segment state="translated">
+        <source>Czech</source>
+        <target>चेक</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDa">
+      <segment state="translated">
+        <source>Danish</source>
+        <target>डैनिश</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDe">
+      <segment state="translated">
+        <source>German</source>
+        <target>जर्मन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDeAt">
+      <segment state="translated">
+        <source>German (Austria)</source>
+        <target>जर्मन (ऑस्ट्रिया)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDeCh">
+      <segment state="translated">
+        <source>German (Switzerland)</source>
+        <target>जर्मन (स्विट्जरलैंड)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDv">
+      <segment state="translated">
+        <source>Maldivian</source>
+        <target>मालदीव</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameDz">
+      <segment state="translated">
+        <source>Dzongkha</source>
+        <target>Dzongkha</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEl">
+      <segment state="translated">
+        <source>Greek</source>
+        <target>यूनानी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEn">
+      <segment state="translated">
+        <source>English</source>
+        <target>अंग्रेज़ी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEnCa">
+      <segment state="translated">
+        <source>English (Canada)</source>
+        <target>अंग्रेज़ी (कनाडा)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEnGb">
+      <segment state="translated">
+        <source>English (United Kingdom)</source>
+        <target>अंग्रेज़ी (United Kingdom)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEnIn">
+      <segment state="translated">
+        <source>English (India)</source>
+        <target>अंग्रेज़ी (भारत)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEs">
+      <segment state="translated">
+        <source>Spanish</source>
+        <target>स्पेनिश</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsAr">
+      <segment state="translated">
+        <source>Spanish (Argentina)</source>
+        <target>स्पेनी (Argentina)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsBo">
+      <segment state="translated">
+        <source>Spanish (Bolivia)</source>
+        <target>स्पेनिश (Bolivia)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsCl">
+      <segment state="translated">
+        <source>Spanish (Chile)</source>
+        <target>स्पेनी (चाइल)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsCo">
+      <segment state="translated">
+        <source>Spanish (Colombia)</source>
+        <target>स्पेनिश (कोलम्बिया)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsCr">
+      <segment state="translated">
+        <source>Spanish (Costa Rica)</source>
+        <target>स्पेनी (कोस्टा रिका)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsCu">
+      <segment state="translated">
+        <source>Spanish (Cuba)</source>
+        <target>स्पेनी (Cuba)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsDo">
+      <segment state="translated">
+        <source>Spanish (Dominican Republic)</source>
+        <target>स्पेनी (Dominican Republic)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsEc">
+      <segment state="translated">
+        <source>Spanish (Ecuador)</source>
+        <target>स्पेनी (Ecuador)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsGt">
+      <segment state="translated">
+        <source>Spanish (Guatemala)</source>
+        <target>स्पेनी (Guatemala)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsHn">
+      <segment state="translated">
+        <source>Spanish (Honduras)</source>
+        <target>स्पेनी (होंडुरास)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsMx">
+      <segment state="translated">
+        <source>Spanish (Mexico)</source>
+        <target>स्पेनिश (मेक्सिको)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsNi">
+      <segment state="translated">
+        <source>Spanish (Nicaragua)</source>
+        <target>स्पेनी (निकारागुआ)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsPa">
+      <segment state="translated">
+        <source>Spanish (Panama)</source>
+        <target>स्पेनिश (Panama)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsPe">
+      <segment state="translated">
+        <source>Spanish (Peru)</source>
+        <target>स्पेनी (Peru)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsPy">
+      <segment state="translated">
+        <source>Spanish (Paraguay)</source>
+        <target>स्पेनी (Paraguay)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsSv">
+      <segment state="translated">
+        <source>Spanish (El Salvador)</source>
+        <target>स्पेनी (एल साल्वाडोर)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsUy">
+      <segment state="translated">
+        <source>Spanish (Uruguay)</source>
+        <target>स्पेनिश (Uruguay)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEsVe">
+      <segment state="translated">
+        <source>Spanish (Venezuela)</source>
+        <target>स्पेनी (Venezuela)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameEt">
+      <segment state="translated">
+        <source>Estonian</source>
+        <target>एस्टोनियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFa">
+      <segment state="translated">
+        <source>Persian (Farsi)</source>
+        <target>फ़ारसी (Farsi)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFaAf">
+      <segment state="translated">
+        <source>Persian (Farsi) (Afghanistan)</source>
+        <target>फारसी (फ़ार्सी) (अफगानिस्तान)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFi">
+      <segment state="translated">
+        <source>Finnish</source>
+        <target>फिनिश</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFil">
+      <segment state="translated">
+        <source>Filipino</source>
+        <target>फिलिपिनो</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFj">
+      <segment state="translated">
+        <source>Fijian</source>
+        <target>फ़िजीन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFr">
+      <segment state="translated">
+        <source>French</source>
+        <target>फ्रेंच</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameFrCa">
+      <segment state="translated">
+        <source>French (Canada)</source>
+        <target>फ्रेंच (कनाडा)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameGa">
+      <segment state="translated">
+        <source>Irish</source>
+        <target>आयरिश</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameGn">
+      <segment state="translated">
+        <source>Guaraní</source>
+        <target>गुआराना</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameGu">
+      <segment state="translated">
+        <source>Gujarati</source>
+        <target>गुजराती</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHa">
+      <segment state="translated">
+        <source>Hausa</source>
+        <target>हाउसा</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHe">
+      <segment state="translated">
+        <source>Hebrew</source>
+        <target>हिब्रू</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHi">
+      <segment state="translated">
+        <source>Hindi</source>
+        <target>हिन्दी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHo">
+      <segment state="translated">
+        <source>Hiri Motu</source>
+        <target>हिरी मोतु</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHr">
+      <segment state="translated">
+        <source>Croatian</source>
+        <target>क्रोएशियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHt">
+      <segment state="translated">
+        <source>Haitian Creole</source>
+        <target>हैतीयन क्रेओल</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHu">
+      <segment state="translated">
+        <source>Hungarian</source>
+        <target>हंगेरियन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHy">
+      <segment state="translated">
+        <source>Armenian</source>
+        <target>आर्मेनियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameHz">
+      <segment state="translated">
+        <source>Herero</source>
+        <target>एथेरो</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameId">
+      <segment state="translated">
+        <source>Indonesian</source>
+        <target>इंडोनेशिया</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameIs">
+      <segment state="translated">
+        <source>Icelandic</source>
+        <target>आइसलैंडिक</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameIt">
+      <segment state="translated">
+        <source>Italian</source>
+        <target>इतालवी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameJa">
+      <segment state="translated">
+        <source>Japanese</source>
+        <target>जापानी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameJv">
+      <segment state="translated">
+        <source>Javanese</source>
+        <target>जावानीज़</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKa">
+      <segment state="translated">
+        <source>Georgian</source>
+        <target>जॉर्जियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKg">
+      <segment state="translated">
+        <source>Kikongo</source>
+        <target>Kikongo</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKk">
+      <segment state="translated">
+        <source>Kazakh</source>
+        <target>कज़ाख</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKm">
+      <segment state="translated">
+        <source>Khmer</source>
+        <target>खमेर</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKn">
+      <segment state="translated">
+        <source>Kannada</source>
+        <target>कन्नड़</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKo">
+      <segment state="translated">
+        <source>Korean</source>
+        <target>कोरियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKu">
+      <segment state="translated">
+        <source>Kurdish</source>
+        <target>कुर्द</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameKy">
+      <segment state="translated">
+        <source>Kyrgyz</source>
+        <target>किर्गीज़</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLa">
+      <segment state="translated">
+        <source>Latin</source>
+        <target>लैटिन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLb">
+      <segment state="translated">
+        <source>Luxembourgish</source>
+        <target>लक्ज़मबर्ग</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLn">
+      <segment state="translated">
+        <source>Lingala</source>
+        <target>लंगला</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLo">
+      <segment state="translated">
+        <source>Lao</source>
+        <target>लाओ</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLt">
+      <segment state="translated">
+        <source>Lithuanian</source>
+        <target>लेबनान</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameLv">
+      <segment state="translated">
+        <source>Latvian</source>
+        <target>लातवियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMg">
+      <segment state="translated">
+        <source>Malagasy</source>
+        <target>मालागासी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMh">
+      <segment state="translated">
+        <source>Marshallese</source>
+        <target>मार्शल</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMi">
+      <segment state="translated">
+        <source>Māori</source>
+        <target>माओरी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMk">
+      <segment state="translated">
+        <source>Macedonian</source>
+        <target>मकदूनियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMn">
+      <segment state="translated">
+        <source>Mongolian</source>
+        <target>मंगोलिया</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMr">
+      <segment state="translated">
+        <source>Marathi</source>
+        <target>मराठी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMs">
+      <segment state="translated">
+        <source>Malay</source>
+        <target>मलय</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMt">
+      <segment state="translated">
+        <source>Maltese</source>
+        <target>माल्टीज़</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameMy">
+      <segment state="translated">
+        <source>Burmese</source>
+        <target>बर्मी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNa">
+      <segment state="translated">
+        <source>Nauru</source>
+        <target>नाउरू</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNb">
+      <segment state="translated">
+        <source>Norwegian Bokmål</source>
+        <target>नॉर्वेजियन Bokmål</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNd">
+      <segment state="translated">
+        <source>Northern Ndebele</source>
+        <target>उत्तरी नेडेबेले</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNe">
+      <segment state="translated">
+        <source>Nepali</source>
+        <target>नेपाली</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNg">
+      <segment state="translated">
+        <source>Ndonga</source>
+        <target>हिन्दी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNl">
+      <segment state="translated">
+        <source>Dutch</source>
+        <target>डच</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNn">
+      <segment state="translated">
+        <source>Norwegian Nynorsk</source>
+        <target>नॉर्वे</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNr">
+      <segment state="translated">
+        <source>Southern Ndebele</source>
+        <target>दक्षिणी Ndebele</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameNy">
+      <segment state="translated">
+        <source>Chewa</source>
+        <target>चेवा</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePa">
+      <segment state="translated">
+        <source>Punjabi</source>
+        <target>पंजाबी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePl">
+      <segment state="translated">
+        <source>Polish</source>
+        <target>पोलिश</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePs">
+      <segment state="translated">
+        <source>Pashto</source>
+        <target>पश्तो</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePt">
+      <segment state="translated">
+        <source>Portuguese</source>
+        <target>पुर्तगाली</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePtAo">
+      <segment state="translated">
+        <source>Portuguese (Angola)</source>
+        <target>पुर्तगाली (अंगोला)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePtBr">
+      <segment state="translated">
+        <source>Portuguese (Brazil)</source>
+        <target>पुर्तगाली (ब्राज़ील)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNamePtMz">
+      <segment state="translated">
+        <source>Portuguese (Mozambique)</source>
+        <target>पुर्तगाली (Mozambique)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameQu">
+      <segment state="translated">
+        <source>Quechua</source>
+        <target>कच्छुआ</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRm">
+      <segment state="translated">
+        <source>Romansh</source>
+        <target>रोमांस</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRn">
+      <segment state="translated">
+        <source>Kirundi</source>
+        <target>किरुंडी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRo">
+      <segment state="translated">
+        <source>Romanian</source>
+        <target>रोमानियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRu">
+      <segment state="translated">
+        <source>Russian</source>
+        <target>रूसी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameRw">
+      <segment state="translated">
+        <source>Kinyarwanda</source>
+        <target>Kinyarwanda</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSg">
+      <segment state="translated">
+        <source>Sango</source>
+        <target>सांगो</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSi">
+      <segment state="translated">
+        <source>Sinhala</source>
+        <target>सिंहला</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSk">
+      <segment state="translated">
+        <source>Slovak</source>
+        <target>स्लोवाक</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSl">
+      <segment state="translated">
+        <source>Slovene</source>
+        <target>Slovene</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSm">
+      <segment state="translated">
+        <source>Samoan</source>
+        <target>सामोन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSn">
+      <segment state="translated">
+        <source>Shona</source>
+        <target>शोना</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSo">
+      <segment state="translated">
+        <source>Somali</source>
+        <target>सोमाली</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSq">
+      <segment state="translated">
+        <source>Albanian</source>
+        <target>अल्बानियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSr">
+      <segment state="translated">
+        <source>Serbian</source>
+        <target>सर्बियाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSs">
+      <segment state="translated">
+        <source>Swazi</source>
+        <target>स्वाज़ी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSt">
+      <segment state="translated">
+        <source>Sotho</source>
+        <target>सोथो</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSu">
+      <segment state="translated">
+        <source>Sundanese</source>
+        <target>सोना</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSv">
+      <segment state="translated">
+        <source>Swedish</source>
+        <target>स्वीडिश</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameSw">
+      <segment state="translated">
+        <source>Swahili</source>
+        <target>स्वाहिली</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTa">
+      <segment state="translated">
+        <source>Tamil</source>
+        <target>तमिल</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTe">
+      <segment state="translated">
+        <source>Telugu</source>
+        <target>तेलुगु</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTg">
+      <segment state="translated">
+        <source>Tajik</source>
+        <target>ताजिक</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTh">
+      <segment state="translated">
+        <source>Thai</source>
+        <target>थाई</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTi">
+      <segment state="translated">
+        <source>Tigrinya</source>
+        <target>Tigrinya</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTk">
+      <segment state="translated">
+        <source>Turkmen</source>
+        <target>तुर्कमेन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTn">
+      <segment state="translated">
+        <source>Tswana</source>
+        <target>Tswana</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTo">
+      <segment state="translated">
+        <source>Tongan</source>
+        <target>टोंग</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTr">
+      <segment state="translated">
+        <source>Turkish</source>
+        <target>तुर्की</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameTs">
+      <segment state="translated">
+        <source>Tsonga</source>
+        <target>Tsonga</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameUk">
+      <segment state="translated">
+        <source>Ukrainian</source>
+        <target>यूक्रेनियन</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameUr">
+      <segment state="translated">
+        <source>Urdu</source>
+        <target>उर्दू</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameUz">
+      <segment state="translated">
+        <source>Uzbek</source>
+        <target>उज़्बेक</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameVe">
+      <segment state="translated">
+        <source>Venda</source>
+        <target>वेंडा</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameVi">
+      <segment state="translated">
+        <source>Vietnamese</source>
+        <target>वियतनामी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameXh">
+      <segment state="translated">
+        <source>Xhosa</source>
+        <target>एक्सोसा</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameZh">
+      <segment state="translated">
+        <source>Chinese</source>
+        <target>चीनी</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameZhSg">
+      <segment state="translated">
+        <source>Chinese (Singapore)</source>
+        <target>चीनी (सिंगापुर)</target>
+      </segment>
+    </unit>
+    <unit id="cultureNameZu">
+      <segment state="translated">
+        <source>Zulu</source>
+        <target>Zulu</target>
       </segment>
     </unit>
   </file>

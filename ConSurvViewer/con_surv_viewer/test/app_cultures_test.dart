@@ -7,21 +7,30 @@ import 'package:material_ui/material_ui.dart';
 import 'support/test_app_state.dart';
 
 void main() {
-  test('every language the app is available in has a name of its own', () {
-    final Set<String> languageTags = AppLocalizations.supportedLocales.map((Locale locale) => locale.toLanguageTag()).toSet();
+  test('every language the app is available in is named', () async {
+    final AppLocalizations l10n = await AppLocalizations.delegate.load(const Locale('en'));
 
-    final Set<String> namedLanguageTags = cultureDisplayNames.keys.toSet();
+    for (final Locale locale in AppLocalizations.supportedLocales) {
+      expect(namedCultureTags, contains(locale.toLanguageTag()));
+      expect(getCultureDisplayName(l10n, locale), isNot(locale.toLanguageTag()), reason: 'The language ${locale.toLanguageTag()} has no name.');
+    }
+  });
 
-    expect(namedLanguageTags, languageTags);
+  test('a language is named in the language which is chosen', () async {
+    final AppLocalizations english = await AppLocalizations.delegate.load(const Locale('en'));
+    final AppLocalizations german = await AppLocalizations.delegate.load(const Locale('de'));
+
+    expect(getCultureDisplayName(english, const Locale('fr')), english.cultureNameFr);
+    expect(getCultureDisplayName(german, const Locale('fr')), german.cultureNameFr);
   });
 
   test('a language with a country is restored after a restart of the app', () async {
     final AppSettings settings = (await createTestAppState()).settings;
-    await settings.setLocale(const Locale('zh', 'CN'));
+    await settings.setLocale(const Locale('zh', 'SG'));
 
     final AppSettings restarted = await AppSettings.load();
 
-    expect(restarted.locale, const Locale('zh', 'CN'));
+    expect(restarted.locale, const Locale('zh', 'SG'));
   });
 
   test('following the operating-system again is restored after a restart of the app', () async {

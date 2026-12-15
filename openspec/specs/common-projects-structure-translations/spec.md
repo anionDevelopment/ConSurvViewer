@@ -52,6 +52,16 @@ A text MUST be displayed in the desired-culture if available there, otherwise in
 - **WHEN** the desired-culture is `de-AT` and the text is available neither in `de-AT` nor in `de`
 - **THEN** the text of `en` is displayed
 
+### Requirement: The program uses exactly the translations of the translations-folder
+
+After a successful build of the codeunit, the program MUST use exactly the translations which are in `<codeunit-folder>/Other/Resources/Translations`.
+It MUST NOT use outdated, additional or deviating translations, and no translation of this folder may be missing.
+
+#### Scenario: A translation was changed
+
+- **WHEN** a translation in the translations-folder was added, changed or removed and the codeunit was built successfully
+- **THEN** the program uses the changed state
+
 ### Requirement: CommonTasks.py maintains the translation-files
 
 `<codeunit-folder>/Other/CommonTasks.py` MUST perform the following steps in this order:

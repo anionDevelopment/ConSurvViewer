@@ -3,4 +3,5 @@
 # ".codespellrc" itself is skipped because its comments name false positives.
 # The translated xlf- and arb-files contain texts in other languages, which codespell would report as typos.
 skip = ./.codespellrc,./.git,*/Other/Artifacts,*/Other/Metrics,*/Other/Logs,*/Other/Resources/DependentCodeUnits,*/TestCoverageHistory,*/TestCoverageBadges,*/Other/Resources/Translations/messages.*.xlf,*/lib/l10n/app_??.arb,*/lib/l10n/app_??_??.arb,./.ScriptCollection/Cache,*/bin,*/obj,*/dist,*/build,*/out,*/node_modules,*/.venv,*/venv,*/packages,*/vendor,*/__pycache__,*/.pytest_cache,*/.mypy_cache,*/.angular,*/.vs,*.min.js,*.min.css,*.map,*.svg,*.lock,package-lock.json,*.woff,*.woff2,*.ttf,*.eot,*.pdf,*.log
-ignore-words-list = consurv
+# "nd" is the language-code of North Ndebele, which is one of the languages the app is available in.
+ignore-words-list = consurv,nd

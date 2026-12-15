@@ -1,4 +1,5 @@
 import glob
+import io
 import os
 import shutil
 from PIL import Image
@@ -41,6 +42,30 @@ def get_size_of_picture(file: str) -> tuple[int, int]:
         return picture.size
 
 
+def get_pixels_of_all_frames(picture_file: str | io.BytesIO) -> list[tuple[tuple[int, int], bytes]]:
+    """Returns size and pixels of every frame of the picture-file; an ico-file contains one frame per size."""
+    result: list[tuple[tuple[int, int], bytes]] = []
+    with Image.open(picture_file) as picture:
+        sizes = sorted(picture.info["sizes"]) if picture.format == "ICO" else [picture.size]
+        for size in sizes:
+            if picture.format == "ICO":
+                picture.size = size
+            result.append((size, picture.convert("RGBA").tobytes()))
+    return result
+
+
+def save_if_pixels_changed(picture: Image.Image, file: str, file_format: str, **save_arguments) -> None:
+    """The encoded bytes of a picture-file depend on the version of the encoder, so the file is only written if its pixels
+    change: otherwise every build would change the icon-files although they show exactly the same picture, which would
+    break the idempotency of the pipeline."""
+    encoded_picture = io.BytesIO()
+    picture.save(encoded_picture, file_format, **save_arguments)
+    encoded_picture.seek(0)
+    if get_pixels_of_all_frames(encoded_picture) != get_pixels_of_all_frames(file):
+        with open(file, "wb") as target_file:
+            target_file.write(encoded_picture.getvalue())
+
+
 def use_logo_as_app_icon(codeunit_folder: str, flutter_package_folder: str) -> None:
     """Replaces the app-icons of all platforms and the logo the app shows itself by the logo of the product, which was
     imported as a resource of the codeunit before."""
@@ -51,10 +76,10 @@ def use_logo_as_app_icon(codeunit_folder: str, flutter_package_folder: str) -> N
     logo_without_transparency.alpha_composite(logo)
     logo_without_transparency = logo_without_transparency.convert("RGB")
     for file in get_files(flutter_package_folder, APP_ICON_FILES_WITH_TRANSPARENCY):
-        logo.resize(get_size_of_picture(file), Image.Resampling.LANCZOS).save(file, "PNG")
+        save_if_pixels_changed(logo.resize(get_size_of_picture(file), Image.Resampling.LANCZOS), file, "PNG")
     for file in get_files(flutter_package_folder, APP_ICON_FILES_WITHOUT_TRANSPARENCY):
-        logo_without_transparency.resize(get_size_of_picture(file), Image.Resampling.LANCZOS).save(file, "PNG")
-    logo.save(os.path.join(flutter_package_folder, WINDOWS_APP_ICON_FILE), "ICO", sizes=[(size, size) for size in WINDOWS_APP_ICON_SIZES_IN_PIXELS])
+        save_if_pixels_changed(logo_without_transparency.resize(get_size_of_picture(file), Image.Resampling.LANCZOS), file, "PNG")
+    save_if_pixels_changed(logo, os.path.join(flutter_package_folder, WINDOWS_APP_ICON_FILE), "ICO", sizes=[(size, size) for size in WINDOWS_APP_ICON_SIZES_IN_PIXELS])
     asset_file = os.path.join(flutter_package_folder, LOGO_ASSET_FILE)
     os.makedirs(os.path.dirname(asset_file), exist_ok=True)
     shutil.copyfile(os.path.join(logo_folder, f"{LOGO_NAME}.png"), asset_file)
