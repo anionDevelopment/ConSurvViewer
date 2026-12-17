@@ -47,7 +47,7 @@ class ConSurvViewer extends StatelessWidget {
       listenable: state.settings,
       builder: (BuildContext context, Widget? child) {
         return MaterialApp(
-          title: 'ConSurvViewer',
+          title: 'ConSurv viewer',
           theme: buildThemeOfTheApp(Brightness.light),
           darkTheme: buildThemeOfTheApp(Brightness.dark),
           themeMode: state.settings.themeMode,

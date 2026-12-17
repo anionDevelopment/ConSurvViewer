@@ -1,4 +1,5 @@
 import 'package:con_surv_viewer/app_state.dart';
+import 'package:con_surv_viewer/codeunit_commit_id.dart';
 import 'package:con_surv_viewer/codeunit_version.dart';
 import 'package:con_surv_viewer/l10n/generated/app_localizations.dart';
 import 'package:con_surv_viewer/main.dart';
@@ -20,7 +21,7 @@ void main() {
   testWidgets('the hamburger-menu opens the settings-page with the theme-switch and leads back home', (WidgetTester tester) async {
     final AppState state = await createTestAppState();
     await tester.pumpWidget(ConSurvViewer(state: state));
-    expect(find.text('ConSurvViewer'), findsOneWidget);
+    expect(find.text('ConSurv viewer'), findsOneWidget);
 
     await openPageInTheHamburgerMenu(tester, 'Settings');
 
@@ -133,7 +134,7 @@ void main() {
     await tester.tap(find.byTooltip('Open navigation menu'));
     await tester.pumpAndSettle();
 
-    expect(find.text('v$codeunitVersion'), findsOneWidget);
+    expect(find.text('v$codeunitVersion ($codeunitCommitId)'), findsOneWidget);
   });
 
   testWidgets('pressing the icon of a failed check shows the error, which can be copied', (WidgetTester tester) async {
@@ -150,7 +151,7 @@ void main() {
     await tester.pumpAndSettle();
     const String message = 'The server did not accept the access-token: 401';
 
-    await tester.tap(find.byTooltip('Access-token not accepted or tls-problem'));
+    await tester.tap(find.byIcon(Icons.warning));
     await tester.pumpAndSettle();
 
     expect(find.widgetWithText(SelectableText, message), findsOneWidget);
@@ -166,6 +167,10 @@ void main() {
     await tester.tap(find.text('Office'));
     await tester.pumpAndSettle();
     expect(find.text('Office (https://office.example.com): Available'), findsNothing);
+    // The server is not opened, but the reason is shown instead.
+    expect(find.widgetWithText(SelectableText, 'The server did not accept the access-token: 401'), findsOneWidget);
+    await tester.tap(find.text('Close'));
+    await tester.pumpAndSettle();
 
     await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();

@@ -99,15 +99,41 @@ Directory _failuresDirectory() {
 ///
 /// If `flutter test --update-goldens` was used to run the test (which sets [autoUpdateGoldenFiles]) the baselines are
 /// (re-)generated from the current render instead of being compared against.
+///
+/// [prepare] brings the page into the state which is to be captured (for example it opens the hamburger-menu); it runs
+/// after [app] was mounted, once per theme. [coveredFinders] returns the widgets which are painted over with
+/// [coverColor] in the screenshot and in the baseline, because their content changes with every build (for example the
+/// version): it is called after [prepare] and may therefore find widgets which [prepare] made appear.
 Future<void> expectAppToLookLikeBaseline(
   WidgetTester tester,
   Widget app,
   String baselineName, {
   Size surfaceSize = const Size(1000, 1200),
+  Future<void> Function(WidgetTester tester)? prepare,
+  List<Finder> Function()? coveredFinders,
 }) async {
-  await _expectAppToLookLikeBaselineInTheme(tester, app, 'light-$baselineName', Brightness.light, surfaceSize, 1.0);
-  await _expectAppToLookLikeBaselineInTheme(tester, app, 'dark-$baselineName', Brightness.dark, surfaceSize, 1.0);
+  for (final (String prefix, Brightness brightness) in <(String, Brightness)>[('light-', Brightness.light), ('dark-', Brightness.dark)]) {
+    await _expectAppToLookLikeBaselineInTheme(
+      tester,
+      app,
+      '$prefix$baselineName',
+      brightness,
+      surfaceSize,
+      1.0,
+      prepare: prepare,
+      coveredFinders: coveredFinders,
+    );
+  }
 }
+
+/// The color which covers the parts of a screenshot whose content changes with every build, see
+/// [expectAppToLookLikeBaseline]. It is magenta because that color does not occur in the app, so a cover can never be
+/// mistaken for content.
+const List<int> coverColor = <int>[255, 0, 255];
+
+/// The margin (in logical pixels) around a covered widget which is covered as well, so that antialiasing at its edge
+/// does not leave a trace of the changing content.
+const double _coverMargin = 2;
 
 /// The prefix of the filename of every screenshot for the store-listings of the app. At the end of the build the
 /// baselines whose names start with it are copied into the artifact "PlayStore" and into the fastlane-metadata which
@@ -142,8 +168,10 @@ Future<void> _expectAppToLookLikeBaselineInTheme(
   String themedBaselineName,
   Brightness brightness,
   Size physicalSize,
-  double devicePixelRatio,
-) async {
+  double devicePixelRatio, {
+  Future<void> Function(WidgetTester tester)? prepare,
+  List<Finder> Function()? coveredFinders,
+}) async {
   // The theme [wrapWithApp] shows follows the platform-brightness ([ThemeMode.system]), so setting it here is what
   // selects the light- or the dark-theme for this render.
   tester.platformDispatcher.platformBrightnessTestValue = brightness;
@@ -154,6 +182,14 @@ Future<void> _expectAppToLookLikeBaselineInTheme(
 
   await tester.pumpWidget(app);
   await tester.pumpAndSettle();
+  if (prepare != null) {
+    await prepare(tester);
+    await tester.pumpAndSettle();
+  }
+  // The areas have to be determined before the screenshot is taken, because the widgets are located by the tree.
+  final List<Rect> coveredAreas = <Rect>[
+    for (final Finder finder in coveredFinders?.call() ?? <Finder>[]) tester.getRect(finder).inflate(_coverMargin),
+  ];
 
   // Both calls have to run inside the same `runAsync` (mirroring `matchesGoldenFile`'s own implementation):
   // `toImage`/`toByteData` complete via a real platform-callback, which never fires while only the fake-async zone of
@@ -168,6 +204,10 @@ Future<void> _expectAppToLookLikeBaselineInTheme(
   final img.Image? rendered = img.decodePng(byteData!.buffer.asUint8List());
   if (rendered == null) {
     fail('The screenshot of "$themedBaselineName" could not be decoded as a PNG-image, which should be impossible.');
+  }
+
+  for (final Rect area in coveredAreas) {
+    _cover(rendered, area, devicePixelRatio);
   }
 
   final File baselineFile = File(path.join(_baselinesDirectory().path, '$themedBaselineName.jpg'));
@@ -210,6 +250,19 @@ Future<void> _expectAppToLookLikeBaselineInTheme(
     );
   }
   await _resetTreeForTheNextTheme(tester);
+}
+
+/// Paints [area] (in logical pixels) of [image] with [coverColor].
+void _cover(img.Image image, Rect area, double devicePixelRatio) {
+  final int left = (area.left * devicePixelRatio).floor().clamp(0, image.width);
+  final int right = (area.right * devicePixelRatio).ceil().clamp(0, image.width);
+  final int top = (area.top * devicePixelRatio).floor().clamp(0, image.height);
+  final int bottom = (area.bottom * devicePixelRatio).ceil().clamp(0, image.height);
+  for (int y = top; y < bottom; y++) {
+    for (int x = left; x < right; x++) {
+      image.setPixelRgb(x, y, coverColor[0], coverColor[1], coverColor[2]);
+    }
+  }
 }
 
 /// Tears the rendered widget-tree down between the two theme-runs of [expectAppToLookLikeBaseline], so that the second

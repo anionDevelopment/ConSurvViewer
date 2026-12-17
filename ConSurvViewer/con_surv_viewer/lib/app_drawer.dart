@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'app_state.dart';
+import 'codeunit_commit_id.dart';
 import 'codeunit_version.dart';
 import 'l10n/generated/app_localizations.dart';
 import 'settings_page.dart';
@@ -36,7 +37,7 @@ class AppDrawer extends StatelessWidget {
               // The logo is a picture without a meaning of its own next to the name, so screen-readers skip it.
               const ExcludeSemantics(child: Image(image: AssetImage(logoAsset), width: 40, height: 40)),
               const SizedBox(width: 12),
-              Text('ConSurvViewer', style: Theme.of(context).textTheme.titleSmall),
+              Text('ConSurv viewer', style: Theme.of(context).textTheme.titleSmall),
             ],
           ),
         ),
@@ -48,14 +49,14 @@ class AppDrawer extends StatelessWidget {
 
   Widget _buildVersion(BuildContext context) {
     final ThemeData theme = Theme.of(context);
-    return SafeArea(
-      top: false,
-      child: Align(
-        alignment: AlignmentDirectional.centerStart,
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(28, 8, 16, 12),
-          child: Text('v$codeunitVersion', style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
-        ),
+    // The inset of the system-bars is read from the view, because the drawer or an ancestor may already have removed
+    // it from the MediaQuery; the version must not be covered by the navigation-bar (home-button, back-button).
+    final EdgeInsets systemInsets = EdgeInsets.fromViewPadding(View.of(context).viewPadding, View.of(context).devicePixelRatio);
+    return Align(
+      alignment: AlignmentDirectional.centerStart,
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(28, 8, 16, 12 + systemInsets.bottom),
+        child: Text('v$codeunitVersion ($codeunitCommitId)', style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
       ),
     );
   }
