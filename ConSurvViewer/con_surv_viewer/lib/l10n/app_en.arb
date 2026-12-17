@@ -771,5 +771,72 @@
   "cultureNameZu": "Zulu",
   "@cultureNameZu": {
     "description": "Name of the language or regional variant with the language-tag zu in the language-dialog of the settings-page."
+  },
+  "serverAddress": "Address",
+  "@serverAddress": {
+    "description": "Label of the address of a server on the main-menu of a server."
+  },
+  "actionListCameras": "List cameras",
+  "@actionListCameras": {
+    "description": "Action on the main-menu of a server which opens the list of the cameras of the server."
+  },
+  "cameraListTitle": "Cameras",
+  "@cameraListTitle": {
+    "description": "Title of the page which lists the cameras of a server."
+  },
+  "noCameras": "This server has no cameras.",
+  "@noCameras": {
+    "description": "Shown on the camera-list if the server has no camera."
+  },
+  "cameraListFailed": "The cameras could not be loaded: {detail}",
+  "@cameraListFailed": {
+    "description": "Shown on the camera-list if loading the cameras failed. The placeholder is the technical reason.",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tryAgain": "Try again",
+  "@tryAgain": {
+    "description": "Button which repeats a failed action."
+  },
+  "cameraStateIdle": "Idle",
+  "@cameraStateIdle": {
+    "description": "State of a camera which is available but not recording."
+  },
+  "cameraStateRecording": "Recording",
+  "@cameraStateRecording": {
+    "description": "State of a camera which is currently recording."
+  },
+  "cameraStateUnavailable": "Unavailable",
+  "@cameraStateUnavailable": {
+    "description": "State of a camera which can not be reached by the server."
+  },
+  "cameraStateUnknown": "Unknown",
+  "@cameraStateUnknown": {
+    "description": "State of a camera which the app does not know."
+  },
+  "cameraState": "State: {state}",
+  "@cameraState": {
+    "description": "Line of a camera-entry which shows its state. The placeholder is the translated state.",
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "previewNotAvailable": "No preview",
+  "@previewNotAvailable": {
+    "description": "Alternative text of the preview-image of a camera whose preview could not be loaded."
+  },
+  "liveStreamFailed": "The live stream could not be played: {detail}",
+  "@liveStreamFailed": {
+    "description": "Shown on the camera-view if the live stream could not be played. The placeholder is the technical reason.",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
   }
 }

@@ -4,7 +4,7 @@
     <unit id="home">
       <segment state="translated">
         <source>Home</source>
-        <target>У дома</target>
+        <target>Начало</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -16,7 +16,7 @@
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>Все още няма конфигуриран сървър. Добавяне на един на страницата настройки.</target>
+        <target>Все още не е конфигуриран сървър. Добавете такъв на страницата с настройки.</target>
       </segment>
     </unit>
     <unit id="theme">
@@ -28,19 +28,19 @@
     <unit id="themeSystem">
       <segment state="translated">
         <source>Follow system</source>
-        <target>Следвайте системата</target>
+        <target>Следвай системата</target>
       </segment>
     </unit>
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>Светлина</target>
+        <target>Светла</target>
       </segment>
     </unit>
     <unit id="themeDark">
       <segment state="translated">
         <source>Dark</source>
-        <target>Тъмно</target>
+        <target>Тъмна</target>
       </segment>
     </unit>
     <unit id="language">
@@ -52,7 +52,7 @@
     <unit id="languageSystem">
       <segment state="translated">
         <source>System default</source>
-        <target>По подразбиране на системата</target>
+        <target>Системен по подразбиране</target>
       </segment>
     </unit>
     <unit id="servers">
@@ -64,55 +64,55 @@
     <unit id="addServer">
       <segment state="translated">
         <source>Add server</source>
-        <target>Добавяне на сървър</target>
+        <target>Добави сървър</target>
       </segment>
     </unit>
     <unit id="editServer">
       <segment state="translated">
         <source>Edit server</source>
-        <target>Редактиране на сървър</target>
+        <target>Редактирай сървър</target>
       </segment>
     </unit>
     <unit id="deleteServer">
       <segment state="translated">
         <source>Delete server</source>
-        <target>Изтриване на сървър</target>
+        <target>Изтрий сървър</target>
       </segment>
     </unit>
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Изтриване на сървъра и неговия достъп от това устройство?</target>
+        <target>Да се изтрие ли този сървър и неговият токен за достъп от това устройство?</target>
       </segment>
     </unit>
     <unit id="cancel">
       <segment state="translated">
         <source>Cancel</source>
-        <target>Отмяна</target>
+        <target>Отказ</target>
       </segment>
     </unit>
     <unit id="delete">
       <segment state="translated">
         <source>Delete</source>
-        <target>Изтриване</target>
+        <target>Изтрий</target>
       </segment>
     </unit>
     <unit id="save">
       <segment state="translated">
         <source>Save</source>
-        <target>Запис</target>
+        <target>Запази</target>
       </segment>
     </unit>
     <unit id="copy">
       <segment state="translated">
         <source>Copy</source>
-        <target>Копиране</target>
+        <target>Копирай</target>
       </segment>
     </unit>
     <unit id="close">
       <segment state="translated">
         <source>Close</source>
-        <target>Затваряне</target>
+        <target>Затвори</target>
       </segment>
     </unit>
     <unit id="serverName">
@@ -124,61 +124,61 @@
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Url</target>
+        <target>URL адрес</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>Достъп до данните</target>
+        <target>Токен за достъп</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Генерирайте го на страницата за настройки на уеб-ui на сървъра.</target>
+        <target>Генерирайте го на страницата с настройки в уеб интерфейса на сървъра.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>Показване на достъп</target>
+        <target>Покажи токена за достъп</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
       <segment state="translated">
         <source>Hide access-token</source>
-        <target>Скриване на достъп</target>
+        <target>Скрий токена за достъп</target>
       </segment>
     </unit>
     <unit id="nameRequired">
       <segment state="translated">
         <source>A name is required.</source>
-        <target>Изисква се име.</target>
+        <target>Необходимо е име.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>Изисква се урна, която започва с "https://" или "http://.".</target>
+        <target>Необходим е URL адрес, който започва с „https://“ или „http://“.</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>Изисква се достъп до данните.</target>
+        <target>Необходим е токен за достъп.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
       <segment state="translated">
         <source>Available</source>
-        <target>Налични</target>
+        <target>Достъпен</target>
       </segment>
     </unit>
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Неприет или проблем с достъпа</target>
+        <target>Токенът за достъп не е приет или има проблем с TLS</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
@@ -196,25 +196,25 @@
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>Адресът на сървъра не е валиден http- или https-url</target>
+        <target>URL адресът на сървъра не е валиден http или https адрес</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>Сървърът не е приел достъп</target>
+        <target>Сървърът не прие токена за достъп</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
       <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>Сървърът отговори неочаквано</target>
+        <target>Сървърът отговори с неочакван статус</target>
       </segment>
     </unit>
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>Връзката не може да бъде установена</target>
+        <target>TLS връзката не можа да бъде установена</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
@@ -232,931 +232,1009 @@
     <unit id="problemRequestFailed">
       <segment state="translated">
         <source>The request failed</source>
-        <target>Искането се провали</target>
+        <target>Заявката е неуспешна</target>
       </segment>
     </unit>
     <unit id="cultureNameAf">
       <segment state="translated">
         <source>Afrikaans</source>
-        <target>Африканци</target>
+        <target>африканс</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>Амхарик</target>
+        <target>амхарски</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
       <segment state="translated">
         <source>Arabic</source>
-        <target>АрабскиName</target>
+        <target>арабски</target>
       </segment>
     </unit>
     <unit id="cultureNameArDz">
       <segment state="translated">
         <source>Arabic (Algeria)</source>
-        <target>Арабски (Алжир)</target>
+        <target>арабски (Алжир)</target>
       </segment>
     </unit>
     <unit id="cultureNameArEg">
       <segment state="translated">
         <source>Arabic (Egypt)</source>
-        <target>Арабски (Египет)</target>
+        <target>арабски (Египет)</target>
       </segment>
     </unit>
     <unit id="cultureNameArIq">
       <segment state="translated">
         <source>Arabic (Iraq)</source>
-        <target>Арабски (Iraq)</target>
+        <target>арабски (Ирак)</target>
       </segment>
     </unit>
     <unit id="cultureNameArLy">
       <segment state="translated">
         <source>Arabic (Libya)</source>
-        <target>Арабски (Либия)</target>
+        <target>арабски (Либия)</target>
       </segment>
     </unit>
     <unit id="cultureNameArMa">
       <segment state="translated">
         <source>Arabic (Morocco)</source>
-        <target>Арабски (Мороко)</target>
+        <target>арабски (Мароко)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSd">
       <segment state="translated">
         <source>Arabic (Sudan)</source>
-        <target>Арабски (Судан)</target>
+        <target>арабски (Судан)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSy">
       <segment state="translated">
         <source>Arabic (Syria)</source>
-        <target>Арабски (Сирия)</target>
+        <target>арабски (Сирия)</target>
       </segment>
     </unit>
     <unit id="cultureNameArTn">
       <segment state="translated">
         <source>Arabic (Tunisia)</source>
-        <target>Арабски (тунизийски)</target>
+        <target>арабски (Тунис)</target>
       </segment>
     </unit>
     <unit id="cultureNameArYe">
       <segment state="translated">
         <source>Arabic (Yemen)</source>
-        <target>Арабски (Йемен)</target>
+        <target>арабски (Йемен)</target>
       </segment>
     </unit>
     <unit id="cultureNameAy">
       <segment state="translated">
         <source>Aymara</source>
-        <target>Аймара</target>
+        <target>аймара</target>
       </segment>
     </unit>
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>АзербайджанскиName</target>
+        <target>азербайджански</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
       <segment state="translated">
         <source>Belarusian</source>
-        <target>Беларус</target>
+        <target>беларуски</target>
       </segment>
     </unit>
     <unit id="cultureNameBg">
       <segment state="translated">
         <source>Bulgarian</source>
-        <target>Български</target>
+        <target>български</target>
       </segment>
     </unit>
     <unit id="cultureNameBi">
       <segment state="translated">
         <source>Bislama</source>
-        <target>Бислама</target>
+        <target>бислама</target>
       </segment>
     </unit>
     <unit id="cultureNameBn">
       <segment state="translated">
         <source>Bengali</source>
-        <target>БенгалскиName</target>
+        <target>бенгалски</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
       <segment state="translated">
         <source>Bosnian</source>
-        <target>БосненскиName</target>
+        <target>босненски</target>
       </segment>
     </unit>
     <unit id="cultureNameCa">
       <segment state="translated">
         <source>Catalan</source>
-        <target>КаталунскиName</target>
+        <target>каталонски</target>
       </segment>
     </unit>
     <unit id="cultureNameCs">
       <segment state="translated">
         <source>Czech</source>
-        <target>Чешка</target>
+        <target>чешки</target>
       </segment>
     </unit>
     <unit id="cultureNameDa">
       <segment state="translated">
         <source>Danish</source>
-        <target>Датски</target>
+        <target>датски</target>
       </segment>
     </unit>
     <unit id="cultureNameDe">
       <segment state="translated">
         <source>German</source>
-        <target>Немски</target>
+        <target>немски</target>
       </segment>
     </unit>
     <unit id="cultureNameDeAt">
       <segment state="translated">
         <source>German (Austria)</source>
-        <target>Немски (Австрия)</target>
+        <target>немски (Австрия)</target>
       </segment>
     </unit>
     <unit id="cultureNameDeCh">
       <segment state="translated">
         <source>German (Switzerland)</source>
-        <target>Немски (Швейцария)</target>
+        <target>немски (Швейцария)</target>
       </segment>
     </unit>
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Малдивиан</target>
+        <target>малдивски</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
       <segment state="translated">
         <source>Dzongkha</source>
-        <target>Дзунка</target>
+        <target>дзонгкха</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
       <segment state="translated">
         <source>Greek</source>
-        <target>ГръцкиName</target>
+        <target>гръцки</target>
       </segment>
     </unit>
     <unit id="cultureNameEn">
       <segment state="translated">
         <source>English</source>
-        <target>Английски</target>
+        <target>английски</target>
       </segment>
     </unit>
     <unit id="cultureNameEnCa">
       <segment state="translated">
         <source>English (Canada)</source>
-        <target>Английски (Канада)</target>
+        <target>английски (Канада)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnGb">
       <segment state="translated">
         <source>English (United Kingdom)</source>
-        <target>Английски (Обединено кралство)</target>
+        <target>английски (Обединено кралство)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnIn">
       <segment state="translated">
         <source>English (India)</source>
-        <target>Английски (Индия)</target>
+        <target>английски (Индия)</target>
       </segment>
     </unit>
     <unit id="cultureNameEs">
       <segment state="translated">
         <source>Spanish</source>
-        <target>Испански</target>
+        <target>испански</target>
       </segment>
     </unit>
     <unit id="cultureNameEsAr">
       <segment state="translated">
         <source>Spanish (Argentina)</source>
-        <target>Испански (Аржентина)</target>
+        <target>испански (Аржентина)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsBo">
       <segment state="translated">
         <source>Spanish (Bolivia)</source>
-        <target>Испански (Боливия)</target>
+        <target>испански (Боливия)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCl">
       <segment state="translated">
         <source>Spanish (Chile)</source>
-        <target>Испански (Чили)</target>
+        <target>испански (Чили)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCo">
       <segment state="translated">
         <source>Spanish (Colombia)</source>
-        <target>Испански (Колумбия)</target>
+        <target>испански (Колумбия)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCr">
       <segment state="translated">
         <source>Spanish (Costa Rica)</source>
-        <target>Испански (Коста Рика)</target>
+        <target>испански (Коста Рика)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCu">
       <segment state="translated">
         <source>Spanish (Cuba)</source>
-        <target>Испански (Куба)</target>
+        <target>испански (Куба)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsDo">
       <segment state="translated">
         <source>Spanish (Dominican Republic)</source>
-        <target>Испански (Доминикска република)</target>
+        <target>испански (Доминиканска република)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsEc">
       <segment state="translated">
         <source>Spanish (Ecuador)</source>
-        <target>Испански (Ecuador)</target>
+        <target>испански (Еквадор)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsGt">
       <segment state="translated">
         <source>Spanish (Guatemala)</source>
-        <target>Испански (Guatemala)</target>
+        <target>испански (Гватемала)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsHn">
       <segment state="translated">
         <source>Spanish (Honduras)</source>
-        <target>Испански (Хондура)</target>
+        <target>испански (Хондурас)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsMx">
       <segment state="translated">
         <source>Spanish (Mexico)</source>
-        <target>Испански (Мексико)</target>
+        <target>испански (Мексико)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsNi">
       <segment state="translated">
         <source>Spanish (Nicaragua)</source>
-        <target>Испански (Никарагуа)</target>
+        <target>испански (Никарагуа)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPa">
       <segment state="translated">
         <source>Spanish (Panama)</source>
-        <target>Испански (Панама)</target>
+        <target>испански (Панама)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPe">
       <segment state="translated">
         <source>Spanish (Peru)</source>
-        <target>Испански (Перу)</target>
+        <target>испански (Перу)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPy">
       <segment state="translated">
         <source>Spanish (Paraguay)</source>
-        <target>Испански (Paraguay)</target>
+        <target>испански (Парагвай)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsSv">
       <segment state="translated">
         <source>Spanish (El Salvador)</source>
-        <target>Испански (Ел Салвадор)</target>
+        <target>испански (Салвадор)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsUy">
       <segment state="translated">
         <source>Spanish (Uruguay)</source>
-        <target>Испански (Уругвай)</target>
+        <target>испански (Уругвай)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsVe">
       <segment state="translated">
         <source>Spanish (Venezuela)</source>
-        <target>Испански (Венезуела)</target>
+        <target>испански (Венецуела)</target>
       </segment>
     </unit>
     <unit id="cultureNameEt">
       <segment state="translated">
         <source>Estonian</source>
-        <target>Естонски</target>
+        <target>естонски</target>
       </segment>
     </unit>
     <unit id="cultureNameFa">
       <segment state="translated">
         <source>Persian (Farsi)</source>
-        <target>Персиец (Фарси)</target>
+        <target>персийски (фарси)</target>
       </segment>
     </unit>
     <unit id="cultureNameFaAf">
       <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>Персиец (Farsi) (Афганистан)</target>
+        <target>персийски (фарси) (Афганистан)</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
       <segment state="translated">
         <source>Finnish</source>
-        <target>Фински</target>
+        <target>фински</target>
       </segment>
     </unit>
     <unit id="cultureNameFil">
       <segment state="translated">
         <source>Filipino</source>
-        <target>ФилипинскиName</target>
+        <target>филипински</target>
       </segment>
     </unit>
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>Фиджи</target>
+        <target>фиджийски</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
       <segment state="translated">
         <source>French</source>
-        <target>Френски</target>
+        <target>френски</target>
       </segment>
     </unit>
     <unit id="cultureNameFrCa">
       <segment state="translated">
         <source>French (Canada)</source>
-        <target>Френски (Канада)</target>
+        <target>френски (Канада)</target>
       </segment>
     </unit>
     <unit id="cultureNameGa">
       <segment state="translated">
         <source>Irish</source>
-        <target>Ирландски</target>
+        <target>ирландски</target>
       </segment>
     </unit>
     <unit id="cultureNameGn">
       <segment state="translated">
         <source>Guaraní</source>
-        <target>Guaraní</target>
+        <target>гуарани</target>
       </segment>
     </unit>
     <unit id="cultureNameGu">
       <segment state="translated">
         <source>Gujarati</source>
-        <target>Гуджарати</target>
+        <target>гуджарати</target>
       </segment>
     </unit>
     <unit id="cultureNameHa">
       <segment state="translated">
         <source>Hausa</source>
-        <target>Хауса</target>
+        <target>хауса</target>
       </segment>
     </unit>
     <unit id="cultureNameHe">
       <segment state="translated">
         <source>Hebrew</source>
-        <target>Иврит</target>
+        <target>иврит</target>
       </segment>
     </unit>
     <unit id="cultureNameHi">
       <segment state="translated">
         <source>Hindi</source>
-        <target>Хинди</target>
+        <target>хинди</target>
       </segment>
     </unit>
     <unit id="cultureNameHo">
       <segment state="translated">
         <source>Hiri Motu</source>
-        <target>Хири Моту</target>
+        <target>хири моту</target>
       </segment>
     </unit>
     <unit id="cultureNameHr">
       <segment state="translated">
         <source>Croatian</source>
-        <target>Хърватски</target>
+        <target>хърватски</target>
       </segment>
     </unit>
     <unit id="cultureNameHt">
       <segment state="translated">
         <source>Haitian Creole</source>
-        <target>Хаитски креол</target>
+        <target>хаитянски креолски</target>
       </segment>
     </unit>
     <unit id="cultureNameHu">
       <segment state="translated">
         <source>Hungarian</source>
-        <target>Унгарски</target>
+        <target>унгарски</target>
       </segment>
     </unit>
     <unit id="cultureNameHy">
       <segment state="translated">
         <source>Armenian</source>
-        <target>АрменскиName</target>
+        <target>арменски</target>
       </segment>
     </unit>
     <unit id="cultureNameHz">
       <segment state="translated">
         <source>Herero</source>
-        <target>Ето</target>
+        <target>хереро</target>
       </segment>
     </unit>
     <unit id="cultureNameId">
       <segment state="translated">
         <source>Indonesian</source>
-        <target>Индонезия</target>
+        <target>индонезийски</target>
       </segment>
     </unit>
     <unit id="cultureNameIs">
       <segment state="translated">
         <source>Icelandic</source>
-        <target>Исландия</target>
+        <target>исландски</target>
       </segment>
     </unit>
     <unit id="cultureNameIt">
       <segment state="translated">
         <source>Italian</source>
-        <target>Италиански</target>
+        <target>италиански</target>
       </segment>
     </unit>
     <unit id="cultureNameJa">
       <segment state="translated">
         <source>Japanese</source>
-        <target>ЯпонскиName</target>
+        <target>японски</target>
       </segment>
     </unit>
     <unit id="cultureNameJv">
       <segment state="translated">
         <source>Javanese</source>
-        <target>Яванес</target>
+        <target>явански</target>
       </segment>
     </unit>
     <unit id="cultureNameKa">
       <segment state="translated">
         <source>Georgian</source>
-        <target>Грузия</target>
+        <target>грузински</target>
       </segment>
     </unit>
     <unit id="cultureNameKg">
       <segment state="translated">
         <source>Kikongo</source>
-        <target>Киконго</target>
+        <target>киконго</target>
       </segment>
     </unit>
     <unit id="cultureNameKk">
       <segment state="translated">
         <source>Kazakh</source>
-        <target>Казак</target>
+        <target>казахски</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
       <segment state="translated">
         <source>Khmer</source>
-        <target>Khmer</target>
+        <target>кхмерски</target>
       </segment>
     </unit>
     <unit id="cultureNameKn">
       <segment state="translated">
         <source>Kannada</source>
-        <target>Канада</target>
+        <target>каннада</target>
       </segment>
     </unit>
     <unit id="cultureNameKo">
       <segment state="translated">
         <source>Korean</source>
-        <target>КорейскиName</target>
+        <target>корейски</target>
       </segment>
     </unit>
     <unit id="cultureNameKu">
       <segment state="translated">
         <source>Kurdish</source>
-        <target>КюрдскиName</target>
+        <target>кюрдски</target>
       </segment>
     </unit>
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Киргизка република</target>
+        <target>киргизки</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
       <segment state="translated">
         <source>Latin</source>
-        <target>ЛатинскиName</target>
+        <target>латински</target>
       </segment>
     </unit>
     <unit id="cultureNameLb">
       <segment state="translated">
         <source>Luxembourgish</source>
-        <target>Люксембургски</target>
+        <target>люксембургски</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
       <segment state="translated">
         <source>Lingala</source>
-        <target>Лингала</target>
+        <target>лингала</target>
       </segment>
     </unit>
     <unit id="cultureNameLo">
       <segment state="translated">
         <source>Lao</source>
-        <target>Лао</target>
+        <target>лаоски</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
       <segment state="translated">
         <source>Lithuanian</source>
-        <target>Литовски</target>
+        <target>литовски</target>
       </segment>
     </unit>
     <unit id="cultureNameLv">
       <segment state="translated">
         <source>Latvian</source>
-        <target>Латвиец</target>
+        <target>латвийски</target>
       </segment>
     </unit>
     <unit id="cultureNameMg">
       <segment state="translated">
         <source>Malagasy</source>
-        <target>Мадагаскар</target>
+        <target>малагаски</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
       <segment state="translated">
         <source>Marshallese</source>
-        <target>Маршалезе</target>
+        <target>маршалски</target>
       </segment>
     </unit>
     <unit id="cultureNameMi">
       <segment state="translated">
         <source>Māori</source>
-        <target>Маори</target>
+        <target>маори</target>
       </segment>
     </unit>
     <unit id="cultureNameMk">
       <segment state="translated">
         <source>Macedonian</source>
-        <target>Македонски</target>
+        <target>македонски</target>
       </segment>
     </unit>
     <unit id="cultureNameMn">
       <segment state="translated">
         <source>Mongolian</source>
-        <target>МонголскиName</target>
+        <target>монголски</target>
       </segment>
     </unit>
     <unit id="cultureNameMr">
       <segment state="translated">
         <source>Marathi</source>
-        <target>Марати</target>
+        <target>маратхи</target>
       </segment>
     </unit>
     <unit id="cultureNameMs">
       <segment state="translated">
         <source>Malay</source>
-        <target>Малий</target>
+        <target>малайски</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
       <segment state="translated">
         <source>Maltese</source>
-        <target>Малтийски</target>
+        <target>малтийски</target>
       </segment>
     </unit>
     <unit id="cultureNameMy">
       <segment state="translated">
         <source>Burmese</source>
-        <target>Бирмански</target>
+        <target>бирмански</target>
       </segment>
     </unit>
     <unit id="cultureNameNa">
       <segment state="translated">
         <source>Nauru</source>
-        <target>Науру</target>
+        <target>науруански</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
       <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>Норвежки език Bokmål</target>
+        <target>норвежки букмол</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
       <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>Северна Небела</target>
+        <target>северен ндебеле</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
       <segment state="translated">
         <source>Nepali</source>
-        <target>НепалскиName</target>
+        <target>непалски</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
       <segment state="translated">
         <source>Ndonga</source>
-        <target>Ндонга</target>
+        <target>ндонга</target>
       </segment>
     </unit>
     <unit id="cultureNameNl">
       <segment state="translated">
         <source>Dutch</source>
-        <target>Холандски</target>
+        <target>нидерландски</target>
       </segment>
     </unit>
     <unit id="cultureNameNn">
       <segment state="translated">
         <source>Norwegian Nynorsk</source>
-        <target>Норвежки Nynorsk</target>
+        <target>норвежки нюнорск</target>
       </segment>
     </unit>
     <unit id="cultureNameNr">
       <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>Южна Ндебела</target>
+        <target>южен ндебеле</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
       <segment state="translated">
         <source>Chewa</source>
-        <target>Чева</target>
+        <target>чева</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
       <segment state="translated">
         <source>Punjabi</source>
-        <target>Пънджаби</target>
+        <target>пенджабски</target>
       </segment>
     </unit>
     <unit id="cultureNamePl">
       <segment state="translated">
         <source>Polish</source>
-        <target>Полски</target>
+        <target>полски</target>
       </segment>
     </unit>
     <unit id="cultureNamePs">
       <segment state="translated">
         <source>Pashto</source>
-        <target>Pashto</target>
+        <target>пущу</target>
       </segment>
     </unit>
     <unit id="cultureNamePt">
       <segment state="translated">
         <source>Portuguese</source>
-        <target>Португалски</target>
+        <target>португалски</target>
       </segment>
     </unit>
     <unit id="cultureNamePtAo">
       <segment state="translated">
         <source>Portuguese (Angola)</source>
-        <target>Португалски (Ангола)</target>
+        <target>португалски (Ангола)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtBr">
       <segment state="translated">
         <source>Portuguese (Brazil)</source>
-        <target>Португалски (Бразил)</target>
+        <target>португалски (Бразилия)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtMz">
       <segment state="translated">
         <source>Portuguese (Mozambique)</source>
-        <target>Португалски (Mozambique)</target>
+        <target>португалски (Мозамбик)</target>
       </segment>
     </unit>
     <unit id="cultureNameQu">
       <segment state="translated">
         <source>Quechua</source>
-        <target>Кечуа</target>
+        <target>кечуа</target>
       </segment>
     </unit>
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>Римляни</target>
+        <target>реторомански</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
       <segment state="translated">
         <source>Kirundi</source>
-        <target>Kirundi</target>
+        <target>кирунди</target>
       </segment>
     </unit>
     <unit id="cultureNameRo">
       <segment state="translated">
         <source>Romanian</source>
-        <target>Румънски</target>
+        <target>румънски</target>
       </segment>
     </unit>
     <unit id="cultureNameRu">
       <segment state="translated">
         <source>Russian</source>
-        <target>Руски</target>
+        <target>руски</target>
       </segment>
     </unit>
     <unit id="cultureNameRw">
       <segment state="translated">
         <source>Kinyarwanda</source>
-        <target>Кинярванда</target>
+        <target>киняруанда</target>
       </segment>
     </unit>
     <unit id="cultureNameSg">
       <segment state="translated">
         <source>Sango</source>
-        <target>Санго</target>
+        <target>санго</target>
       </segment>
     </unit>
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>Синхала</target>
+        <target>синхалски</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
       <segment state="translated">
         <source>Slovak</source>
-        <target>Словакия</target>
+        <target>словашки</target>
       </segment>
     </unit>
     <unit id="cultureNameSl">
       <segment state="translated">
         <source>Slovene</source>
-        <target>Словения</target>
+        <target>словенски</target>
       </segment>
     </unit>
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>СамоанскиName</target>
+        <target>самоански</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
       <segment state="translated">
         <source>Shona</source>
-        <target>Шона</target>
+        <target>шона</target>
       </segment>
     </unit>
     <unit id="cultureNameSo">
       <segment state="translated">
         <source>Somali</source>
-        <target>Сомалия</target>
+        <target>сомалийски</target>
       </segment>
     </unit>
     <unit id="cultureNameSq">
       <segment state="translated">
         <source>Albanian</source>
-        <target>АлбанскиName</target>
+        <target>албански</target>
       </segment>
     </unit>
     <unit id="cultureNameSr">
       <segment state="translated">
         <source>Serbian</source>
-        <target>Сръбски</target>
+        <target>сръбски</target>
       </segment>
     </unit>
     <unit id="cultureNameSs">
       <segment state="translated">
         <source>Swazi</source>
-        <target>Свази</target>
+        <target>свази</target>
       </segment>
     </unit>
     <unit id="cultureNameSt">
       <segment state="translated">
         <source>Sotho</source>
-        <target>Сото</target>
+        <target>сото</target>
       </segment>
     </unit>
     <unit id="cultureNameSu">
       <segment state="translated">
         <source>Sundanese</source>
-        <target>СунданскиName</target>
+        <target>сундански</target>
       </segment>
     </unit>
     <unit id="cultureNameSv">
       <segment state="translated">
         <source>Swedish</source>
-        <target>Швеция</target>
+        <target>шведски</target>
       </segment>
     </unit>
     <unit id="cultureNameSw">
       <segment state="translated">
         <source>Swahili</source>
-        <target>Суахили</target>
+        <target>суахили</target>
       </segment>
     </unit>
     <unit id="cultureNameTa">
       <segment state="translated">
         <source>Tamil</source>
-        <target>Тамил</target>
+        <target>тамилски</target>
       </segment>
     </unit>
     <unit id="cultureNameTe">
       <segment state="translated">
         <source>Telugu</source>
-        <target>Телугу</target>
+        <target>телугу</target>
       </segment>
     </unit>
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>Таджик</target>
+        <target>таджикски</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
       <segment state="translated">
         <source>Thai</source>
-        <target>ТайландскиName</target>
+        <target>тайландски</target>
       </segment>
     </unit>
     <unit id="cultureNameTi">
       <segment state="translated">
         <source>Tigrinya</source>
-        <target>Тигрения</target>
+        <target>тигриня</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>Турчин</target>
+        <target>туркменски</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
       <segment state="translated">
         <source>Tswana</source>
-        <target>Цвана</target>
+        <target>тсвана</target>
       </segment>
     </unit>
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>Тонган</target>
+        <target>тонгански</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
       <segment state="translated">
         <source>Turkish</source>
-        <target>ТурскиName</target>
+        <target>турски</target>
       </segment>
     </unit>
     <unit id="cultureNameTs">
       <segment state="translated">
         <source>Tsonga</source>
-        <target>Цонга</target>
+        <target>цонга</target>
       </segment>
     </unit>
     <unit id="cultureNameUk">
       <segment state="translated">
         <source>Ukrainian</source>
-        <target>Украински</target>
+        <target>украински</target>
       </segment>
     </unit>
     <unit id="cultureNameUr">
       <segment state="translated">
         <source>Urdu</source>
-        <target>Urdu</target>
+        <target>урду</target>
       </segment>
     </unit>
     <unit id="cultureNameUz">
       <segment state="translated">
         <source>Uzbek</source>
-        <target>Узбек</target>
+        <target>узбекски</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
       <segment state="translated">
         <source>Venda</source>
-        <target>Venda</target>
+        <target>венда</target>
       </segment>
     </unit>
     <unit id="cultureNameVi">
       <segment state="translated">
         <source>Vietnamese</source>
-        <target>ВиетнамскиName</target>
+        <target>виетнамски</target>
       </segment>
     </unit>
     <unit id="cultureNameXh">
       <segment state="translated">
         <source>Xhosa</source>
-        <target>Xhosa</target>
+        <target>кхоса</target>
       </segment>
     </unit>
     <unit id="cultureNameZh">
       <segment state="translated">
         <source>Chinese</source>
-        <target>Китайски</target>
+        <target>китайски</target>
       </segment>
     </unit>
     <unit id="cultureNameZhSg">
       <segment state="translated">
         <source>Chinese (Singapore)</source>
-        <target>Китайски (Сингапур)</target>
+        <target>китайски (Сингапур)</target>
       </segment>
     </unit>
     <unit id="cultureNameZu">
       <segment state="translated">
         <source>Zulu</source>
-        <target>Зулу</target>
+        <target>зулуски</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>Адрес</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>Списък с камери</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>Камери</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>Този сървър няма камери.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListFailed">
+      <segment state="translated">
+        <source>The cameras could not be loaded: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
+        <target>Камерите не можаха да бъдат заредени: <ph id="0" equiv="{detail}" disp="{detail}" /></target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>Опитай отново</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>Бездействие</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>Записва</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>Недостъпна</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>Неизвестно</target>
+      </segment>
+    </unit>
+    <unit id="cameraState">
+      <segment state="translated">
+        <source>State: <ph id="0" equiv="{state}" disp="{state}" /></source>
+        <target>Състояние: <ph id="0" equiv="{state}" disp="{state}" /></target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>Няма преглед</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamFailed">
+      <segment state="translated">
+        <source>The live stream could not be played: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
+        <target>Предаването на живо не можа да бъде пуснато: <ph id="0" equiv="{detail}" disp="{detail}" /></target>
       </segment>
     </unit>
   </file>

@@ -60,6 +60,9 @@ dependencies:
   # lib/servers/server_storage.dart).
   flutter_secure_storage: 11.2.0
 
+  # Plays the live stream (HLS) of a camera (see lib/cameras/live_stream_player.dart).
+  video_player: 2.14.1
+
 dev_dependencies:
   flutter_test:
     sdk: flutter

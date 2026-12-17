@@ -174,6 +174,49 @@ void main() {
 
     await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();
-    expect(find.text('Home (https://surveillance.example.com): Available'), findsOneWidget);
+    expect(find.text('https://surveillance.example.com'), findsWidgets);
+    expect(find.text('Address'), findsOneWidget);
+    expect(find.text('List cameras'), findsOneWidget);
+  });
+
+  testWidgets('the main-menu of a server lists the cameras and a camera opens its live stream', (WidgetTester tester) async {
+    final AppState state = await createTestAppState(servers: exampleServers, statuses: exampleStatuses);
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Home'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('List cameras'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Cameras'), findsOneWidget);
+    expect(find.text('Front door'), findsOneWidget);
+    expect(find.text('State: Recording'), findsOneWidget);
+    expect(find.text('Garden'), findsOneWidget);
+    expect(find.text('State: Idle'), findsOneWidget);
+    expect(find.text('State: Unavailable'), findsOneWidget);
+    // One preview per camera; the one which can not be loaded is replaced by an icon.
+    expect(find.byType(Image), findsNWidgets(2));
+    expect(find.byIcon(Icons.videocam_off), findsOneWidget);
+
+    await tester.tap(find.text('Garden'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Live stream: https://surveillance.example.com/stream/c2.m3u8'), findsOneWidget);
+  });
+
+  testWidgets('the camera-list shows why the cameras could not be loaded and loads them again on request', (WidgetTester tester) async {
+    final FakeCameraApi failing = FakeCameraApi(listingError: 'Unexpected status 500');
+    final AppState state = await createTestAppState(servers: exampleServers, statuses: exampleStatuses, cameraApi: failing);
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Home'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('List cameras'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('The cameras could not be loaded: Unexpected status 500'), findsOneWidget);
+    expect(find.text('Try again'), findsOneWidget);
   });
 }

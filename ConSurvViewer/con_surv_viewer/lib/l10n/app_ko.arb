@@ -192,5 +192,18 @@
   "cultureNameXh": "사이트맵",
   "cultureNameZh": "한국어",
   "cultureNameZhSg": "중국 (싱가포르)",
-  "cultureNameZu": "사이트맵"
+  "cultureNameZu": "사이트맵",
+  "serverAddress": "Address",
+  "actionListCameras": "List cameras",
+  "cameraListTitle": "Cameras",
+  "noCameras": "This server has no cameras.",
+  "cameraListFailed": "The cameras could not be loaded: {detail}",
+  "tryAgain": "Try again",
+  "cameraStateIdle": "Idle",
+  "cameraStateRecording": "Recording",
+  "cameraStateUnavailable": "Unavailable",
+  "cameraStateUnknown": "Unknown",
+  "cameraState": "State: {state}",
+  "previewNotAvailable": "No preview",
+  "liveStreamFailed": "The live stream could not be played: {detail}"
 }

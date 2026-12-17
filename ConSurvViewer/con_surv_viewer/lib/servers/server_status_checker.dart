@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'con_surv_api.dart';
 import 'con_surv_server.dart';
 import 'server_status.dart';
 
@@ -19,24 +20,15 @@ abstract interface class ServerStatusChecker {
 class ConSurvServerStatusChecker implements ServerStatusChecker {
   ConSurvServerStatusChecker({this.timeout = const Duration(seconds: 10)});
 
-  /// The major-version of the api of ConSurv which the app uses.
-  static const int apiMajorVersion = 3;
-
-  /// The name of the http-header in which ConSurv expects the access-token.
-  static const String accessTokenHeaderName = 'X-AccessToken';
-
   /// How long the check waits for the server.
   final Duration timeout;
 
   @override
   Future<ServerStatus> check(ConSurvServer server) async {
-    final Uri? baseUri = Uri.tryParse(server.url);
-    if (baseUri == null || !(baseUri.isScheme('http') || baseUri.isScheme('https')) || baseUri.host.isEmpty) {
+    final Uri? uri = conSurvApiUri(server, 'CameraController/Cameras');
+    if (uri == null) {
       return ServerStatus.unreachable(ServerProblem.invalidUrl, server.url);
     }
-    final Uri uri = baseUri.replace(
-      path: '${_withoutTrailingSlash(baseUri.path)}/API/v$apiMajorVersion/CameraController/Cameras',
-    );
     final HttpClient client = HttpClient()..connectionTimeout = timeout;
     try {
       final HttpClientRequest request = await client.getUrl(uri).timeout(timeout);
@@ -61,9 +53,5 @@ class ConSurvServerStatusChecker implements ServerStatusChecker {
     } finally {
       client.close(force: true);
     }
-  }
-
-  static String _withoutTrailingSlash(String path) {
-    return path.endsWith('/') ? path.substring(0, path.length - 1) : path;
   }
 }

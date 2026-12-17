@@ -4,19 +4,19 @@
     <unit id="home">
       <segment state="translated">
         <source>Home</source>
-        <target>Σπίτι</target>
+        <target>Αρχική</target>
       </segment>
     </unit>
     <unit id="settings">
       <segment state="translated">
         <source>Settings</source>
-        <target>Settings</target>
+        <target>Ρυθμίσεις</target>
       </segment>
     </unit>
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>Κανένας εξυπηρετητής δεν έχει ρυθμιστεί ακόμα. Προσθέστε ένα στη σελίδα ρυθμίσεων.</target>
+        <target>Δεν έχει ρυθμιστεί ακόμα κανένας διακομιστής. Προσθέστε έναν στη σελίδα ρυθμίσεων.</target>
       </segment>
     </unit>
     <unit id="theme">
@@ -28,13 +28,13 @@
     <unit id="themeSystem">
       <segment state="translated">
         <source>Follow system</source>
-        <target>Σύστημα παρακολούθησης</target>
+        <target>Ακολουθία συστήματος</target>
       </segment>
     </unit>
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>Φως</target>
+        <target>Φωτεινό</target>
       </segment>
     </unit>
     <unit id="themeDark">
@@ -52,37 +52,37 @@
     <unit id="languageSystem">
       <segment state="translated">
         <source>System default</source>
-        <target>Προκαθορισμένο σύστημα</target>
+        <target>Προεπιλογή συστήματος</target>
       </segment>
     </unit>
     <unit id="servers">
       <segment state="translated">
         <source>Servers</source>
-        <target>Εξυπηρετητές</target>
+        <target>Διακομιστές</target>
       </segment>
     </unit>
     <unit id="addServer">
       <segment state="translated">
         <source>Add server</source>
-        <target>Προσθήκη εξυπηρετητή</target>
+        <target>Προσθήκη διακομιστή</target>
       </segment>
     </unit>
     <unit id="editServer">
       <segment state="translated">
         <source>Edit server</source>
-        <target>Επεξεργασία εξυπηρετητή</target>
+        <target>Επεξεργασία διακομιστή</target>
       </segment>
     </unit>
     <unit id="deleteServer">
       <segment state="translated">
         <source>Delete server</source>
-        <target>Διαγραφή εξυπηρετητή</target>
+        <target>Διαγραφή διακομιστή</target>
       </segment>
     </unit>
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Διαγράψτε αυτόν τον εξυπηρετητή και το σημείο πρόσβασής του από αυτή τη συσκευή?</target>
+        <target>Να διαγραφούν αυτός ο διακομιστής και το διακριτικό πρόσβασής του από αυτή τη συσκευή;</target>
       </segment>
     </unit>
     <unit id="cancel">
@@ -124,67 +124,67 @@
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Ουρλ</target>
+        <target>URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>Πόρτα πρόσβασης</target>
+        <target>Διακριτικό πρόσβασης</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Δημιουργία της στη σελίδα ρυθμίσεων του web-ui του εξυπηρετητή.</target>
+        <target>Δημιουργήστε το στη σελίδα ρυθμίσεων του web-ui του διακομιστή.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>Εμφάνιση σύνδεσης</target>
+        <target>Εμφάνιση διακριτικού πρόσβασης</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
       <segment state="translated">
         <source>Hide access-token</source>
-        <target>Απόκρυψη σημείου πρόσβασης</target>
+        <target>Απόκρυψη διακριτικού πρόσβασης</target>
       </segment>
     </unit>
     <unit id="nameRequired">
       <segment state="translated">
         <source>A name is required.</source>
-        <target>Απαιτείται ένα όνομα.</target>
+        <target>Απαιτείται όνομα.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>Απαιτείται ένα url που αρχίζει με "https://" ή "http://".</target>
+        <target>Απαιτείται URL που αρχίζει με "https://" ή "http://".</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>Απαιτείται πρόσβαση.</target>
+        <target>Απαιτείται διακριτικό πρόσβασης.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
       <segment state="translated">
         <source>Available</source>
-        <target>Διαθέσιμο</target>
+        <target>Διαθέσιμος</target>
       </segment>
     </unit>
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Δεν είναι αποδεκτή η πρόσβαση ή το πρόβλημα</target>
+        <target>Το διακριτικό πρόσβασης δεν έγινε αποδεκτό ή πρόβλημα TLS</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
       <segment state="translated">
         <source>Not reachable</source>
-        <target>Μη προσβάσιμο</target>
+        <target>Μη προσβάσιμος</target>
       </segment>
     </unit>
     <unit id="serverChecking">
@@ -196,55 +196,55 @@
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>Το url του εξυπηρετητή δεν είναι έγκυρο http- or https- url</target>
+        <target>Το URL του διακομιστή δεν είναι έγκυρο URL http ή https</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>Ο εξυπηρετητής δεν δέχτηκε το σημείο πρόσβασης</target>
+        <target>Ο διακομιστής δεν δέχτηκε το διακριτικό πρόσβασης</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
       <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>Ο εξυπηρετητής απάντησε με απρόσμενη κατάσταση</target>
+        <target>Ο διακομιστής απάντησε με μη αναμενόμενη κατάσταση</target>
       </segment>
     </unit>
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>Η σύνδεση tls δεν μπόρεσε να καθοριστεί</target>
+        <target>Δεν ήταν δυνατή η δημιουργία της σύνδεσης TLS</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
       <segment state="translated">
         <source>The server did not answer in time</source>
-        <target>Ο εξυπηρετητής δεν απάντησε εγκαίρως</target>
+        <target>Ο διακομιστής δεν απάντησε εγκαίρως</target>
       </segment>
     </unit>
     <unit id="problemNotReachable">
       <segment state="translated">
         <source>The server is not reachable</source>
-        <target>Ο εξυπηρετητής δεν είναι προσβάσιμος</target>
+        <target>Ο διακομιστής δεν είναι προσβάσιμος</target>
       </segment>
     </unit>
     <unit id="problemRequestFailed">
       <segment state="translated">
         <source>The request failed</source>
-        <target>Η αίτηση απέτυχε</target>
+        <target>Το αίτημα απέτυχε</target>
       </segment>
     </unit>
     <unit id="cultureNameAf">
       <segment state="translated">
         <source>Afrikaans</source>
-        <target>Αφρικάνικα</target>
+        <target>Αφρικάανς</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>Αμχαρικός</target>
+        <target>Αμχαρικά</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
@@ -286,7 +286,7 @@
     <unit id="cultureNameArSd">
       <segment state="translated">
         <source>Arabic (Sudan)</source>
-        <target>Αραβικά (Σουδανικά)</target>
+        <target>Αραβικά (Σουδάν)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSy">
@@ -316,7 +316,7 @@
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>Αζερμπαϊτζάν</target>
+        <target>Αζερμπαϊτζανικά</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
@@ -340,7 +340,7 @@
     <unit id="cultureNameBn">
       <segment state="translated">
         <source>Bengali</source>
-        <target>Μπενγκάλι</target>
+        <target>Βεγγαλικά</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
@@ -358,7 +358,7 @@
     <unit id="cultureNameCs">
       <segment state="translated">
         <source>Czech</source>
-        <target>Τσεχία</target>
+        <target>Τσεχικά</target>
       </segment>
     </unit>
     <unit id="cultureNameDa">
@@ -388,13 +388,13 @@
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Μαλδίβια</target>
+        <target>Μαλδιβιανά</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
       <segment state="translated">
         <source>Dzongkha</source>
-        <target>Dzongkha Ημερομηνία γέννησης:</target>
+        <target>Ντζόνγκχα</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
@@ -466,31 +466,31 @@
     <unit id="cultureNameEsCu">
       <segment state="translated">
         <source>Spanish (Cuba)</source>
-        <target>Ισπανικά (Κούμπα)</target>
+        <target>Ισπανικά (Κούβα)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsDo">
       <segment state="translated">
         <source>Spanish (Dominican Republic)</source>
-        <target>Ισπανικά (Δομινικανική Δημοκρατία)</target>
+        <target>Ισπανικά (Δομινικανή Δημοκρατία)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsEc">
       <segment state="translated">
         <source>Spanish (Ecuador)</source>
-        <target>Ισπανικά (Ecuador)</target>
+        <target>Ισπανικά (Ισημερινός)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsGt">
       <segment state="translated">
         <source>Spanish (Guatemala)</source>
-        <target>Ισπανικά (Guatemala)</target>
+        <target>Ισπανικά (Γουατεμάλα)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsHn">
       <segment state="translated">
         <source>Spanish (Honduras)</source>
-        <target>Ισπανικά (Honduras)</target>
+        <target>Ισπανικά (Ονδούρα)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsMx">
@@ -502,13 +502,13 @@
     <unit id="cultureNameEsNi">
       <segment state="translated">
         <source>Spanish (Nicaragua)</source>
-        <target>Ισπανικά (Nicaragua)</target>
+        <target>Ισπανικά (Νικαράγουα)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPa">
       <segment state="translated">
         <source>Spanish (Panama)</source>
-        <target>Ισπανικά (Παναμά)</target>
+        <target>Ισπανικά (Παναμάς)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPe">
@@ -550,13 +550,13 @@
     <unit id="cultureNameFa">
       <segment state="translated">
         <source>Persian (Farsi)</source>
-        <target>Περσικά (Φάρσι)</target>
+        <target>Περσικά (Φαρσί)</target>
       </segment>
     </unit>
     <unit id="cultureNameFaAf">
       <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>Περσικό (Farsi) (Αφγανιστάν)</target>
+        <target>Περσικά (Φαρσί) (Αφγανιστάν)</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
@@ -574,7 +574,7 @@
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>Φίτζι</target>
+        <target>Φιτζιανά</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
@@ -598,13 +598,13 @@
     <unit id="cultureNameGn">
       <segment state="translated">
         <source>Guaraní</source>
-        <target>Γουαρανί</target>
+        <target>Γκουαρανί</target>
       </segment>
     </unit>
     <unit id="cultureNameGu">
       <segment state="translated">
         <source>Gujarati</source>
-        <target>Γκουτζαράτι</target>
+        <target>Γκουτζαρατί</target>
       </segment>
     </unit>
     <unit id="cultureNameHa">
@@ -640,7 +640,7 @@
     <unit id="cultureNameHt">
       <segment state="translated">
         <source>Haitian Creole</source>
-        <target>Κρεολική Αϊτή</target>
+        <target>Κρεολικά Αϊτής</target>
       </segment>
     </unit>
     <unit id="cultureNameHu">
@@ -688,19 +688,19 @@
     <unit id="cultureNameJv">
       <segment state="translated">
         <source>Javanese</source>
-        <target>Ιαβανόζη</target>
+        <target>Ιαβανέζικα</target>
       </segment>
     </unit>
     <unit id="cultureNameKa">
       <segment state="translated">
         <source>Georgian</source>
-        <target>Γεωργιανή</target>
+        <target>Γεωργιανά</target>
       </segment>
     </unit>
     <unit id="cultureNameKg">
       <segment state="translated">
         <source>Kikongo</source>
-        <target>Κίκονγκο</target>
+        <target>Κικόνγκο</target>
       </segment>
     </unit>
     <unit id="cultureNameKk">
@@ -724,7 +724,7 @@
     <unit id="cultureNameKo">
       <segment state="translated">
         <source>Korean</source>
-        <target>Κορεάτικα</target>
+        <target>Κορεατικά</target>
       </segment>
     </unit>
     <unit id="cultureNameKu">
@@ -736,7 +736,7 @@
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Κιργιζία</target>
+        <target>Κιργιζικά</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
@@ -748,7 +748,7 @@
     <unit id="cultureNameLb">
       <segment state="translated">
         <source>Luxembourgish</source>
-        <target>Λουξεμβουργέζικα</target>
+        <target>Λουξεμβουργιανά</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
@@ -760,7 +760,7 @@
     <unit id="cultureNameLo">
       <segment state="translated">
         <source>Lao</source>
-        <target>Λάο</target>
+        <target>Λαοτικά</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
@@ -778,13 +778,13 @@
     <unit id="cultureNameMg">
       <segment state="translated">
         <source>Malagasy</source>
-        <target>Μαδαγασκάρη</target>
+        <target>Μαλγασικά</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
       <segment state="translated">
         <source>Marshallese</source>
-        <target>Μάρσαλ</target>
+        <target>Μαρσαλέζικα</target>
       </segment>
     </unit>
     <unit id="cultureNameMi">
@@ -808,13 +808,13 @@
     <unit id="cultureNameMr">
       <segment state="translated">
         <source>Marathi</source>
-        <target>Μαράθι</target>
+        <target>Μαραθικά</target>
       </segment>
     </unit>
     <unit id="cultureNameMs">
       <segment state="translated">
         <source>Malay</source>
-        <target>Μαλαϊκή</target>
+        <target>Μαλαισιανά</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
@@ -832,25 +832,25 @@
     <unit id="cultureNameNa">
       <segment state="translated">
         <source>Nauru</source>
-        <target>Ναούρου</target>
+        <target>Ναουρινά</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
       <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>Νορβηγικά Bokmål</target>
+        <target>Νορβηγικά Μποκμάλ</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
       <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>Βόρεια Νντεμπέλε</target>
+        <target>Βόρεια Ντεμπέλε</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
       <segment state="translated">
         <source>Nepali</source>
-        <target>Νεπάλ</target>
+        <target>Νεπαλικά</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
@@ -868,25 +868,25 @@
     <unit id="cultureNameNn">
       <segment state="translated">
         <source>Norwegian Nynorsk</source>
-        <target>Νορβηγικό Νυνόρσκ</target>
+        <target>Νορβηγικά Νινόρσκ</target>
       </segment>
     </unit>
     <unit id="cultureNameNr">
       <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>Νότια Νντεμπέλε</target>
+        <target>Νότια Ντεμπέλε</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
       <segment state="translated">
         <source>Chewa</source>
-        <target>Τσούα</target>
+        <target>Τσέουα</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
       <segment state="translated">
         <source>Punjabi</source>
-        <target>Παντζάμπι</target>
+        <target>Παντζαμπικά</target>
       </segment>
     </unit>
     <unit id="cultureNamePl">
@@ -910,7 +910,7 @@
     <unit id="cultureNamePtAo">
       <segment state="translated">
         <source>Portuguese (Angola)</source>
-        <target>Πορτογαλικά (Angola)</target>
+        <target>Πορτογαλικά (Ανγκόλα)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtBr">
@@ -922,19 +922,19 @@
     <unit id="cultureNamePtMz">
       <segment state="translated">
         <source>Portuguese (Mozambique)</source>
-        <target>Πορτογαλικά (Μοζαμπίκ)</target>
+        <target>Πορτογαλικά (Μοζαμβίκη)</target>
       </segment>
     </unit>
     <unit id="cultureNameQu">
       <segment state="translated">
         <source>Quechua</source>
-        <target>Κετσουά</target>
+        <target>Κέτσουα</target>
       </segment>
     </unit>
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>Ρωμαϊκά</target>
+        <target>Ρομανσικά</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
@@ -946,7 +946,7 @@
     <unit id="cultureNameRo">
       <segment state="translated">
         <source>Romanian</source>
-        <target>Ρουμανία</target>
+        <target>Ρουμανικά</target>
       </segment>
     </unit>
     <unit id="cultureNameRu">
@@ -958,7 +958,7 @@
     <unit id="cultureNameRw">
       <segment state="translated">
         <source>Kinyarwanda</source>
-        <target>Κινγιαρουάντα</target>
+        <target>Κινιαρουάντα</target>
       </segment>
     </unit>
     <unit id="cultureNameSg">
@@ -970,7 +970,7 @@
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>Σινχάλα</target>
+        <target>Σινχαλικά</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
@@ -982,13 +982,13 @@
     <unit id="cultureNameSl">
       <segment state="translated">
         <source>Slovene</source>
-        <target>Σλοβενική</target>
+        <target>Σλοβενικά</target>
       </segment>
     </unit>
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>Σαμόα</target>
+        <target>Σαμοανά</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
@@ -1012,7 +1012,7 @@
     <unit id="cultureNameSr">
       <segment state="translated">
         <source>Serbian</source>
-        <target>Σερβία</target>
+        <target>Σερβικά</target>
       </segment>
     </unit>
     <unit id="cultureNameSs">
@@ -1024,13 +1024,13 @@
     <unit id="cultureNameSt">
       <segment state="translated">
         <source>Sotho</source>
-        <target>Σόθο</target>
+        <target>Σοθικά</target>
       </segment>
     </unit>
     <unit id="cultureNameSu">
       <segment state="translated">
         <source>Sundanese</source>
-        <target>Σουντανέζικα</target>
+        <target>Σουνδανικά</target>
       </segment>
     </unit>
     <unit id="cultureNameSv">
@@ -1048,7 +1048,7 @@
     <unit id="cultureNameTa">
       <segment state="translated">
         <source>Tamil</source>
-        <target>Ταμίλ</target>
+        <target>Ταμιλικά</target>
       </segment>
     </unit>
     <unit id="cultureNameTe">
@@ -1060,25 +1060,25 @@
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>Τατζικιστάν</target>
+        <target>Τατζικικά</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
       <segment state="translated">
         <source>Thai</source>
-        <target>Ταϊλάνδη</target>
+        <target>Ταϊλανδικά</target>
       </segment>
     </unit>
     <unit id="cultureNameTi">
       <segment state="translated">
         <source>Tigrinya</source>
-        <target>Τιγρίνια</target>
+        <target>Τιγκρινικά</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>Τουρκμενιστάν</target>
+        <target>Τουρκμενικά</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
@@ -1090,7 +1090,7 @@
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>Τόνγκαν</target>
+        <target>Τονγκανικά</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
@@ -1114,13 +1114,13 @@
     <unit id="cultureNameUr">
       <segment state="translated">
         <source>Urdu</source>
-        <target>Ούρντου</target>
+        <target>Ουρντού</target>
       </segment>
     </unit>
     <unit id="cultureNameUz">
       <segment state="translated">
         <source>Uzbek</source>
-        <target>Ουζμπεκιστάν</target>
+        <target>Ουζμπεκικά</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
@@ -1132,31 +1132,109 @@
     <unit id="cultureNameVi">
       <segment state="translated">
         <source>Vietnamese</source>
-        <target>Βιετναμέζικα</target>
+        <target>Βιετναμικά</target>
       </segment>
     </unit>
     <unit id="cultureNameXh">
       <segment state="translated">
         <source>Xhosa</source>
-        <target>Xhosa</target>
+        <target>Ξόσα</target>
       </segment>
     </unit>
     <unit id="cultureNameZh">
       <segment state="translated">
         <source>Chinese</source>
-        <target>Κινέζικα</target>
+        <target>Κινεζικά</target>
       </segment>
     </unit>
     <unit id="cultureNameZhSg">
       <segment state="translated">
         <source>Chinese (Singapore)</source>
-        <target>Κινέζικα (Singapore)</target>
+        <target>Κινεζικά (Σιγκαπούρη)</target>
       </segment>
     </unit>
     <unit id="cultureNameZu">
       <segment state="translated">
         <source>Zulu</source>
         <target>Ζουλού</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>Διεύθυνση</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>Λίστα καμερών</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>Κάμερες</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>Αυτός ο διακομιστής δεν έχει κάμερες.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListFailed">
+      <segment state="translated">
+        <source>The cameras could not be loaded: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
+        <target>Δεν ήταν δυνατή η φόρτωση των καμερών: <ph id="0" equiv="{detail}" disp="{detail}" /></target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>Δοκιμάστε ξανά</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>Αδράνεια</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>Εγγραφή</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>Μη διαθέσιμη</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>Άγνωστη</target>
+      </segment>
+    </unit>
+    <unit id="cameraState">
+      <segment state="translated">
+        <source>State: <ph id="0" equiv="{state}" disp="{state}" /></source>
+        <target>Κατάσταση: <ph id="0" equiv="{state}" disp="{state}" /></target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>Χωρίς προεπισκόπηση</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamFailed">
+      <segment state="translated">
+        <source>The live stream could not be played: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
+        <target>Δεν ήταν δυνατή η αναπαραγωγή της ζωντανής ροής: <ph id="0" equiv="{detail}" disp="{detail}" /></target>
       </segment>
     </unit>
   </file>

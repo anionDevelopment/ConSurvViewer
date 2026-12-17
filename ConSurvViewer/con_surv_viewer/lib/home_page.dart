@@ -57,7 +57,7 @@ class HomePage extends StatelessWidget {
       // A server which is not available is not opened; tapping it shows why instead.
       onTap: () => status.isAvailable
           ? Navigator.of(context).push(
-              MaterialPageRoute<void>(builder: (BuildContext context) => ServerInstancePage(server: server)),
+              MaterialPageRoute<void>(builder: (BuildContext context) => ServerInstancePage(state: state, server: server)),
             )
           : ServerStatusIndicator.showError(context, status),
     );

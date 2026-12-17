@@ -55,9 +55,10 @@ void main() {
   testWidgets(
     'the server-instance-page looks like its baseline',
     (WidgetTester tester) async {
+      final AppState state = await createTestAppState(servers: exampleServers);
       await expectAppToLookLikeBaseline(
         tester,
-        wrapWithApp(ServerInstancePage(server: exampleServers[0])),
+        wrapWithApp(ServerInstancePage(state: state, server: exampleServers[0])),
         'server-instance-page',
         surfaceSize: const Size(1000, 1200),
       );

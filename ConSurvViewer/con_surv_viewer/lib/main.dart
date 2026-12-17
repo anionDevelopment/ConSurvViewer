@@ -5,6 +5,8 @@ import 'package:material_ui/material_ui.dart';
 import 'app_settings.dart';
 import 'app_state.dart';
 import 'app_theme.dart';
+import 'cameras/camera_api.dart';
+import 'cameras/live_stream_player.dart';
 import 'home_page.dart';
 import 'l10n/generated/app_localizations.dart';
 import 'security/user_certificates.dart';
@@ -28,7 +30,17 @@ void main() async {
   final AppSettings settings = await AppSettings.load();
   final ServerRepository servers = await ServerRepository.load(DeviceServerStorage());
   final ServerStatusMonitor serverStatuses = ServerStatusMonitor(servers, ConSurvServerStatusChecker());
-  runApp(ConSurvViewer(state: AppState(settings: settings, servers: servers, serverStatuses: serverStatuses)));
+  runApp(
+    ConSurvViewer(
+      state: AppState(
+        settings: settings,
+        servers: servers,
+        serverStatuses: serverStatuses,
+        cameraApis: ConSurvCameraApi.new,
+        liveStreamBuilder: LiveStreamPlayer.build,
+      ),
+    ),
+  );
 }
 
 /// The app itself. It rebuilds (via the [ListenableBuilder] on the settings) whenever a setting changes, so switching

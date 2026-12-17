@@ -192,5 +192,18 @@
   "cultureNameXh": "Xhosa",
   "cultureNameZh": "Çin",
   "cultureNameZhSg": "Çin (Singapore)",
-  "cultureNameZu": "Zulu"
+  "cultureNameZu": "Zulu",
+  "serverAddress": "Address",
+  "actionListCameras": "List cameras",
+  "cameraListTitle": "Cameras",
+  "noCameras": "This server has no cameras.",
+  "cameraListFailed": "The cameras could not be loaded: {detail}",
+  "tryAgain": "Try again",
+  "cameraStateIdle": "Idle",
+  "cameraStateRecording": "Recording",
+  "cameraStateUnavailable": "Unavailable",
+  "cameraStateUnknown": "Unknown",
+  "cameraState": "State: {state}",
+  "previewNotAvailable": "No preview",
+  "liveStreamFailed": "The live stream could not be played: {detail}"
 }
