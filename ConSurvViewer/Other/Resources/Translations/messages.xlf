@@ -986,9 +986,9 @@
         <source>This server has no cameras.</source>
       </segment>
     </unit>
-    <unit id="cameraListFailed">
+    <unit id="cameraListLoadingFailed">
       <segment state="initial">
-        <source>The cameras could not be loaded: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
+        <source>The cameras could not be loaded</source>
       </segment>
     </unit>
     <unit id="tryAgain">
@@ -1016,9 +1016,9 @@
         <source>Unknown</source>
       </segment>
     </unit>
-    <unit id="cameraState">
+    <unit id="cameraStateLabel">
       <segment state="initial">
-        <source>State: <ph id="0" equiv="{state}" disp="{state}" /></source>
+        <source>State</source>
       </segment>
     </unit>
     <unit id="previewNotAvailable">
@@ -1026,9 +1026,9 @@
         <source>No preview</source>
       </segment>
     </unit>
-    <unit id="liveStreamFailed">
+    <unit id="liveStreamPlaybackFailed">
       <segment state="initial">
-        <source>The live stream could not be played: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
+        <source>The live stream could not be played</source>
       </segment>
     </unit>
   </file>

@@ -66,6 +66,20 @@ void main() {
     expect(preview, <int>[1, 2, 3, 4]);
   });
 
+  test('a camera-id with path-characters stays a single segment of the requested path', () async {
+    answeredBody = jsonEncode(base64.encode(<int>[1]));
+
+    await apiOfTheServer().loadPreview('../../UserController/Users');
+
+    expect(receivedRequests.single.uri.pathSegments, <String>['API', 'v3', 'CameraController', 'GetPreview', '../../UserController/Users']);
+  });
+
+  test('a camera-id with path-characters stays a single segment of the path of the live stream', () {
+    final LiveStreamSource source = apiOfTheServer().liveStreamOf('../../UserController/Users');
+
+    expect(source.uri.pathSegments, <String>['API', 'v3', 'StreamingController', 'Stream', '../../UserController/Users', 'stream.m3u8']);
+  });
+
   test('an unexpected status is reported', () async {
     answeredStatus = HttpStatus.unauthorized;
 

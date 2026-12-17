@@ -1183,10 +1183,10 @@
         <target>Бул серверде камералар жок.</target>
       </segment>
     </unit>
-    <unit id="cameraListFailed">
-      <segment state="translated">
-        <source>The cameras could not be loaded: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
-        <target>Камераларды жүктөө мүмкүн болгон жок: <ph id="0" equiv="{detail}" disp="{detail}" /></target>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
       </segment>
     </unit>
     <unit id="tryAgain">
@@ -1219,10 +1219,10 @@
         <target>Белгисиз</target>
       </segment>
     </unit>
-    <unit id="cameraState">
-      <segment state="translated">
-        <source>State: <ph id="0" equiv="{state}" disp="{state}" /></source>
-        <target>Абалы: <ph id="0" equiv="{state}" disp="{state}" /></target>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
       </segment>
     </unit>
     <unit id="previewNotAvailable">
@@ -1231,10 +1231,10 @@
         <target>Алдын ала көрүү жок</target>
       </segment>
     </unit>
-    <unit id="liveStreamFailed">
-      <segment state="translated">
-        <source>The live stream could not be played: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
-        <target>Түз эфирди ойнотуу мүмкүн болгон жок: <ph id="0" equiv="{detail}" disp="{detail}" /></target>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

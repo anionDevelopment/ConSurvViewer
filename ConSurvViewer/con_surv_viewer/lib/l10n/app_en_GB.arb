@@ -197,13 +197,13 @@
   "actionListCameras": "List cameras",
   "cameraListTitle": "Cameras",
   "noCameras": "This server has no cameras.",
-  "cameraListFailed": "The cameras could not be loaded: {detail}",
+  "cameraListLoadingFailed": "The cameras could not be loaded",
   "tryAgain": "Try again",
   "cameraStateIdle": "Idle",
   "cameraStateRecording": "Recording",
   "cameraStateUnavailable": "Unavailable",
   "cameraStateUnknown": "Unknown",
-  "cameraState": "State: {state}",
+  "cameraStateLabel": "State",
   "previewNotAvailable": "No preview",
-  "liveStreamFailed": "The live stream could not be played: {detail}"
+  "liveStreamPlaybackFailed": "The live stream could not be played"
 }

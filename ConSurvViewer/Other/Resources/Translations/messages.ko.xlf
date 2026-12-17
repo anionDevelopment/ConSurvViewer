@@ -1183,10 +1183,10 @@
         <target>이 서버에는 카메라가 없습니다.</target>
       </segment>
     </unit>
-    <unit id="cameraListFailed">
-      <segment state="translated">
-        <source>The cameras could not be loaded: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
-        <target>카메라를 불러오지 못했습니다: <ph id="0" equiv="{detail}" disp="{detail}" /></target>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
       </segment>
     </unit>
     <unit id="tryAgain">
@@ -1219,10 +1219,10 @@
         <target>알 수 없음</target>
       </segment>
     </unit>
-    <unit id="cameraState">
-      <segment state="translated">
-        <source>State: <ph id="0" equiv="{state}" disp="{state}" /></source>
-        <target>상태: <ph id="0" equiv="{state}" disp="{state}" /></target>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
       </segment>
     </unit>
     <unit id="previewNotAvailable">
@@ -1231,10 +1231,10 @@
         <target>미리보기 없음</target>
       </segment>
     </unit>
-    <unit id="liveStreamFailed">
-      <segment state="translated">
-        <source>The live stream could not be played: <ph id="0" equiv="{detail}" disp="{detail}" /></source>
-        <target>라이브 스트림을 재생하지 못했습니다: <ph id="0" equiv="{detail}" disp="{detail}" /></target>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

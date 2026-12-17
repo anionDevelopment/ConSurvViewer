@@ -54,7 +54,7 @@ class _LiveStreamPlayerState extends State<LiveStreamPlayer> {
           return Padding(
             padding: const EdgeInsets.all(16),
             child: Center(
-              child: SelectableText(AppLocalizations.of(context)!.liveStreamFailed(value.errorDescription ?? '')),
+              child: SelectableText('${AppLocalizations.of(context)!.liveStreamPlaybackFailed}: ${value.errorDescription ?? ''}'),
             ),
           );
         }

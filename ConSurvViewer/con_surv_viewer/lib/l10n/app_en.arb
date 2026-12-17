@@ -788,14 +788,9 @@
   "@noCameras": {
     "description": "Shown on the camera-list if the server has no camera."
   },
-  "cameraListFailed": "The cameras could not be loaded: {detail}",
-  "@cameraListFailed": {
-    "description": "Shown on the camera-list if loading the cameras failed. The placeholder is the technical reason.",
-    "placeholders": {
-      "detail": {
-        "type": "String"
-      }
-    }
+  "cameraListLoadingFailed": "The cameras could not be loaded",
+  "@cameraListLoadingFailed": {
+    "description": "Shown on the camera-list if loading the cameras failed. The app shows the technical reason behind it, separated by a colon."
   },
   "tryAgain": "Try again",
   "@tryAgain": {
@@ -817,26 +812,16 @@
   "@cameraStateUnknown": {
     "description": "State of a camera which the app does not know."
   },
-  "cameraState": "State: {state}",
-  "@cameraState": {
-    "description": "Line of a camera-entry which shows its state. The placeholder is the translated state.",
-    "placeholders": {
-      "state": {
-        "type": "String"
-      }
-    }
+  "cameraStateLabel": "State",
+  "@cameraStateLabel": {
+    "description": "Label of the state of a camera in a camera-entry. The app shows the translated state behind it, separated by a colon."
   },
   "previewNotAvailable": "No preview",
   "@previewNotAvailable": {
     "description": "Alternative text of the preview-image of a camera whose preview could not be loaded."
   },
-  "liveStreamFailed": "The live stream could not be played: {detail}",
-  "@liveStreamFailed": {
-    "description": "Shown on the camera-view if the live stream could not be played. The placeholder is the technical reason.",
-    "placeholders": {
-      "detail": {
-        "type": "String"
-      }
-    }
+  "liveStreamPlaybackFailed": "The live stream could not be played",
+  "@liveStreamPlaybackFailed": {
+    "description": "Shown on the camera-view if the live stream could not be played. The app shows the technical reason behind it, separated by a colon."
   }
 }

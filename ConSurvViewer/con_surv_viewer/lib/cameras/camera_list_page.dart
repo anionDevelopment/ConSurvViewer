@@ -54,7 +54,7 @@ class _CameraListPageState extends State<CameraListPage> {
               }
               if (snapshot.hasError) {
                 return _buildMessage(<Widget>[
-                  SelectableText(l10n.cameraListFailed('${snapshot.error}')),
+                  SelectableText('${l10n.cameraListLoadingFailed}: ${snapshot.error}'),
                   const SizedBox(height: 16),
                   FilledButton(onPressed: _reload, child: Text(l10n.tryAgain)),
                 ]);
@@ -142,7 +142,7 @@ class _CameraListEntryState extends State<CameraListEntry> {
                 children: <Widget>[
                   Text(widget.camera.name, style: Theme.of(context).textTheme.titleMedium),
                   const SizedBox(height: 4),
-                  Text(l10n.cameraState(state)),
+                  Text('${l10n.cameraStateLabel}: $state'),
                 ],
               ),
             ),
