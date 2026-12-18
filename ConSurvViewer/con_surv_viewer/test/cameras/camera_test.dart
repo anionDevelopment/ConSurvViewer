@@ -22,6 +22,17 @@ void main() {
     expect(Camera.fromJson(json('Unavailable')).state, CameraState.unavailable);
   });
 
+  test('a camera without id or name is rejected', () {
+    expect(() => Camera.fromJson(<String, dynamic>{'name': 'Camera01'}), throwsFormatException);
+    expect(() => Camera.fromJson(<String, dynamic>{'cameraId': '1FFD84', 'name': 5}), throwsFormatException);
+  });
+
+  test('a state which is not an object is mapped to unknown', () {
+    final Camera camera = Camera.fromJson(<String, dynamic>{'cameraId': '1FFD84', 'name': 'Camera01', 'recordStateDTO': 'Idle'});
+
+    expect(camera.state, CameraState.unknown);
+  });
+
   test('an unknown or missing state is mapped to unknown', () {
     expect(Camera.fromJson(json('Something')).state, CameraState.unknown);
     expect(Camera.fromJson(json(null)).state, CameraState.unknown);

@@ -18,12 +18,19 @@ enum CameraState {
 class Camera {
   const Camera({required this.id, required this.name, required this.state});
 
-  /// Reads a camera from an entry of the answer of "CameraController/Cameras".
+  /// Reads a camera from an entry of the answer of "CameraController/Cameras". Throws a [FormatException] if the entry
+  /// has no id or no name; a state which is missing or not known is read as [CameraState.unknown].
   factory Camera.fromJson(Map<String, dynamic> json) {
-    final Object? recordState = (json['recordStateDTO'] as Map<String, dynamic>?)?['recordState'];
+    final Object? id = json['cameraId'];
+    final Object? name = json['name'];
+    if (id is! String || name is! String) {
+      throw const FormatException('A camera has no id or no name');
+    }
+    final Object? recordStateDto = json['recordStateDTO'];
+    final Object? recordState = recordStateDto is Map<String, dynamic> ? recordStateDto['recordState'] : null;
     return Camera(
-      id: json['cameraId'] as String,
-      name: json['name'] as String,
+      id: id,
+      name: name,
       state: switch (recordState) {
         'Idle' => CameraState.idle,
         'CurrentlyRecording' => CameraState.currentlyRecording,

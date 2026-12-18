@@ -28,6 +28,40 @@ class ConSurvApiException implements Exception {
   String toString() => message;
 }
 
+/// Reads the cameras from the body of the answer of "CameraController/Cameras". Throws a [ConSurvApiException] if the
+/// body is not the expected json (for example because a reverse-proxy answered instead of ConSurv). The body itself is
+/// not part of the message, because it can be large and is not written by ConSurv in that case.
+List<Camera> readCamerasFromAnswer(List<int> body) {
+  try {
+    final Object? json = jsonDecode(utf8.decode(body));
+    if (json is! List<dynamic>) {
+      throw const FormatException('The answer is not a list');
+    }
+    return json.map((Object? entry) {
+      if (entry is! Map<String, dynamic>) {
+        throw const FormatException('An entry of the list is not an object');
+      }
+      return Camera.fromJson(entry);
+    }).toList();
+  } on FormatException catch (exception) {
+    throw ConSurvApiException('Unexpected answer: ${exception.message}');
+  }
+}
+
+/// Reads the preview-image from the body of the answer of "CameraController/GetPreview", which is the image as a
+/// base64-encoded json-string. Throws a [ConSurvApiException] if the body is not the expected json.
+Uint8List readPreviewFromAnswer(List<int> body) {
+  try {
+    final Object? json = jsonDecode(utf8.decode(body));
+    if (json is! String) {
+      throw const FormatException('The answer is not a text');
+    }
+    return base64.decode(json);
+  } on FormatException catch (exception) {
+    throw ConSurvApiException('Unexpected answer: ${exception.message}');
+  }
+}
+
 /// The cameras of one ConSurv-server. This is an interface so that the tests can replace it by fixed answers (which
 /// need no network).
 abstract interface class CameraApi {
@@ -56,15 +90,12 @@ class ConSurvCameraApi implements CameraApi {
 
   @override
   Future<List<Camera>> listCameras() async {
-    final Object? json = jsonDecode(utf8.decode(await _get('CameraController/Cameras')));
-    return (json as List<dynamic>).map((Object? entry) => Camera.fromJson(entry as Map<String, dynamic>)).toList();
+    return readCamerasFromAnswer(await _get('CameraController/Cameras'));
   }
 
   @override
   Future<Uint8List> loadPreview(String cameraId) async {
-    // The server answers with the image as a base64-encoded json-string.
-    final Object? json = jsonDecode(utf8.decode(await _get('CameraController/GetPreview/${Uri.encodeComponent(cameraId)}')));
-    return base64.decode(json as String);
+    return readPreviewFromAnswer(await _get('CameraController/GetPreview/${Uri.encodeComponent(cameraId)}'));
   }
 
   @override
