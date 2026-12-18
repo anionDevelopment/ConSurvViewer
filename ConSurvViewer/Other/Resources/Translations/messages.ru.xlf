@@ -4,7 +4,7 @@
     <unit id="home">
       <segment state="translated">
         <source>Home</source>
-        <target>Домой</target>
+        <target>Главная</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -16,7 +16,7 @@
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>Сервер еще не настроен. Добавьте один на странице настроек.</target>
+        <target>Сервер ещё не настроен. Добавьте его на странице настроек.</target>
       </segment>
     </unit>
     <unit id="theme">
@@ -28,31 +28,31 @@
     <unit id="themeSystem">
       <segment state="translated">
         <source>Follow system</source>
-        <target>Система контроля</target>
+        <target>Как в системе</target>
       </segment>
     </unit>
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>Свет</target>
+        <target>Светлая</target>
       </segment>
     </unit>
     <unit id="themeDark">
       <segment state="translated">
         <source>Dark</source>
-        <target>Темный</target>
+        <target>Тёмная</target>
       </segment>
     </unit>
     <unit id="language">
       <segment state="translated">
         <source>Language</source>
-        <target>Язык языка</target>
+        <target>Язык</target>
       </segment>
     </unit>
     <unit id="languageSystem">
       <segment state="translated">
         <source>System default</source>
-        <target>Система по умолчанию</target>
+        <target>Как в системе</target>
       </segment>
     </unit>
     <unit id="servers">
@@ -70,7 +70,7 @@
     <unit id="editServer">
       <segment state="translated">
         <source>Edit server</source>
-        <target>Редактировать сервер</target>
+        <target>Изменить сервер</target>
       </segment>
     </unit>
     <unit id="deleteServer">
@@ -82,31 +82,31 @@
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Удалить этот сервер и его маркер доступа с этого устройства?</target>
+        <target>Удалить этот сервер и его токен доступа с этого устройства?</target>
       </segment>
     </unit>
     <unit id="cancel">
       <segment state="translated">
         <source>Cancel</source>
-        <target>Отменить</target>
+        <target>Отмена</target>
       </segment>
     </unit>
     <unit id="delete">
       <segment state="translated">
         <source>Delete</source>
-        <target>Исключить</target>
+        <target>Удалить</target>
       </segment>
     </unit>
     <unit id="save">
       <segment state="translated">
         <source>Save</source>
-        <target>Спасти</target>
+        <target>Сохранить</target>
       </segment>
     </unit>
     <unit id="copy">
       <segment state="translated">
         <source>Copy</source>
-        <target>Копия</target>
+        <target>Копировать</target>
       </segment>
     </unit>
     <unit id="close">
@@ -118,13 +118,13 @@
     <unit id="serverName">
       <segment state="translated">
         <source>Name</source>
-        <target>Имя</target>
+        <target>Название</target>
       </segment>
     </unit>
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Урл</target>
+        <target>URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
@@ -136,13 +136,13 @@
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Создайте его на странице настроек web-ui сервера.</target>
+        <target>Создайте его на странице настроек веб-интерфейса сервера.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>Показать Access Token</target>
+        <target>Показать токен доступа</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
@@ -154,37 +154,37 @@
     <unit id="nameRequired">
       <segment state="translated">
         <source>A name is required.</source>
-        <target>Требуется имя.</target>
+        <target>Укажите название.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>Требуется URL, который начинается с "https://" или "http://".</target>
+        <target>Укажите URL, начинающийся с «https://» или «http://».</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>Требуется токен доступа.</target>
+        <target>Укажите токен доступа.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
       <segment state="translated">
         <source>Available</source>
-        <target>Доступный</target>
+        <target>Доступен</target>
       </segment>
     </unit>
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Доступ-токен не принят или проблема tls</target>
+        <target>Токен доступа не принят или ошибка TLS</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
       <segment state="translated">
         <source>Not reachable</source>
-        <target>Недостижимый</target>
+        <target>Недоступен</target>
       </segment>
     </unit>
     <unit id="serverChecking">
@@ -196,7 +196,7 @@
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>URL сервера не является действительным http- или https-url</target>
+        <target>URL сервера не является допустимым URL http или https</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
@@ -214,13 +214,13 @@
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>TLS-соединение установить не удалось</target>
+        <target>Не удалось установить TLS-соединение</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
       <segment state="translated">
         <source>The server did not answer in time</source>
-        <target>Сервер вовремя не ответил</target>
+        <target>Сервер не ответил вовремя</target>
       </segment>
     </unit>
     <unit id="problemNotReachable">
@@ -232,13 +232,13 @@
     <unit id="problemRequestFailed">
       <segment state="translated">
         <source>The request failed</source>
-        <target>Запрос провалился</target>
+        <target>Запрос не удался</target>
       </segment>
     </unit>
     <unit id="cultureNameAf">
       <segment state="translated">
         <source>Afrikaans</source>
-        <target>Африканцы</target>
+        <target>Африкаанс</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
@@ -316,7 +316,7 @@
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>Азербайджан</target>
+        <target>Азербайджанский</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
@@ -352,7 +352,7 @@
     <unit id="cultureNameCa">
       <segment state="translated">
         <source>Catalan</source>
-        <target>Каталонский</target>
+        <target>Каталанский</target>
       </segment>
     </unit>
     <unit id="cultureNameCs">
@@ -394,7 +394,7 @@
     <unit id="cultureNameDz">
       <segment state="translated">
         <source>Dzongkha</source>
-        <target>Дзонгха</target>
+        <target>Дзонг-кэ</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
@@ -478,7 +478,7 @@
     <unit id="cultureNameEsEc">
       <segment state="translated">
         <source>Spanish (Ecuador)</source>
-        <target>Испанский (Ecuador)</target>
+        <target>Испанский (Эквадор)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsGt">
@@ -556,7 +556,7 @@
     <unit id="cultureNameFaAf">
       <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>Персидский (Фарси) (Афганистан)</target>
+        <target>Персидский (фарси) (Афганистан)</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
@@ -628,7 +628,7 @@
     <unit id="cultureNameHo">
       <segment state="translated">
         <source>Hiri Motu</source>
-        <target>Хири Моту</target>
+        <target>Хири-моту</target>
       </segment>
     </unit>
     <unit id="cultureNameHr">
@@ -658,7 +658,7 @@
     <unit id="cultureNameHz">
       <segment state="translated">
         <source>Herero</source>
-        <target>Херерон</target>
+        <target>Гереро</target>
       </segment>
     </unit>
     <unit id="cultureNameId">
@@ -694,7 +694,7 @@
     <unit id="cultureNameKa">
       <segment state="translated">
         <source>Georgian</source>
-        <target>Грузин</target>
+        <target>Грузинский</target>
       </segment>
     </unit>
     <unit id="cultureNameKg">
@@ -712,7 +712,7 @@
     <unit id="cultureNameKm">
       <segment state="translated">
         <source>Khmer</source>
-        <target>Кхмер</target>
+        <target>Кхмерский</target>
       </segment>
     </unit>
     <unit id="cultureNameKn">
@@ -736,7 +736,7 @@
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Кыргызстан</target>
+        <target>Киргизский</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
@@ -760,7 +760,7 @@
     <unit id="cultureNameLo">
       <segment state="translated">
         <source>Lao</source>
-        <target>Лао</target>
+        <target>Лаосский</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
@@ -832,19 +832,19 @@
     <unit id="cultureNameNa">
       <segment state="translated">
         <source>Nauru</source>
-        <target>Науру</target>
+        <target>Науруанский</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
       <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>Норвежский Бокмол</target>
+        <target>Норвежский (букмол)</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
       <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>Северный Небеле</target>
+        <target>Северный ндебеле</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
@@ -862,31 +862,31 @@
     <unit id="cultureNameNl">
       <segment state="translated">
         <source>Dutch</source>
-        <target>Голландский</target>
+        <target>Нидерландский</target>
       </segment>
     </unit>
     <unit id="cultureNameNn">
       <segment state="translated">
         <source>Norwegian Nynorsk</source>
-        <target>Норвежский Нинорск</target>
+        <target>Норвежский (нюнорск)</target>
       </segment>
     </unit>
     <unit id="cultureNameNr">
       <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>Южный Небеле</target>
+        <target>Южный ндебеле</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
       <segment state="translated">
         <source>Chewa</source>
-        <target>Шева</target>
+        <target>Чева</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
       <segment state="translated">
         <source>Punjabi</source>
-        <target>Пенджаби</target>
+        <target>Панджаби</target>
       </segment>
     </unit>
     <unit id="cultureNamePl">
@@ -934,7 +934,7 @@
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>Романс</target>
+        <target>Романшский</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
@@ -958,7 +958,7 @@
     <unit id="cultureNameRw">
       <segment state="translated">
         <source>Kinyarwanda</source>
-        <target>Киньярванда</target>
+        <target>Киньяруанда</target>
       </segment>
     </unit>
     <unit id="cultureNameSg">
@@ -970,7 +970,7 @@
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>Синхала</target>
+        <target>Сингальский</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
@@ -988,7 +988,7 @@
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>Самоа</target>
+        <target>Самоанский</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
@@ -1060,7 +1060,7 @@
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>Таджик</target>
+        <target>Таджикский</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
@@ -1102,7 +1102,7 @@
     <unit id="cultureNameTs">
       <segment state="translated">
         <source>Tsonga</source>
-        <target>Тсонга</target>
+        <target>Цонга</target>
       </segment>
     </unit>
     <unit id="cultureNameUk">
@@ -1138,7 +1138,7 @@
     <unit id="cultureNameXh">
       <segment state="translated">
         <source>Xhosa</source>
-        <target>Хоса</target>
+        <target>Коса</target>
       </segment>
     </unit>
     <unit id="cultureNameZh">
@@ -1157,6 +1157,84 @@
       <segment state="translated">
         <source>Zulu</source>
         <target>Зулу</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>Адрес</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>Список камер</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>Камеры</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>На этом сервере нет камер.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>Повторить</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>Ожидание</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>Запись</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>Недоступна</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>Неизвестно</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>Нет превью</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

@@ -4,25 +4,25 @@
     <unit id="home">
       <segment state="translated">
         <source>Home</source>
-        <target>Nhà</target>
+        <target>Trang chủ</target>
       </segment>
     </unit>
     <unit id="settings">
       <segment state="translated">
         <source>Settings</source>
-        <target>Thiết lập</target>
+        <target>Cài đặt</target>
       </segment>
     </unit>
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>Chưa cấu hình máy phục vụ. Thêm một trên trang thiết lập.</target>
+        <target>Chưa cấu hình máy chủ nào. Hãy thêm một máy chủ ở trang cài đặt.</target>
       </segment>
     </unit>
     <unit id="theme">
       <segment state="translated">
         <source>Theme</source>
-        <target>Sắc thái</target>
+        <target>Giao diện</target>
       </segment>
     </unit>
     <unit id="themeSystem">
@@ -34,7 +34,7 @@
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>Làm sáng</target>
+        <target>Sáng</target>
       </segment>
     </unit>
     <unit id="themeDark">
@@ -52,49 +52,49 @@
     <unit id="languageSystem">
       <segment state="translated">
         <source>System default</source>
-        <target>Mặc định hệ thống</target>
+        <target>Mặc định của hệ thống</target>
       </segment>
     </unit>
     <unit id="servers">
       <segment state="translated">
         <source>Servers</source>
-        <target>Máy phục vụ</target>
+        <target>Máy chủ</target>
       </segment>
     </unit>
     <unit id="addServer">
       <segment state="translated">
         <source>Add server</source>
-        <target>Thêm máy phục vụ</target>
+        <target>Thêm máy chủ</target>
       </segment>
     </unit>
     <unit id="editServer">
       <segment state="translated">
         <source>Edit server</source>
-        <target>Sửa máy phục vụ</target>
+        <target>Sửa máy chủ</target>
       </segment>
     </unit>
     <unit id="deleteServer">
       <segment state="translated">
         <source>Delete server</source>
-        <target>Xoá máy phục vụ</target>
+        <target>Xóa máy chủ</target>
       </segment>
     </unit>
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Xóa máy phục vụ này và khả năng truy cập của nó khỏi thiết bị này?</target>
+        <target>Xóa máy chủ này và token truy cập của nó khỏi thiết bị này?</target>
       </segment>
     </unit>
     <unit id="cancel">
       <segment state="translated">
         <source>Cancel</source>
-        <target>Thôi</target>
+        <target>Hủy</target>
       </segment>
     </unit>
     <unit id="delete">
       <segment state="translated">
         <source>Delete</source>
-        <target>Xoá</target>
+        <target>Xóa</target>
       </segment>
     </unit>
     <unit id="save">
@@ -106,7 +106,7 @@
     <unit id="copy">
       <segment state="translated">
         <source>Copy</source>
-        <target>Chép</target>
+        <target>Sao chép</target>
       </segment>
     </unit>
     <unit id="close">
@@ -124,49 +124,49 @@
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Url</target>
+        <target>URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>Truy cập- mực</target>
+        <target>Token truy cập</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Tạo ra nó trên trang thiết lập của máy phục vụ.</target>
+        <target>Hãy tạo token trên trang cài đặt của giao diện web của máy chủ.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>Hiện quyền truy cập</target>
+        <target>Hiện token truy cập</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
       <segment state="translated">
         <source>Hide access-token</source>
-        <target>Ẩn quyền truy cập</target>
+        <target>Ẩn token truy cập</target>
       </segment>
     </unit>
     <unit id="nameRequired">
       <segment state="translated">
         <source>A name is required.</source>
-        <target>Cần có một cái tên.</target>
+        <target>Cần nhập tên.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>Bắt đầu với "htops vội vàng" hay "http" là cần thiết.</target>
+        <target>Cần nhập một URL bắt đầu bằng "https://" hoặc "http://".</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>Cần phải có một lối vào.</target>
+        <target>Cần nhập token truy cập.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
@@ -178,13 +178,13 @@
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Truy cập không được chấp nhận hay tls-problem</target>
+        <target>Token truy cập không được chấp nhận hoặc lỗi TLS</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
       <segment state="translated">
         <source>Not reachable</source>
-        <target>Không thể mở được</target>
+        <target>Không thể truy cập</target>
       </segment>
     </unit>
     <unit id="serverChecking">
@@ -196,37 +196,37 @@
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>Máy phục vụ không phải là một http- hoặc https-url hợp lệ</target>
+        <target>URL của máy chủ không phải là URL http hoặc https hợp lệ</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>Máy phục vụ không chấp nhận quyền truy cập</target>
+        <target>Máy chủ không chấp nhận token truy cập</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
       <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>Name</target>
+        <target>Máy chủ trả về một trạng thái không mong đợi</target>
       </segment>
     </unit>
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>Không thể thiết lập kết nối tls-connection</target>
+        <target>Không thể thiết lập kết nối TLS</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
       <segment state="translated">
         <source>The server did not answer in time</source>
-        <target>Máy phục vụ không trả lời kịp</target>
+        <target>Máy chủ không phản hồi kịp thời</target>
       </segment>
     </unit>
     <unit id="problemNotReachable">
       <segment state="translated">
         <source>The server is not reachable</source>
-        <target>Máy phục vụ không thể tới được</target>
+        <target>Không thể truy cập máy chủ</target>
       </segment>
     </unit>
     <unit id="problemRequestFailed">
@@ -238,169 +238,169 @@
     <unit id="cultureNameAf">
       <segment state="translated">
         <source>Afrikaans</source>
-        <target>Phi Châu</target>
+        <target>Tiếng Afrikaans</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>Amharic</target>
+        <target>Tiếng Amhara</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
       <segment state="translated">
         <source>Arabic</source>
-        <target>Ả Rập</target>
+        <target>Tiếng Ả Rập</target>
       </segment>
     </unit>
     <unit id="cultureNameArDz">
       <segment state="translated">
         <source>Arabic (Algeria)</source>
-        <target>Ả Rập (Algeria)</target>
+        <target>Tiếng Ả Rập (Algeria)</target>
       </segment>
     </unit>
     <unit id="cultureNameArEg">
       <segment state="translated">
         <source>Arabic (Egypt)</source>
-        <target>Ả Rập (Ai Cập)</target>
+        <target>Tiếng Ả Rập (Ai Cập)</target>
       </segment>
     </unit>
     <unit id="cultureNameArIq">
       <segment state="translated">
         <source>Arabic (Iraq)</source>
-        <target>Ả Rập (Iraq)</target>
+        <target>Tiếng Ả Rập (Iraq)</target>
       </segment>
     </unit>
     <unit id="cultureNameArLy">
       <segment state="translated">
         <source>Arabic (Libya)</source>
-        <target>Ả Rập (Libya)</target>
+        <target>Tiếng Ả Rập (Libya)</target>
       </segment>
     </unit>
     <unit id="cultureNameArMa">
       <segment state="translated">
         <source>Arabic (Morocco)</source>
-        <target>Ả Rập (Morocco)</target>
+        <target>Tiếng Ả Rập (Maroc)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSd">
       <segment state="translated">
         <source>Arabic (Sudan)</source>
-        <target>Ả Rập (Sudan)</target>
+        <target>Tiếng Ả Rập (Sudan)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSy">
       <segment state="translated">
         <source>Arabic (Syria)</source>
-        <target>Ả Rập</target>
+        <target>Tiếng Ả Rập (Syria)</target>
       </segment>
     </unit>
     <unit id="cultureNameArTn">
       <segment state="translated">
         <source>Arabic (Tunisia)</source>
-        <target>Ả Rập</target>
+        <target>Tiếng Ả Rập (Tunisia)</target>
       </segment>
     </unit>
     <unit id="cultureNameArYe">
       <segment state="translated">
         <source>Arabic (Yemen)</source>
-        <target>Ả Rập (Yemen)</target>
+        <target>Tiếng Ả Rập (Yemen)</target>
       </segment>
     </unit>
     <unit id="cultureNameAy">
       <segment state="translated">
         <source>Aymara</source>
-        <target>Aymara</target>
+        <target>Tiếng Aymara</target>
       </segment>
     </unit>
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>A- bai- bai- gianhName</target>
+        <target>Tiếng Azerbaijan</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
       <segment state="translated">
         <source>Belarusian</source>
-        <target>Be- la- ru- đaName</target>
+        <target>Tiếng Belarus</target>
       </segment>
     </unit>
     <unit id="cultureNameBg">
       <segment state="translated">
         <source>Bulgarian</source>
-        <target>Bun- ga- riName</target>
+        <target>Tiếng Bulgaria</target>
       </segment>
     </unit>
     <unit id="cultureNameBi">
       <segment state="translated">
         <source>Bislama</source>
-        <target>Bislama</target>
+        <target>Tiếng Bislama</target>
       </segment>
     </unit>
     <unit id="cultureNameBn">
       <segment state="translated">
         <source>Bengali</source>
-        <target>Ben- ga- liName</target>
+        <target>Tiếng Bengal</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
       <segment state="translated">
         <source>Bosnian</source>
-        <target>Bosnian</target>
+        <target>Tiếng Bosnia</target>
       </segment>
     </unit>
     <unit id="cultureNameCa">
       <segment state="translated">
         <source>Catalan</source>
-        <target>Ca- ta- lanName</target>
+        <target>Tiếng Catalan</target>
       </segment>
     </unit>
     <unit id="cultureNameCs">
       <segment state="translated">
         <source>Czech</source>
-        <target>Séc</target>
+        <target>Tiếng Séc</target>
       </segment>
     </unit>
     <unit id="cultureNameDa">
       <segment state="translated">
         <source>Danish</source>
-        <target>Đan Mạch</target>
+        <target>Tiếng Đan Mạch</target>
       </segment>
     </unit>
     <unit id="cultureNameDe">
       <segment state="translated">
         <source>German</source>
-        <target>ĐứcName</target>
+        <target>Tiếng Đức</target>
       </segment>
     </unit>
     <unit id="cultureNameDeAt">
       <segment state="translated">
         <source>German (Austria)</source>
-        <target>Bản dịch Đức</target>
+        <target>Tiếng Đức (Áo)</target>
       </segment>
     </unit>
     <unit id="cultureNameDeCh">
       <segment state="translated">
         <source>German (Switzerland)</source>
-        <target>Bản dịch Đức</target>
+        <target>Tiếng Đức (Thụy Sĩ)</target>
       </segment>
     </unit>
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Ma- đa- liName</target>
+        <target>Tiếng Dhivehi</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
       <segment state="translated">
         <source>Dzongkha</source>
-        <target>Dzongkha</target>
+        <target>Tiếng Dzongkha</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
       <segment state="translated">
         <source>Greek</source>
-        <target>Hy Lạp</target>
+        <target>Tiếng Hy Lạp</target>
       </segment>
     </unit>
     <unit id="cultureNameEn">
@@ -412,751 +412,829 @@
     <unit id="cultureNameEnCa">
       <segment state="translated">
         <source>English (Canada)</source>
-        <target>Anh (canada)</target>
+        <target>Tiếng Anh (Canada)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnGb">
       <segment state="translated">
         <source>English (United Kingdom)</source>
-        <target>Anh (Nước Trời không thay đổi)</target>
+        <target>Tiếng Anh (Vương quốc Anh)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnIn">
       <segment state="translated">
         <source>English (India)</source>
-        <target>Anh (Idia)</target>
+        <target>Tiếng Anh (Ấn Độ)</target>
       </segment>
     </unit>
     <unit id="cultureNameEs">
       <segment state="translated">
         <source>Spanish</source>
-        <target>Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha</target>
       </segment>
     </unit>
     <unit id="cultureNameEsAr">
       <segment state="translated">
         <source>Spanish (Argentina)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Argentina)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsBo">
       <segment state="translated">
         <source>Spanish (Bolivia)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Bolivia)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCl">
       <segment state="translated">
         <source>Spanish (Chile)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Chile)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCo">
       <segment state="translated">
         <source>Spanish (Colombia)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Colombia)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCr">
       <segment state="translated">
         <source>Spanish (Costa Rica)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Costa Rica)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCu">
       <segment state="translated">
         <source>Spanish (Cuba)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Cuba)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsDo">
       <segment state="translated">
         <source>Spanish (Dominican Republic)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Cộng hòa Dominica)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsEc">
       <segment state="translated">
         <source>Spanish (Ecuador)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Ecuador)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsGt">
       <segment state="translated">
         <source>Spanish (Guatemala)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Guatemala)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsHn">
       <segment state="translated">
         <source>Spanish (Honduras)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Honduras)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsMx">
       <segment state="translated">
         <source>Spanish (Mexico)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Mexico)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsNi">
       <segment state="translated">
         <source>Spanish (Nicaragua)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Nicaragua)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPa">
       <segment state="translated">
         <source>Spanish (Panama)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Panama)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPe">
       <segment state="translated">
         <source>Spanish (Peru)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Peru)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPy">
       <segment state="translated">
         <source>Spanish (Paraguay)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Paraguay)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsSv">
       <segment state="translated">
         <source>Spanish (El Salvador)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (El Salvador)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsUy">
       <segment state="translated">
         <source>Spanish (Uruguay)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Uruguay)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsVe">
       <segment state="translated">
         <source>Spanish (Venezuela)</source>
-        <target>Bản dịch Tây Ban Nha</target>
+        <target>Tiếng Tây Ban Nha (Venezuela)</target>
       </segment>
     </unit>
     <unit id="cultureNameEt">
       <segment state="translated">
         <source>Estonian</source>
-        <target>Estonian</target>
+        <target>Tiếng Estonia</target>
       </segment>
     </unit>
     <unit id="cultureNameFa">
       <segment state="translated">
         <source>Persian (Farsi)</source>
-        <target>Ba Tư (Fissi)</target>
+        <target>Tiếng Ba Tư (Farsi)</target>
       </segment>
     </unit>
     <unit id="cultureNameFaAf">
       <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>Ba Tư (Fransi) (Afghanistan)</target>
+        <target>Tiếng Ba Tư (Farsi) (Afghanistan)</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
       <segment state="translated">
         <source>Finnish</source>
-        <target>Phần Lan</target>
+        <target>Tiếng Phần Lan</target>
       </segment>
     </unit>
     <unit id="cultureNameFil">
       <segment state="translated">
         <source>Filipino</source>
-        <target>Phi - líp - pin</target>
+        <target>Tiếng Philippines</target>
       </segment>
     </unit>
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>Fiji</target>
+        <target>Tiếng Fiji</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
       <segment state="translated">
         <source>French</source>
-        <target>PhápName</target>
+        <target>Tiếng Pháp</target>
       </segment>
     </unit>
     <unit id="cultureNameFrCa">
       <segment state="translated">
         <source>French (Canada)</source>
-        <target>Pháp</target>
+        <target>Tiếng Pháp (Canada)</target>
       </segment>
     </unit>
     <unit id="cultureNameGa">
       <segment state="translated">
         <source>Irish</source>
-        <target>Ái Nhĩ Lan</target>
+        <target>Tiếng Ireland</target>
       </segment>
     </unit>
     <unit id="cultureNameGn">
       <segment state="translated">
         <source>Guaraní</source>
-        <target>Guaraní</target>
+        <target>Tiếng Guarani</target>
       </segment>
     </unit>
     <unit id="cultureNameGu">
       <segment state="translated">
         <source>Gujarati</source>
-        <target>Name</target>
+        <target>Tiếng Gujarat</target>
       </segment>
     </unit>
     <unit id="cultureNameHa">
       <segment state="translated">
         <source>Hausa</source>
-        <target>Hausa</target>
+        <target>Tiếng Hausa</target>
       </segment>
     </unit>
     <unit id="cultureNameHe">
       <segment state="translated">
         <source>Hebrew</source>
-        <target>Do Thái</target>
+        <target>Tiếng Do Thái</target>
       </segment>
     </unit>
     <unit id="cultureNameHi">
       <segment state="translated">
         <source>Hindi</source>
-        <target>Name</target>
+        <target>Tiếng Hindi</target>
       </segment>
     </unit>
     <unit id="cultureNameHo">
       <segment state="translated">
         <source>Hiri Motu</source>
-        <target>Hiri Motu</target>
+        <target>Tiếng Hiri Motu</target>
       </segment>
     </unit>
     <unit id="cultureNameHr">
       <segment state="translated">
         <source>Croatian</source>
-        <target>Cợ- rô- a- tiName</target>
+        <target>Tiếng Croatia</target>
       </segment>
     </unit>
     <unit id="cultureNameHt">
       <segment state="translated">
         <source>Haitian Creole</source>
-        <target>Name</target>
+        <target>Tiếng Creole Haiti</target>
       </segment>
     </unit>
     <unit id="cultureNameHu">
       <segment state="translated">
         <source>Hungarian</source>
-        <target>Hung- gia- lợiName</target>
+        <target>Tiếng Hungary</target>
       </segment>
     </unit>
     <unit id="cultureNameHy">
       <segment state="translated">
         <source>Armenian</source>
-        <target>Armenia</target>
+        <target>Tiếng Armenia</target>
       </segment>
     </unit>
     <unit id="cultureNameHz">
       <segment state="translated">
         <source>Herero</source>
-        <target>Herero</target>
+        <target>Tiếng Herero</target>
       </segment>
     </unit>
     <unit id="cultureNameId">
       <segment state="translated">
         <source>Indonesian</source>
-        <target>Indonesia</target>
+        <target>Tiếng Indonesia</target>
       </segment>
     </unit>
     <unit id="cultureNameIs">
       <segment state="translated">
         <source>Icelandic</source>
-        <target>Băng Đảo</target>
+        <target>Tiếng Iceland</target>
       </segment>
     </unit>
     <unit id="cultureNameIt">
       <segment state="translated">
         <source>Italian</source>
-        <target>ÝName</target>
+        <target>Tiếng Ý</target>
       </segment>
     </unit>
     <unit id="cultureNameJa">
       <segment state="translated">
         <source>Japanese</source>
-        <target>Nhật Bản</target>
+        <target>Tiếng Nhật</target>
       </segment>
     </unit>
     <unit id="cultureNameJv">
       <segment state="translated">
         <source>Javanese</source>
-        <target>Javanese</target>
+        <target>Tiếng Java</target>
       </segment>
     </unit>
     <unit id="cultureNameKa">
       <segment state="translated">
         <source>Georgian</source>
-        <target>Gi- gi- aName</target>
+        <target>Tiếng Gruzia</target>
       </segment>
     </unit>
     <unit id="cultureNameKg">
       <segment state="translated">
         <source>Kikongo</source>
-        <target>Kikongo</target>
+        <target>Tiếng Kongo</target>
       </segment>
     </unit>
     <unit id="cultureNameKk">
       <segment state="translated">
         <source>Kazakh</source>
-        <target>Kazakh</target>
+        <target>Tiếng Kazakh</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
       <segment state="translated">
         <source>Khmer</source>
-        <target>Khmer</target>
+        <target>Tiếng Khmer</target>
       </segment>
     </unit>
     <unit id="cultureNameKn">
       <segment state="translated">
         <source>Kannada</source>
-        <target>Name</target>
+        <target>Tiếng Kannada</target>
       </segment>
     </unit>
     <unit id="cultureNameKo">
       <segment state="translated">
         <source>Korean</source>
-        <target>Hàn Quốc</target>
+        <target>Tiếng Hàn</target>
       </segment>
     </unit>
     <unit id="cultureNameKu">
       <segment state="translated">
         <source>Kurdish</source>
-        <target>Ku- na- đaName</target>
+        <target>Tiếng Kurd</target>
       </segment>
     </unit>
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Kyrgyz</target>
+        <target>Tiếng Kyrgyz</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
       <segment state="translated">
         <source>Latin</source>
-        <target>La- tinh</target>
+        <target>Tiếng Latinh</target>
       </segment>
     </unit>
     <unit id="cultureNameLb">
       <segment state="translated">
         <source>Luxembourgish</source>
-        <target>O- menName</target>
+        <target>Tiếng Luxembourg</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
       <segment state="translated">
         <source>Lingala</source>
-        <target>Lingala</target>
+        <target>Tiếng Lingala</target>
       </segment>
     </unit>
     <unit id="cultureNameLo">
       <segment state="translated">
         <source>Lao</source>
-        <target>Lab</target>
+        <target>Tiếng Lào</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
       <segment state="translated">
         <source>Lithuanian</source>
-        <target>Li- tu- a- niName</target>
+        <target>Tiếng Litva</target>
       </segment>
     </unit>
     <unit id="cultureNameLv">
       <segment state="translated">
         <source>Latvian</source>
-        <target>Latvia</target>
+        <target>Tiếng Latvia</target>
       </segment>
     </unit>
     <unit id="cultureNameMg">
       <segment state="translated">
         <source>Malagasy</source>
-        <target>Xlô- venName</target>
+        <target>Tiếng Malagasy</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
       <segment state="translated">
         <source>Marshallese</source>
-        <target>Marshallese</target>
+        <target>Tiếng Marshall</target>
       </segment>
     </unit>
     <unit id="cultureNameMi">
       <segment state="translated">
         <source>Māori</source>
-        <target>Name</target>
+        <target>Tiếng Māori</target>
       </segment>
     </unit>
     <unit id="cultureNameMk">
       <segment state="translated">
         <source>Macedonian</source>
-        <target>Macedonia</target>
+        <target>Tiếng Macedonia</target>
       </segment>
     </unit>
     <unit id="cultureNameMn">
       <segment state="translated">
         <source>Mongolian</source>
-        <target>Mông Cổ</target>
+        <target>Tiếng Mông Cổ</target>
       </segment>
     </unit>
     <unit id="cultureNameMr">
       <segment state="translated">
         <source>Marathi</source>
-        <target>Name</target>
+        <target>Tiếng Marathi</target>
       </segment>
     </unit>
     <unit id="cultureNameMs">
       <segment state="translated">
         <source>Malay</source>
-        <target>Mã Lai</target>
+        <target>Tiếng Mã Lai</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
       <segment state="translated">
         <source>Maltese</source>
-        <target>Man- ta</target>
+        <target>Tiếng Malta</target>
       </segment>
     </unit>
     <unit id="cultureNameMy">
       <segment state="translated">
         <source>Burmese</source>
-        <target>Miến Điện</target>
+        <target>Tiếng Myanmar</target>
       </segment>
     </unit>
     <unit id="cultureNameNa">
       <segment state="translated">
         <source>Nauru</source>
-        <target>Nauru</target>
+        <target>Tiếng Nauru</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
       <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>Name</target>
+        <target>Tiếng Na Uy (Bokmål)</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
       <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>Bắc Ndebele</target>
+        <target>Tiếng Ndebele miền Bắc</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
       <segment state="translated">
         <source>Nepali</source>
-        <target>Nepali</target>
+        <target>Tiếng Nepal</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
       <segment state="translated">
         <source>Ndonga</source>
-        <target>Ndonga</target>
+        <target>Tiếng Ndonga</target>
       </segment>
     </unit>
     <unit id="cultureNameNl">
       <segment state="translated">
         <source>Dutch</source>
-        <target>Hoà Lan</target>
+        <target>Tiếng Hà Lan</target>
       </segment>
     </unit>
     <unit id="cultureNameNn">
       <segment state="translated">
         <source>Norwegian Nynorsk</source>
-        <target>Name</target>
+        <target>Tiếng Na Uy (Nynorsk)</target>
       </segment>
     </unit>
     <unit id="cultureNameNr">
       <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>Nam Ndebele</target>
+        <target>Tiếng Ndebele miền Nam</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
       <segment state="translated">
         <source>Chewa</source>
-        <target>Chewa</target>
+        <target>Tiếng Chichewa</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
       <segment state="translated">
         <source>Punjabi</source>
-        <target>Punjabi</target>
+        <target>Tiếng Punjab</target>
       </segment>
     </unit>
     <unit id="cultureNamePl">
       <segment state="translated">
         <source>Polish</source>
-        <target>Ba Lan</target>
+        <target>Tiếng Ba Lan</target>
       </segment>
     </unit>
     <unit id="cultureNamePs">
       <segment state="translated">
         <source>Pashto</source>
-        <target>Name</target>
+        <target>Tiếng Pashto</target>
       </segment>
     </unit>
     <unit id="cultureNamePt">
       <segment state="translated">
         <source>Portuguese</source>
-        <target>Bồ Đào Nha</target>
+        <target>Tiếng Bồ Đào Nha</target>
       </segment>
     </unit>
     <unit id="cultureNamePtAo">
       <segment state="translated">
         <source>Portuguese (Angola)</source>
-        <target>Bồ Đào Nha (Angola)</target>
+        <target>Tiếng Bồ Đào Nha (Angola)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtBr">
       <segment state="translated">
         <source>Portuguese (Brazil)</source>
-        <target>Bồ Đào Nha (Brazil)</target>
+        <target>Tiếng Bồ Đào Nha (Brazil)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtMz">
       <segment state="translated">
         <source>Portuguese (Mozambique)</source>
-        <target>Bồ Đào Nha (Mozbimbque)</target>
+        <target>Tiếng Bồ Đào Nha (Mozambique)</target>
       </segment>
     </unit>
     <unit id="cultureNameQu">
       <segment state="translated">
         <source>Quechua</source>
-        <target>Quchua</target>
+        <target>Tiếng Quechua</target>
       </segment>
     </unit>
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>Romanh</target>
+        <target>Tiếng Romansh</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
       <segment state="translated">
         <source>Kirundi</source>
-        <target>GenericName</target>
+        <target>Tiếng Kirundi</target>
       </segment>
     </unit>
     <unit id="cultureNameRo">
       <segment state="translated">
         <source>Romanian</source>
-        <target>Ru- ma- niName</target>
+        <target>Tiếng Romania</target>
       </segment>
     </unit>
     <unit id="cultureNameRu">
       <segment state="translated">
         <source>Russian</source>
-        <target>NgaName</target>
+        <target>Tiếng Nga</target>
       </segment>
     </unit>
     <unit id="cultureNameRw">
       <segment state="translated">
         <source>Kinyarwanda</source>
-        <target>Kinyarwanda</target>
+        <target>Tiếng Kinyarwanda</target>
       </segment>
     </unit>
     <unit id="cultureNameSg">
       <segment state="translated">
         <source>Sango</source>
-        <target>Sango</target>
+        <target>Tiếng Sango</target>
       </segment>
     </unit>
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>Xin- ha- la</target>
+        <target>Tiếng Sinhala</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
       <segment state="translated">
         <source>Slovak</source>
-        <target>Xlô- venName</target>
+        <target>Tiếng Slovak</target>
       </segment>
     </unit>
     <unit id="cultureNameSl">
       <segment state="translated">
         <source>Slovene</source>
-        <target>Svanne</target>
+        <target>Tiếng Slovenia</target>
       </segment>
     </unit>
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>Sai- aName</target>
+        <target>Tiếng Samoa</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
       <segment state="translated">
         <source>Shona</source>
-        <target>Shona</target>
+        <target>Tiếng Shona</target>
       </segment>
     </unit>
     <unit id="cultureNameSo">
       <segment state="translated">
         <source>Somali</source>
-        <target>Somalia</target>
+        <target>Tiếng Somali</target>
       </segment>
     </unit>
     <unit id="cultureNameSq">
       <segment state="translated">
         <source>Albanian</source>
-        <target>Albania</target>
+        <target>Tiếng Albania</target>
       </segment>
     </unit>
     <unit id="cultureNameSr">
       <segment state="translated">
         <source>Serbian</source>
-        <target>Serbia</target>
+        <target>Tiếng Serbia</target>
       </segment>
     </unit>
     <unit id="cultureNameSs">
       <segment state="translated">
         <source>Swazi</source>
-        <target>Swazi</target>
+        <target>Tiếng Swati</target>
       </segment>
     </unit>
     <unit id="cultureNameSt">
       <segment state="translated">
         <source>Sotho</source>
-        <target>Sotho</target>
+        <target>Tiếng Sotho</target>
       </segment>
     </unit>
     <unit id="cultureNameSu">
       <segment state="translated">
         <source>Sundanese</source>
-        <target>Name</target>
+        <target>Tiếng Sunda</target>
       </segment>
     </unit>
     <unit id="cultureNameSv">
       <segment state="translated">
         <source>Swedish</source>
-        <target>Thuỵ Điển</target>
+        <target>Tiếng Thụy Điển</target>
       </segment>
     </unit>
     <unit id="cultureNameSw">
       <segment state="translated">
         <source>Swahili</source>
-        <target>Swahili</target>
+        <target>Tiếng Swahili</target>
       </segment>
     </unit>
     <unit id="cultureNameTa">
       <segment state="translated">
         <source>Tamil</source>
-        <target>Ta- min</target>
+        <target>Tiếng Tamil</target>
       </segment>
     </unit>
     <unit id="cultureNameTe">
       <segment state="translated">
         <source>Telugu</source>
-        <target>Te- lu- guName</target>
+        <target>Tiếng Telugu</target>
       </segment>
     </unit>
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>Tajik</target>
+        <target>Tiếng Tajik</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
       <segment state="translated">
         <source>Thai</source>
-        <target>Thái</target>
+        <target>Tiếng Thái</target>
       </segment>
     </unit>
     <unit id="cultureNameTi">
       <segment state="translated">
         <source>Tigrinya</source>
-        <target>Name</target>
+        <target>Tiếng Tigrinya</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>Turkmen</target>
+        <target>Tiếng Turkmen</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
       <segment state="translated">
         <source>Tswana</source>
-        <target>Tswana</target>
+        <target>Tiếng Tswana</target>
       </segment>
     </unit>
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>Name</target>
+        <target>Tiếng Tonga</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
       <segment state="translated">
         <source>Turkish</source>
-        <target>Thổ Nhĩ Kỳ</target>
+        <target>Tiếng Thổ Nhĩ Kỳ</target>
       </segment>
     </unit>
     <unit id="cultureNameTs">
       <segment state="translated">
         <source>Tsonga</source>
-        <target>Tsonga</target>
+        <target>Tiếng Tsonga</target>
       </segment>
     </unit>
     <unit id="cultureNameUk">
       <segment state="translated">
         <source>Ukrainian</source>
-        <target>U-lenName</target>
+        <target>Tiếng Ukraina</target>
       </segment>
     </unit>
     <unit id="cultureNameUr">
       <segment state="translated">
         <source>Urdu</source>
-        <target>Urdu</target>
+        <target>Tiếng Urdu</target>
       </segment>
     </unit>
     <unit id="cultureNameUz">
       <segment state="translated">
         <source>Uzbek</source>
-        <target>Uzbek</target>
+        <target>Tiếng Uzbek</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
       <segment state="translated">
         <source>Venda</source>
-        <target>Venda</target>
+        <target>Tiếng Venda</target>
       </segment>
     </unit>
     <unit id="cultureNameVi">
       <segment state="translated">
         <source>Vietnamese</source>
-        <target>Việt Nam</target>
+        <target>Tiếng Việt</target>
       </segment>
     </unit>
     <unit id="cultureNameXh">
       <segment state="translated">
         <source>Xhosa</source>
-        <target>Xô- xa</target>
+        <target>Tiếng Xhosa</target>
       </segment>
     </unit>
     <unit id="cultureNameZh">
       <segment state="translated">
         <source>Chinese</source>
-        <target>HoaName</target>
+        <target>Tiếng Trung</target>
       </segment>
     </unit>
     <unit id="cultureNameZhSg">
       <segment state="translated">
         <source>Chinese (Singapore)</source>
-        <target>Hoa (Singapore)</target>
+        <target>Tiếng Trung (Singapore)</target>
       </segment>
     </unit>
     <unit id="cultureNameZu">
       <segment state="translated">
         <source>Zulu</source>
-        <target>Xlô- venName</target>
+        <target>Tiếng Zulu</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>Địa chỉ</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>Danh sách camera</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>Camera</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>Máy chủ này chưa có camera nào.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>Thử lại</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>Nhàn rỗi</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>Đang ghi hình</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>Không khả dụng</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>Không rõ</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>Không có bản xem trước</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

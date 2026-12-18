@@ -4,19 +4,19 @@
     <unit id="home">
       <segment state="translated">
         <source>Home</source>
-        <target>Baile Átha Cliath</target>
+        <target>Baile</target>
       </segment>
     </unit>
     <unit id="settings">
       <segment state="translated">
         <source>Settings</source>
-        <target>An tSraith Shinsearach</target>
+        <target>Socruithe</target>
       </segment>
     </unit>
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>Níl aon fhreastalaí cumraithe go fóill. Cuir ceann ar an suíomh-leathanach.</target>
+        <target>Níl aon fhreastalaí cumraithe fós. Cuir ceann leis ar leathanach na socruithe.</target>
       </segment>
     </unit>
     <unit id="theme">
@@ -28,31 +28,31 @@
     <unit id="themeSystem">
       <segment state="translated">
         <source>Follow system</source>
-        <target>Lean córas</target>
+        <target>Lean an córas</target>
       </segment>
     </unit>
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>Solas na Gréine</target>
+        <target>Éadrom</target>
       </segment>
     </unit>
     <unit id="themeDark">
       <segment state="translated">
         <source>Dark</source>
-        <target>Tréimhse de chuid eile:</target>
+        <target>Dorcha</target>
       </segment>
     </unit>
     <unit id="language">
       <segment state="translated">
         <source>Language</source>
-        <target>Teanga na Gaeilge</target>
+        <target>Teanga</target>
       </segment>
     </unit>
     <unit id="languageSystem">
       <segment state="translated">
         <source>System default</source>
-        <target>Córas réamhshocrú</target>
+        <target>Réamhshocrú an chórais</target>
       </segment>
     </unit>
     <unit id="servers">
@@ -64,25 +64,25 @@
     <unit id="addServer">
       <segment state="translated">
         <source>Add server</source>
-        <target>Cuir freastalaí</target>
+        <target>Cuir freastalaí leis</target>
       </segment>
     </unit>
     <unit id="editServer">
       <segment state="translated">
         <source>Edit server</source>
-        <target>Seirbhís do Chustaiméirí</target>
+        <target>Cuir freastalaí in eagar</target>
       </segment>
     </unit>
     <unit id="deleteServer">
       <segment state="translated">
         <source>Delete server</source>
-        <target>Scriosadh freastalaí</target>
+        <target>Scrios freastalaí</target>
       </segment>
     </unit>
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Scrios an freastalaí agus a rochtain-chomhartha ón ngléas seo?</target>
+        <target>An bhfuil tú cinnte gur mian leat an freastalaí seo agus a chomhartha rochtana a scriosadh den ghléas seo?</target>
       </segment>
     </unit>
     <unit id="cancel">
@@ -94,7 +94,7 @@
     <unit id="delete">
       <segment state="translated">
         <source>Delete</source>
-        <target>Scriosta</target>
+        <target>Scrios</target>
       </segment>
     </unit>
     <unit id="save">
@@ -106,49 +106,49 @@
     <unit id="copy">
       <segment state="translated">
         <source>Copy</source>
-        <target>Cóip Uaireadóirí Cóip</target>
+        <target>Cóipeáil</target>
       </segment>
     </unit>
     <unit id="close">
       <segment state="translated">
         <source>Close</source>
-        <target>Dún na nGall</target>
+        <target>Dún</target>
       </segment>
     </unit>
     <unit id="serverName">
       <segment state="translated">
         <source>Name</source>
-        <target>Ainm an ainm</target>
+        <target>Ainm</target>
       </segment>
     </unit>
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Url</target>
+        <target>URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>Rochtain ar an dearbhán</target>
+        <target>Comhartha rochtana</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Gin sé ar an suíomh-leathanach an ghréasáin-ui an fhreastalaí.</target>
+        <target>Gin é ar leathanach socruithe chomhéadan gréasáin an fhreastalaí.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>Taispeáin rochtain-chomhartha</target>
+        <target>Taispeáin an comhartha rochtana</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
       <segment state="translated">
         <source>Hide access-token</source>
-        <target>Folaigh rochtain-chomhartha</target>
+        <target>Folaigh an comhartha rochtana</target>
       </segment>
     </unit>
     <unit id="nameRequired">
@@ -160,13 +160,13 @@
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>Cóipeáil nasc leis an tweet Leabaigh an Tweet https://www.</target>
+        <target>Tá URL a thosaíonn le "https://" nó "http://" ag teastáil.</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>Tá gá le rochtain-chomhartha.</target>
+        <target>Tá comhartha rochtana ag teastáil.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
@@ -178,31 +178,31 @@
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Ní ghlactar le rochtain nó tls-problem</target>
+        <target>Níor glacadh leis an gcomhartha rochtana nó fadhb TLS</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
       <segment state="translated">
         <source>Not reachable</source>
-        <target>Níl an Tweet seo ar fáil</target>
+        <target>Ní féidir teacht air</target>
       </segment>
     </unit>
     <unit id="serverChecking">
       <segment state="translated">
         <source>Checking</source>
-        <target>Seiceáil</target>
+        <target>Á sheiceáil</target>
       </segment>
     </unit>
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>Níl an url an fhreastalaí bailí http- nó https-url</target>
+        <target>Ní URL bailí http nó https é URL an fhreastalaí</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>Níor ghlac an freastalaí leis an rochtain-chomhartha</target>
+        <target>Níor ghlac an freastalaí leis an gcomhartha rochtana</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
@@ -214,7 +214,7 @@
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>Ní fhéadfaí an tls-nascadh a bhunú</target>
+        <target>Níorbh fhéidir an nasc TLS a bhunú</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
@@ -226,7 +226,7 @@
     <unit id="problemNotReachable">
       <segment state="translated">
         <source>The server is not reachable</source>
-        <target>Níl an freastalaí reachable</target>
+        <target>Ní féidir teacht ar an bhfreastalaí</target>
       </segment>
     </unit>
     <unit id="problemRequestFailed">
@@ -238,13 +238,13 @@
     <unit id="cultureNameAf">
       <segment state="translated">
         <source>Afrikaans</source>
-        <target>Afrikaans</target>
+        <target>Afracáinis</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>Amharc ar gach eolas</target>
+        <target>Amhairis</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
@@ -256,115 +256,115 @@
     <unit id="cultureNameArDz">
       <segment state="translated">
         <source>Arabic (Algeria)</source>
-        <target>Airde plandaí (cm): níos ísle 30 cm</target>
+        <target>Araibis (an Ailgéir)</target>
       </segment>
     </unit>
     <unit id="cultureNameArEg">
       <segment state="translated">
         <source>Arabic (Egypt)</source>
-        <target>Araibis (Egypt)</target>
+        <target>Araibis (an Éigipt)</target>
       </segment>
     </unit>
     <unit id="cultureNameArIq">
       <segment state="translated">
         <source>Arabic (Iraq)</source>
-        <target>Araibis (Iraq)</target>
+        <target>Araibis (an Iaráic)</target>
       </segment>
     </unit>
     <unit id="cultureNameArLy">
       <segment state="translated">
         <source>Arabic (Libya)</source>
-        <target>Araibis (Libya)</target>
+        <target>Araibis (an Libia)</target>
       </segment>
     </unit>
     <unit id="cultureNameArMa">
       <segment state="translated">
         <source>Arabic (Morocco)</source>
-        <target>Tréimhse de chuid eile: aon</target>
+        <target>Araibis (Maracó)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSd">
       <segment state="translated">
         <source>Arabic (Sudan)</source>
-        <target>Araibis (Sudan)</target>
+        <target>Araibis (an tSúdáin)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSy">
       <segment state="translated">
         <source>Arabic (Syria)</source>
-        <target>Araibis (Syria)</target>
+        <target>Araibis (an tSiria)</target>
       </segment>
     </unit>
     <unit id="cultureNameArTn">
       <segment state="translated">
         <source>Arabic (Tunisia)</source>
-        <target>Cineál gas: in airde</target>
+        <target>Araibis (an Túinéis)</target>
       </segment>
     </unit>
     <unit id="cultureNameArYe">
       <segment state="translated">
         <source>Arabic (Yemen)</source>
-        <target>Araibis (Yemen)</target>
+        <target>Araibis (Éimin)</target>
       </segment>
     </unit>
     <unit id="cultureNameAy">
       <segment state="translated">
         <source>Aymara</source>
-        <target>Amharc ar gach eolas</target>
+        <target>Aidhmeará</target>
       </segment>
     </unit>
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>An Asarbaiseáin</target>
+        <target>Asarbaiseáinis</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
       <segment state="translated">
         <source>Belarusian</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Bealarúisis</target>
       </segment>
     </unit>
     <unit id="cultureNameBg">
       <segment state="translated">
         <source>Bulgarian</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Bulgáiris</target>
       </segment>
     </unit>
     <unit id="cultureNameBi">
       <segment state="translated">
         <source>Bislama</source>
-        <target>An tSraith Shinsearach</target>
+        <target>Bioslama</target>
       </segment>
     </unit>
     <unit id="cultureNameBn">
       <segment state="translated">
         <source>Bengali</source>
-        <target>Inis dúinn, le do thoil..</target>
+        <target>Beangáilis</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
       <segment state="translated">
         <source>Bosnian</source>
-        <target>An Bhoisnia agus an Bhoisnia</target>
+        <target>Boisnis</target>
       </segment>
     </unit>
     <unit id="cultureNameCa">
       <segment state="translated">
         <source>Catalan</source>
-        <target>Catalónach na Catalóine</target>
+        <target>Catalóinis</target>
       </segment>
     </unit>
     <unit id="cultureNameCs">
       <segment state="translated">
         <source>Czech</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Seicis</target>
       </segment>
     </unit>
     <unit id="cultureNameDa">
       <segment state="translated">
         <source>Danish</source>
-        <target>Cineál gas: in airde</target>
+        <target>Danmhairgis</target>
       </segment>
     </unit>
     <unit id="cultureNameDe">
@@ -376,187 +376,187 @@
     <unit id="cultureNameDeAt">
       <segment state="translated">
         <source>German (Austria)</source>
-        <target>Tréimhse saoil: ilbhliantúil</target>
+        <target>Gearmáinis (an Ostair)</target>
       </segment>
     </unit>
     <unit id="cultureNameDeCh">
       <segment state="translated">
         <source>German (Switzerland)</source>
-        <target>Gearmáinis (Switzerland)</target>
+        <target>Gearmáinis (an Eilvéis)</target>
       </segment>
     </unit>
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Díroghnaigh gach rud</target>
+        <target>Divehi</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
       <segment state="translated">
         <source>Dzongkha</source>
-        <target>Seirbhís do Chustaiméirí</target>
+        <target>Dzongkha</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
       <segment state="translated">
         <source>Greek</source>
-        <target>Cineál gas: in airde</target>
+        <target>Gréigis</target>
       </segment>
     </unit>
     <unit id="cultureNameEn">
       <segment state="translated">
         <source>English</source>
-        <target>Gaeilge agus Béarla</target>
+        <target>Béarla</target>
       </segment>
     </unit>
     <unit id="cultureNameEnCa">
       <segment state="translated">
         <source>English (Canada)</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Béarla (Ceanada)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnGb">
       <segment state="translated">
         <source>English (United Kingdom)</source>
-        <target>English (United Kingdom)</target>
+        <target>Béarla (an Ríocht Aontaithe)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnIn">
       <segment state="translated">
         <source>English (India)</source>
-        <target>Béarla (India)</target>
+        <target>Béarla (an Ind)</target>
       </segment>
     </unit>
     <unit id="cultureNameEs">
       <segment state="translated">
         <source>Spanish</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Spáinnis</target>
       </segment>
     </unit>
     <unit id="cultureNameEsAr">
       <segment state="translated">
         <source>Spanish (Argentina)</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Spáinnis (an Airgintín)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsBo">
       <segment state="translated">
         <source>Spanish (Bolivia)</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Spáinnis (an Bholaiv)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCl">
       <segment state="translated">
         <source>Spanish (Chile)</source>
-        <target>Spáinnis (Sile)</target>
+        <target>Spáinnis (an tSile)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCo">
       <segment state="translated">
         <source>Spanish (Colombia)</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Spáinnis (an Cholóim)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCr">
       <segment state="translated">
         <source>Spanish (Costa Rica)</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Spáinnis (Cósta Ríce)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCu">
       <segment state="translated">
         <source>Spanish (Cuba)</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Spáinnis (Cúba)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsDo">
       <segment state="translated">
         <source>Spanish (Dominican Republic)</source>
-        <target>Spáinnis (Poblacht na Seice)</target>
+        <target>Spáinnis (an Phoblacht Dhoiminiceach)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsEc">
       <segment state="translated">
         <source>Spanish (Ecuador)</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Spáinnis (Eacuadór)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsGt">
       <segment state="translated">
         <source>Spanish (Guatemala)</source>
-        <target>Bláthanna faoi dhíon</target>
+        <target>Spáinnis (Guatamala)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsHn">
       <segment state="translated">
         <source>Spanish (Honduras)</source>
-        <target>Spáinnis (Honduras)</target>
+        <target>Spáinnis (Hondúras)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsMx">
       <segment state="translated">
         <source>Spanish (Mexico)</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Spáinnis (Meicsiceo)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsNi">
       <segment state="translated">
         <source>Spanish (Nicaragua)</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Spáinnis (Nicearagua)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPa">
       <segment state="translated">
         <source>Spanish (Panama)</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Spáinnis (Panama)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPe">
       <segment state="translated">
         <source>Spanish (Peru)</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Spáinnis (Peiriú)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPy">
       <segment state="translated">
         <source>Spanish (Paraguay)</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Spáinnis (Paragua)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsSv">
       <segment state="translated">
         <source>Spanish (El Salvador)</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Spáinnis (El Salvador)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsUy">
       <segment state="translated">
         <source>Spanish (Uruguay)</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Spáinnis (Uragua)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsVe">
       <segment state="translated">
         <source>Spanish (Venezuela)</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Spáinnis (Veiniséala)</target>
       </segment>
     </unit>
     <unit id="cultureNameEt">
       <segment state="translated">
         <source>Estonian</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Eastóinis</target>
       </segment>
     </unit>
     <unit id="cultureNameFa">
       <segment state="translated">
         <source>Persian (Farsi)</source>
-        <target>Cineál gas: in airde</target>
+        <target>Peirsis</target>
       </segment>
     </unit>
     <unit id="cultureNameFaAf">
       <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>Ghrian nochtadh: ghrian go hiomlán</target>
+        <target>Peirsis (an Afganastáin)</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
@@ -568,49 +568,49 @@
     <unit id="cultureNameFil">
       <segment state="translated">
         <source>Filipino</source>
-        <target>Tréimhse saoil: ilbhliantúil</target>
+        <target>Filipínis</target>
       </segment>
     </unit>
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>Seirbhís do Chustaiméirí</target>
+        <target>Fidsis</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
       <segment state="translated">
         <source>French</source>
-        <target>Franc na hEilvéise</target>
+        <target>Fraincis</target>
       </segment>
     </unit>
     <unit id="cultureNameFrCa">
       <segment state="translated">
         <source>French (Canada)</source>
-        <target>Fraincis (Canada)</target>
+        <target>Fraincis (Ceanada)</target>
       </segment>
     </unit>
     <unit id="cultureNameGa">
       <segment state="translated">
         <source>Irish</source>
-        <target>Gaeilge na hÉireann</target>
+        <target>Gaeilge</target>
       </segment>
     </unit>
     <unit id="cultureNameGn">
       <segment state="translated">
         <source>Guaraní</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Guaráinis</target>
       </segment>
     </unit>
     <unit id="cultureNameGu">
       <segment state="translated">
         <source>Gujarati</source>
-        <target>Seirbhís do Chustaiméirí</target>
+        <target>Gúisearáitis</target>
       </segment>
     </unit>
     <unit id="cultureNameHa">
       <segment state="translated">
         <source>Hausa</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Hása</target>
       </segment>
     </unit>
     <unit id="cultureNameHe">
@@ -622,13 +622,13 @@
     <unit id="cultureNameHi">
       <segment state="translated">
         <source>Hindi</source>
-        <target>Déan teagmháil linn</target>
+        <target>Hiondúis</target>
       </segment>
     </unit>
     <unit id="cultureNameHo">
       <segment state="translated">
         <source>Hiri Motu</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Hiri Motu</target>
       </segment>
     </unit>
     <unit id="cultureNameHr">
@@ -640,103 +640,103 @@
     <unit id="cultureNameHt">
       <segment state="translated">
         <source>Haitian Creole</source>
-        <target>Cliceáil grianghraf a mhéadú</target>
+        <target>Criól Háítíoch</target>
       </segment>
     </unit>
     <unit id="cultureNameHu">
       <segment state="translated">
         <source>Hungarian</source>
-        <target>Foirm duille: oval</target>
+        <target>Ungáiris</target>
       </segment>
     </unit>
     <unit id="cultureNameHy">
       <segment state="translated">
         <source>Armenian</source>
-        <target>Cineál gas: in airde</target>
+        <target>Airméinis</target>
       </segment>
     </unit>
     <unit id="cultureNameHz">
       <segment state="translated">
         <source>Herero</source>
-        <target>Seolann</target>
+        <target>Herero</target>
       </segment>
     </unit>
     <unit id="cultureNameId">
       <segment state="translated">
         <source>Indonesian</source>
-        <target>Bláthanna faoi dhíon</target>
+        <target>Indinéisis</target>
       </segment>
     </unit>
     <unit id="cultureNameIs">
       <segment state="translated">
         <source>Icelandic</source>
-        <target>An Íoslainnis</target>
+        <target>Íoslainnis</target>
       </segment>
     </unit>
     <unit id="cultureNameIt">
       <segment state="translated">
         <source>Italian</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Iodáilis</target>
       </segment>
     </unit>
     <unit id="cultureNameJa">
       <segment state="translated">
         <source>Japanese</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Seapáinis</target>
       </segment>
     </unit>
     <unit id="cultureNameJv">
       <segment state="translated">
         <source>Javanese</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Iáivis</target>
       </segment>
     </unit>
     <unit id="cultureNameKa">
       <segment state="translated">
         <source>Georgian</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Seoirsis</target>
       </segment>
     </unit>
     <unit id="cultureNameKg">
       <segment state="translated">
         <source>Kikongo</source>
-        <target>Féachaint ar Fholúntais</target>
+        <target>Kikongo</target>
       </segment>
     </unit>
     <unit id="cultureNameKk">
       <segment state="translated">
         <source>Kazakh</source>
-        <target>Cónaidhm na Rúise</target>
+        <target>Casaicis</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
       <segment state="translated">
         <source>Khmer</source>
-        <target>Sraith an Domhain</target>
+        <target>Ciméiris</target>
       </segment>
     </unit>
     <unit id="cultureNameKn">
       <segment state="translated">
         <source>Kannada</source>
-        <target>Uisce agus Séarachas</target>
+        <target>Cannadais</target>
       </segment>
     </unit>
     <unit id="cultureNameKo">
       <segment state="translated">
         <source>Korean</source>
-        <target>Bláthanna Gairdín</target>
+        <target>Cóiréis</target>
       </segment>
     </unit>
     <unit id="cultureNameKu">
       <segment state="translated">
         <source>Kurdish</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Coirdis</target>
       </segment>
     </unit>
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Cliceáil grianghraf a mhéadú</target>
+        <target>Cirgisis</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
@@ -748,73 +748,73 @@
     <unit id="cultureNameLb">
       <segment state="translated">
         <source>Luxembourgish</source>
-        <target>Irl - Library Service</target>
+        <target>Lucsamburgais</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
       <segment state="translated">
         <source>Lingala</source>
-        <target>Toir agus Crainn</target>
+        <target>Lingala</target>
       </segment>
     </unit>
     <unit id="cultureNameLo">
       <segment state="translated">
         <source>Lao</source>
-        <target>Lao</target>
+        <target>Laoisis</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
       <segment state="translated">
         <source>Lithuanian</source>
-        <target>An Liotuáin</target>
+        <target>Liotuáinis</target>
       </segment>
     </unit>
     <unit id="cultureNameLv">
       <segment state="translated">
         <source>Latvian</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Laitvis</target>
       </segment>
     </unit>
     <unit id="cultureNameMg">
       <segment state="translated">
         <source>Malagasy</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Malagásais</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
       <segment state="translated">
         <source>Marshallese</source>
-        <target>Toir agus Crainn</target>
+        <target>Marshallais</target>
       </segment>
     </unit>
     <unit id="cultureNameMi">
       <segment state="translated">
         <source>Māori</source>
-        <target>Maidir leis an</target>
+        <target>Máoraise</target>
       </segment>
     </unit>
     <unit id="cultureNameMk">
       <segment state="translated">
         <source>Macedonian</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Macadóinis</target>
       </segment>
     </unit>
     <unit id="cultureNameMn">
       <segment state="translated">
         <source>Mongolian</source>
-        <target>An Mhongóil</target>
+        <target>Mongóilis</target>
       </segment>
     </unit>
     <unit id="cultureNameMr">
       <segment state="translated">
         <source>Marathi</source>
-        <target>Marathi</target>
+        <target>Maraitis</target>
       </segment>
     </unit>
     <unit id="cultureNameMs">
       <segment state="translated">
         <source>Malay</source>
-        <target>Cineál gas: in airde</target>
+        <target>Malaeis</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
@@ -826,211 +826,211 @@
     <unit id="cultureNameMy">
       <segment state="translated">
         <source>Burmese</source>
-        <target>Irl - Library Service</target>
+        <target>Burmais</target>
       </segment>
     </unit>
     <unit id="cultureNameNa">
       <segment state="translated">
         <source>Nauru</source>
-        <target>Déan teagmháil linn</target>
+        <target>Nárúis</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
       <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>Uisce agus Séarachas</target>
+        <target>Ioruais Bokmål</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
       <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>Tuaisceart na hÉireann</target>
+        <target>Ndebele Thuaidh</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
       <segment state="translated">
         <source>Nepali</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Neipealais</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
       <segment state="translated">
         <source>Ndonga</source>
-        <target>Déan teagmháil linn</target>
+        <target>Ndonga</target>
       </segment>
     </unit>
     <unit id="cultureNameNl">
       <segment state="translated">
         <source>Dutch</source>
-        <target>Cineál gas: in airde</target>
+        <target>Ollainnis</target>
       </segment>
     </unit>
     <unit id="cultureNameNn">
       <segment state="translated">
         <source>Norwegian Nynorsk</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Ioruais Nynorsk</target>
       </segment>
     </unit>
     <unit id="cultureNameNr">
       <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>An tOirdheisceart</target>
+        <target>Ndebele Theas</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
       <segment state="translated">
         <source>Chewa</source>
-        <target>Déan teagmháil anois</target>
+        <target>Chewa</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
       <segment state="translated">
         <source>Punjabi</source>
-        <target>Punjabi</target>
+        <target>Puinseáibis</target>
       </segment>
     </unit>
     <unit id="cultureNamePl">
       <segment state="translated">
         <source>Polish</source>
-        <target>Cineál gas: in airde</target>
+        <target>Polainnis</target>
       </segment>
     </unit>
     <unit id="cultureNamePs">
       <segment state="translated">
         <source>Pashto</source>
-        <target>Pashto</target>
+        <target>Paistis</target>
       </segment>
     </unit>
     <unit id="cultureNamePt">
       <segment state="translated">
         <source>Portuguese</source>
-        <target>Bláthanna faoi dhíon</target>
+        <target>Portaingéilis</target>
       </segment>
     </unit>
     <unit id="cultureNamePtAo">
       <segment state="translated">
         <source>Portuguese (Angola)</source>
-        <target>Portaingéilis (Angola)</target>
+        <target>Portaingéilis (Angóla)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtBr">
       <segment state="translated">
         <source>Portuguese (Brazil)</source>
-        <target>Portaingéilis (Brazil)</target>
+        <target>Portaingéilis (an Bhrasaíl)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtMz">
       <segment state="translated">
         <source>Portuguese (Mozambique)</source>
-        <target>Portaingéilis (Mozambique)</target>
+        <target>Portaingéilis (Mósaimbíc)</target>
       </segment>
     </unit>
     <unit id="cultureNameQu">
       <segment state="translated">
         <source>Quechua</source>
-        <target>Déan Teagmháil Linn</target>
+        <target>Ceatsuais</target>
       </segment>
     </unit>
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Rómainis</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
       <segment state="translated">
         <source>Kirundi</source>
-        <target>Uisce agus Séarachas</target>
+        <target>Kirundi</target>
       </segment>
     </unit>
     <unit id="cultureNameRo">
       <segment state="translated">
         <source>Romanian</source>
-        <target>An Rómáin</target>
+        <target>Rómáinis</target>
       </segment>
     </unit>
     <unit id="cultureNameRu">
       <segment state="translated">
         <source>Russian</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Rúisis</target>
       </segment>
     </unit>
     <unit id="cultureNameRw">
       <segment state="translated">
         <source>Kinyarwanda</source>
-        <target>Cineál gas: in airde</target>
+        <target>Ciniaruaindis</target>
       </segment>
     </unit>
     <unit id="cultureNameSg">
       <segment state="translated">
         <source>Sango</source>
-        <target>Go raibh maith agat</target>
+        <target>Sango</target>
       </segment>
     </unit>
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Siolóinis</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
       <segment state="translated">
         <source>Slovak</source>
-        <target>An tSlÃ3ivéin</target>
+        <target>Slóvaicis</target>
       </segment>
     </unit>
     <unit id="cultureNameSl">
       <segment state="translated">
         <source>Slovene</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Slóivéinis</target>
       </segment>
     </unit>
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>Samoan</target>
+        <target>Samóis</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
       <segment state="translated">
         <source>Shona</source>
-        <target>Sraith na mBan</target>
+        <target>Shona</target>
       </segment>
     </unit>
     <unit id="cultureNameSo">
       <segment state="translated">
         <source>Somali</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Somálais</target>
       </segment>
     </unit>
     <unit id="cultureNameSq">
       <segment state="translated">
         <source>Albanian</source>
-        <target>An Albáinis</target>
+        <target>Albáinis</target>
       </segment>
     </unit>
     <unit id="cultureNameSr">
       <segment state="translated">
         <source>Serbian</source>
-        <target>An tSeirbia</target>
+        <target>Seirbis</target>
       </segment>
     </unit>
     <unit id="cultureNameSs">
       <segment state="translated">
         <source>Swazi</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Swazi</target>
       </segment>
     </unit>
     <unit id="cultureNameSt">
       <segment state="translated">
         <source>Sotho</source>
-        <target>Sraith an Domhain</target>
+        <target>Sotho</target>
       </segment>
     </unit>
     <unit id="cultureNameSu">
       <segment state="translated">
         <source>Sundanese</source>
-        <target>Cineál gas: in airde</target>
+        <target>Sundais</target>
       </segment>
     </unit>
     <unit id="cultureNameSv">
@@ -1042,25 +1042,25 @@
     <unit id="cultureNameSw">
       <segment state="translated">
         <source>Swahili</source>
-        <target>Bhí an t-eolas úsáideach</target>
+        <target>Svahaílis</target>
       </segment>
     </unit>
     <unit id="cultureNameTa">
       <segment state="translated">
         <source>Tamil</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Tamailis</target>
       </segment>
     </unit>
     <unit id="cultureNameTe">
       <segment state="translated">
         <source>Telugu</source>
-        <target>Cliceáil grianghraf a mhéadú</target>
+        <target>Teileagúis</target>
       </segment>
     </unit>
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Taidsícis</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
@@ -1072,25 +1072,25 @@
     <unit id="cultureNameTi">
       <segment state="translated">
         <source>Tigrinya</source>
-        <target>Cliceáil grianghraf a mhéadú</target>
+        <target>Tigrinis</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>An Tuirc</target>
+        <target>Tuircméinis</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
       <segment state="translated">
         <source>Tswana</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Tswana</target>
       </segment>
     </unit>
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>Toir agus Crainn</target>
+        <target>Tongais</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
@@ -1102,43 +1102,43 @@
     <unit id="cultureNameTs">
       <segment state="translated">
         <source>Tsonga</source>
-        <target>Toir agus Crainn bláthanna</target>
+        <target>Tsonga</target>
       </segment>
     </unit>
     <unit id="cultureNameUk">
       <segment state="translated">
         <source>Ukrainian</source>
-        <target>Bláthanna cumhra: cumhráin</target>
+        <target>Úcráinis</target>
       </segment>
     </unit>
     <unit id="cultureNameUr">
       <segment state="translated">
         <source>Urdu</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Urdúis</target>
       </segment>
     </unit>
     <unit id="cultureNameUz">
       <segment state="translated">
         <source>Uzbek</source>
-        <target>Uisce agus Séarachas</target>
+        <target>Úisbéicis</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
       <segment state="translated">
         <source>Venda</source>
-        <target>Seirbhís do Chustaiméirí</target>
+        <target>Venda</target>
       </segment>
     </unit>
     <unit id="cultureNameVi">
       <segment state="translated">
         <source>Vietnamese</source>
-        <target>Vítneaimis Víneaimis</target>
+        <target>Vítneamais</target>
       </segment>
     </unit>
     <unit id="cultureNameXh">
       <segment state="translated">
         <source>Xhosa</source>
-        <target>Riachtanais uisce: measartha</target>
+        <target>Xhosa</target>
       </segment>
     </unit>
     <unit id="cultureNameZh">
@@ -1150,13 +1150,91 @@
     <unit id="cultureNameZhSg">
       <segment state="translated">
         <source>Chinese (Singapore)</source>
-        <target>Sínis (Singapore)</target>
+        <target>Sínis (Singeapór)</target>
       </segment>
     </unit>
     <unit id="cultureNameZu">
       <segment state="translated">
         <source>Zulu</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Súlúis</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>Seoladh</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>Liostaigh ceamaraí</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>Ceamaraí</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>Níl aon cheamara ar an bhfreastalaí seo.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>Bain triail eile as</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>Díomhaoin</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>Ag taifeadadh</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>Gan fáil</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>Anaithnid</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>Gan réamhamharc</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

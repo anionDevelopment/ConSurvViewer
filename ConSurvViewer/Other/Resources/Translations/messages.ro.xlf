@@ -4,49 +4,49 @@
     <unit id="home">
       <segment state="translated">
         <source>Home</source>
-        <target>Acasã</target>
+        <target>Acasă</target>
       </segment>
     </unit>
     <unit id="settings">
       <segment state="translated">
         <source>Settings</source>
-        <target>Configurări</target>
+        <target>Setări</target>
       </segment>
     </unit>
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>Niciun server nu este configurat încă. Adaugă una pe pagina de setări.</target>
+        <target>Încă nu este configurat niciun server. Adăugați unul în pagina de setări.</target>
       </segment>
     </unit>
     <unit id="theme">
       <segment state="translated">
         <source>Theme</source>
-        <target>Tematică</target>
+        <target>Temă</target>
       </segment>
     </unit>
     <unit id="themeSystem">
       <segment state="translated">
         <source>Follow system</source>
-        <target>Urmărește sistemul</target>
+        <target>Conform sistemului</target>
       </segment>
     </unit>
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>Lumină</target>
+        <target>Luminoasă</target>
       </segment>
     </unit>
     <unit id="themeDark">
       <segment state="translated">
         <source>Dark</source>
-        <target>Întuneric</target>
+        <target>Întunecată</target>
       </segment>
     </unit>
     <unit id="language">
       <segment state="translated">
         <source>Language</source>
-        <target>Limba</target>
+        <target>Limbă</target>
       </segment>
     </unit>
     <unit id="languageSystem">
@@ -82,13 +82,13 @@
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Ștergeți acest server și jetonul de acces de pe acest dispozitiv?</target>
+        <target>Ștergeți acest server și tokenul de acces de pe acest dispozitiv?</target>
       </segment>
     </unit>
     <unit id="cancel">
       <segment state="translated">
         <source>Cancel</source>
-        <target>Renunță</target>
+        <target>Anulează</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -124,49 +124,49 @@
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Url</target>
+        <target>URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>Accesare</target>
+        <target>Token de acces</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Generează-l pe pagina de setări a serverului.</target>
+        <target>Generați-l în pagina de setări a interfeței web a serverului.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>Afișează butonul de acces</target>
+        <target>Afișează tokenul de acces</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
       <segment state="translated">
         <source>Hide access-token</source>
-        <target>Ascunde tastatura de acces</target>
+        <target>Ascunde tokenul de acces</target>
       </segment>
     </unit>
     <unit id="nameRequired">
       <segment state="translated">
         <source>A name is required.</source>
-        <target>Este necesar un nume.</target>
+        <target>Numele este obligatoriu.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>Este necesar un url care începe cu "https://" sau "http://.".</target>
+        <target>Este necesar un URL care începe cu "https://" sau "http://".</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>Este necesar un token de acces.</target>
+        <target>Tokenul de acces este obligatoriu.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
@@ -178,43 +178,43 @@
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Acces-token nu este acceptat sau tls-probleme</target>
+        <target>Token de acces neacceptat sau problemă TLS</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
       <segment state="translated">
         <source>Not reachable</source>
-        <target>Nu se poate ajunge</target>
+        <target>Inaccesibil</target>
       </segment>
     </unit>
     <unit id="serverChecking">
       <segment state="translated">
         <source>Checking</source>
-        <target>Verificarea</target>
+        <target>Se verifică</target>
       </segment>
     </unit>
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>Comment</target>
+        <target>URL-ul serverului nu este un URL http sau https valid</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>Serverul nu a acceptat mesajul de acces</target>
+        <target>Serverul nu a acceptat tokenul de acces</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
       <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>Serverul a răspuns cu un statut neașteptat</target>
+        <target>Serverul a răspuns cu o stare neașteptată</target>
       </segment>
     </unit>
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>Conexiunea tls nu a putut fi stabilită</target>
+        <target>Conexiunea TLS nu a putut fi stabilită</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
@@ -238,13 +238,13 @@
     <unit id="cultureNameAf">
       <segment state="translated">
         <source>Afrikaans</source>
-        <target>Afrikaani</target>
+        <target>Afrikaans</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>Amharic</target>
+        <target>Amharică</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
@@ -316,13 +316,13 @@
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>Azerbaidjan</target>
+        <target>Azeră</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
       <segment state="translated">
         <source>Belarusian</source>
-        <target>Belarus</target>
+        <target>Belarusă</target>
       </segment>
     </unit>
     <unit id="cultureNameBg">
@@ -340,7 +340,7 @@
     <unit id="cultureNameBn">
       <segment state="translated">
         <source>Bengali</source>
-        <target>Bengali</target>
+        <target>Bengaleză</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
@@ -388,13 +388,13 @@
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Maldivian</target>
+        <target>Divehi</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
       <segment state="translated">
         <source>Dzongkha</source>
-        <target>Dzonghha</target>
+        <target>Dzongkha</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
@@ -484,7 +484,7 @@
     <unit id="cultureNameEsGt">
       <segment state="translated">
         <source>Spanish (Guatemala)</source>
-        <target>Spaniolă (Guitmala)</target>
+        <target>Spaniolă (Guatemala)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsHn">
@@ -544,19 +544,19 @@
     <unit id="cultureNameEt">
       <segment state="translated">
         <source>Estonian</source>
-        <target>Estoniană</target>
+        <target>Estonă</target>
       </segment>
     </unit>
     <unit id="cultureNameFa">
       <segment state="translated">
         <source>Persian (Farsi)</source>
-        <target>Persan (Farsi)</target>
+        <target>Persană (Farsi)</target>
       </segment>
     </unit>
     <unit id="cultureNameFaAf">
       <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>Persan (Farsi) (Afganistan)</target>
+        <target>Persană (Farsi) (Afganistan)</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
@@ -574,7 +574,7 @@
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>Fijian</target>
+        <target>Fijiană</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
@@ -670,7 +670,7 @@
     <unit id="cultureNameIs">
       <segment state="translated">
         <source>Icelandic</source>
-        <target>Islanda</target>
+        <target>Islandeză</target>
       </segment>
     </unit>
     <unit id="cultureNameIt">
@@ -706,13 +706,13 @@
     <unit id="cultureNameKk">
       <segment state="translated">
         <source>Kazakh</source>
-        <target>Kazakh</target>
+        <target>Kazahă</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
       <segment state="translated">
         <source>Khmer</source>
-        <target>Khmer</target>
+        <target>Khmeră</target>
       </segment>
     </unit>
     <unit id="cultureNameKn">
@@ -736,7 +736,7 @@
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Kârgâzstan</target>
+        <target>Kârgâză</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
@@ -748,7 +748,7 @@
     <unit id="cultureNameLb">
       <segment state="translated">
         <source>Luxembourgish</source>
-        <target>Luxemburg</target>
+        <target>Luxemburgheză</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
@@ -760,7 +760,7 @@
     <unit id="cultureNameLo">
       <segment state="translated">
         <source>Lao</source>
-        <target>Lao</target>
+        <target>Laotiană</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
@@ -772,25 +772,25 @@
     <unit id="cultureNameLv">
       <segment state="translated">
         <source>Latvian</source>
-        <target>Letonia</target>
+        <target>Letonă</target>
       </segment>
     </unit>
     <unit id="cultureNameMg">
       <segment state="translated">
         <source>Malagasy</source>
-        <target>Malagasy</target>
+        <target>Malgașă</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
       <segment state="translated">
         <source>Marshallese</source>
-        <target>Marshallese</target>
+        <target>Marshalleză</target>
       </segment>
     </unit>
     <unit id="cultureNameMi">
       <segment state="translated">
         <source>Māori</source>
-        <target>Māori</target>
+        <target>Maori</target>
       </segment>
     </unit>
     <unit id="cultureNameMk">
@@ -814,13 +814,13 @@
     <unit id="cultureNameMs">
       <segment state="translated">
         <source>Malay</source>
-        <target>Malaezia</target>
+        <target>Malaeză</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
       <segment state="translated">
         <source>Maltese</source>
-        <target>Malta</target>
+        <target>Malteză</target>
       </segment>
     </unit>
     <unit id="cultureNameMy">
@@ -832,7 +832,7 @@
     <unit id="cultureNameNa">
       <segment state="translated">
         <source>Nauru</source>
-        <target>Nauru</target>
+        <target>Nauruană</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
@@ -844,13 +844,13 @@
     <unit id="cultureNameNd">
       <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>Ndebele de Nord</target>
+        <target>Ndebele de nord</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
       <segment state="translated">
         <source>Nepali</source>
-        <target>Nepali</target>
+        <target>Nepaleză</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
@@ -874,7 +874,7 @@
     <unit id="cultureNameNr">
       <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>Ndebele de Sud</target>
+        <target>Ndebele de sud</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
@@ -898,7 +898,7 @@
     <unit id="cultureNamePs">
       <segment state="translated">
         <source>Pashto</source>
-        <target>Pashto</target>
+        <target>Paștună</target>
       </segment>
     </unit>
     <unit id="cultureNamePt">
@@ -922,7 +922,7 @@
     <unit id="cultureNamePtMz">
       <segment state="translated">
         <source>Portuguese (Mozambique)</source>
-        <target>Portugheză (Mozambique)</target>
+        <target>Portugheză (Mozambic)</target>
       </segment>
     </unit>
     <unit id="cultureNameQu">
@@ -934,7 +934,7 @@
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>Romania</target>
+        <target>Romanșă</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
@@ -970,25 +970,25 @@
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>Sinhala</target>
+        <target>Singaleză</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
       <segment state="translated">
         <source>Slovak</source>
-        <target>Slovacia</target>
+        <target>Slovacă</target>
       </segment>
     </unit>
     <unit id="cultureNameSl">
       <segment state="translated">
         <source>Slovene</source>
-        <target>Slovene</target>
+        <target>Slovenă</target>
       </segment>
     </unit>
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>Samoan</target>
+        <target>Samoană</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
@@ -1048,7 +1048,7 @@
     <unit id="cultureNameTa">
       <segment state="translated">
         <source>Tamil</source>
-        <target>Tamil</target>
+        <target>Tamilă</target>
       </segment>
     </unit>
     <unit id="cultureNameTe">
@@ -1060,7 +1060,7 @@
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>Tajik</target>
+        <target>Tadjică</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
@@ -1072,13 +1072,13 @@
     <unit id="cultureNameTi">
       <segment state="translated">
         <source>Tigrinya</source>
-        <target>Tigrinya</target>
+        <target>Tigrină</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>Turkmen</target>
+        <target>Turkmenă</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
@@ -1090,7 +1090,7 @@
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>Tongan</target>
+        <target>Tongană</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
@@ -1120,7 +1120,7 @@
     <unit id="cultureNameUz">
       <segment state="translated">
         <source>Uzbek</source>
-        <target>Uzbek</target>
+        <target>Uzbecă</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
@@ -1157,6 +1157,84 @@
       <segment state="translated">
         <source>Zulu</source>
         <target>Zulu</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>Adresă</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>Listează camerele</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>Camere</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>Acest server nu are camere.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>Încearcă din nou</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>În repaus</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>Se înregistrează</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>Indisponibilă</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>Necunoscută</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>Fără previzualizare</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

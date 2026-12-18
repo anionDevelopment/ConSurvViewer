@@ -19,7 +19,7 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context)!;
     return Scaffold(
-      appBar: AppBar(title: const Text('ConSurvViewer')),
+      appBar: AppBar(title: const Text('ConSurv viewer')),
       drawer: AppDrawer(state: state, currentDestination: AppDrawerDestination.home),
       // Keeps the content out of the area the system draws its own bars into (the app is drawn edge-to-edge).
       body: SafeArea(
@@ -54,10 +54,12 @@ class HomePage extends StatelessWidget {
       leading: ServerStatusIndicator(status: status),
       title: Text(server.name),
       subtitle: Text(server.url),
-      enabled: status.isAvailable,
-      onTap: () => Navigator.of(context).push(
-        MaterialPageRoute<void>(builder: (BuildContext context) => ServerInstancePage(server: server)),
-      ),
+      // A server which is not available is not opened; tapping it shows why instead.
+      onTap: () => status.isAvailable
+          ? Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (BuildContext context) => ServerInstancePage(state: state, server: server)),
+            )
+          : ServerStatusIndicator.showError(context, status),
     );
   }
 }

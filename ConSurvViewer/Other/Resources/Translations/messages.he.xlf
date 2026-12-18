@@ -16,25 +16,25 @@
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>אף שרת עדיין לא מוגדרת. הוסף אחד בעמוד ההגדרות.</target>
+        <target>עדיין לא הוגדר שרת. ניתן להוסיף שרת בעמוד ההגדרות.</target>
       </segment>
     </unit>
     <unit id="theme">
       <segment state="translated">
         <source>Theme</source>
-        <target>נושא</target>
+        <target>ערכת נושא</target>
       </segment>
     </unit>
     <unit id="themeSystem">
       <segment state="translated">
         <source>Follow system</source>
-        <target>עקבו אחרי מערכת</target>
+        <target>לפי המערכת</target>
       </segment>
     </unit>
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>אור</target>
+        <target>בהירה</target>
       </segment>
     </unit>
     <unit id="themeDark">
@@ -52,7 +52,7 @@
     <unit id="languageSystem">
       <segment state="translated">
         <source>System default</source>
-        <target>מערכת ברירת מחדל</target>
+        <target>ברירת המחדל של המערכת</target>
       </segment>
     </unit>
     <unit id="servers">
@@ -64,25 +64,25 @@
     <unit id="addServer">
       <segment state="translated">
         <source>Add server</source>
-        <target>הוסף Server</target>
+        <target>הוספת שרת</target>
       </segment>
     </unit>
     <unit id="editServer">
       <segment state="translated">
         <source>Edit server</source>
-        <target>Edit Server</target>
+        <target>עריכת שרת</target>
       </segment>
     </unit>
     <unit id="deleteServer">
       <segment state="translated">
         <source>Delete server</source>
-        <target>המונחים</target>
+        <target>מחיקת שרת</target>
       </segment>
     </unit>
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>למחוק את השרת ואת הגישה שלו מהמכשיר הזה?</target>
+        <target>למחוק את השרת הזה ואת אסימון הגישה שלו מהמכשיר?</target>
       </segment>
     </unit>
     <unit id="cancel">
@@ -94,79 +94,79 @@
     <unit id="delete">
       <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>מחיקה</target>
       </segment>
     </unit>
     <unit id="save">
       <segment state="translated">
         <source>Save</source>
-        <target>להציל</target>
+        <target>שמירה</target>
       </segment>
     </unit>
     <unit id="copy">
       <segment state="translated">
         <source>Copy</source>
-        <target>העתק</target>
+        <target>העתקה</target>
       </segment>
     </unit>
     <unit id="close">
       <segment state="translated">
         <source>Close</source>
-        <target>סגור</target>
+        <target>סגירה</target>
       </segment>
     </unit>
     <unit id="serverName">
       <segment state="translated">
         <source>Name</source>
-        <target>שם השם</target>
+        <target>שם</target>
       </segment>
     </unit>
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Url</target>
+        <target>כתובת URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>Access-token</target>
+        <target>אסימון גישה</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>ליצור אותו בדף ההגדרות של Web-ui של השרת.</target>
+        <target>ניתן ליצור אותו בעמוד ההגדרות של ממשק האינטרנט של השרת.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>תגית: Access-token</target>
+        <target>הצגת אסימון הגישה</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
       <segment state="translated">
         <source>Hide access-token</source>
-        <target>עקבו אחרי Access-token</target>
+        <target>הסתרת אסימון הגישה</target>
       </segment>
     </unit>
     <unit id="nameRequired">
       <segment state="translated">
         <source>A name is required.</source>
-        <target>נדרש שם.</target>
+        <target>יש להזין שם.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>Url שמתחיל עם "https:" או "http:" נדרש.</target>
+        <target>יש להזין כתובת URL שמתחילה ב-"https://" או ב-"http://".</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>נדרשת כניסה.</target>
+        <target>יש להזין אסימון גישה.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
@@ -178,55 +178,55 @@
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>גישה לא התקבלה או tls-problem</target>
+        <target>אסימון הגישה לא התקבל או שיש בעיית TLS</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
       <segment state="translated">
         <source>Not reachable</source>
-        <target>לא ניתן להגיע</target>
+        <target>לא ניתן להגיע לשרת</target>
       </segment>
     </unit>
     <unit id="serverChecking">
       <segment state="translated">
         <source>Checking</source>
-        <target>לבדוק</target>
+        <target>בודק</target>
       </segment>
     </unit>
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>ה-URL של השרת אינו נספח תקף או HTTPS-url</target>
+        <target>כתובת ה-URL של השרת אינה כתובת http או https תקינה</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>השרת לא קיבל את הגישה</target>
+        <target>השרת לא קיבל את אסימון הגישה</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
       <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>השרת ענה עם מצב בלתי צפוי</target>
+        <target>השרת השיב בסטטוס בלתי צפוי</target>
       </segment>
     </unit>
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>אי אפשר לבסס את הקישור</target>
+        <target>לא ניתן היה ליצור את חיבור ה-TLS</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
       <segment state="translated">
         <source>The server did not answer in time</source>
-        <target>השרת לא ענה בזמן</target>
+        <target>השרת לא השיב בזמן</target>
       </segment>
     </unit>
     <unit id="problemNotReachable">
       <segment state="translated">
         <source>The server is not reachable</source>
-        <target>השרת אינו ניתן להגיע</target>
+        <target>לא ניתן להגיע לשרת</target>
       </segment>
     </unit>
     <unit id="problemRequestFailed">
@@ -238,13 +238,13 @@
     <unit id="cultureNameAf">
       <segment state="translated">
         <source>Afrikaans</source>
-        <target>Afrikaans</target>
+        <target>אפריקאנס</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>Amharic</target>
+        <target>אמהרית</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
@@ -256,7 +256,7 @@
     <unit id="cultureNameArDz">
       <segment state="translated">
         <source>Arabic (Algeria)</source>
-        <target>ערבית (Algeria)</target>
+        <target>ערבית (אלג׳יריה)</target>
       </segment>
     </unit>
     <unit id="cultureNameArEg">
@@ -268,139 +268,139 @@
     <unit id="cultureNameArIq">
       <segment state="translated">
         <source>Arabic (Iraq)</source>
-        <target>ערבית (Iraq)</target>
+        <target>ערבית (עיראק)</target>
       </segment>
     </unit>
     <unit id="cultureNameArLy">
       <segment state="translated">
         <source>Arabic (Libya)</source>
-        <target>ערבית (Libya)</target>
+        <target>ערבית (לוב)</target>
       </segment>
     </unit>
     <unit id="cultureNameArMa">
       <segment state="translated">
         <source>Arabic (Morocco)</source>
-        <target>ערבית (מורקו)</target>
+        <target>ערבית (מרוקו)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSd">
       <segment state="translated">
         <source>Arabic (Sudan)</source>
-        <target>ערבית (Sudan)</target>
+        <target>ערבית (סודאן)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSy">
       <segment state="translated">
         <source>Arabic (Syria)</source>
-        <target>ערבית (Syria)</target>
+        <target>ערבית (סוריה)</target>
       </segment>
     </unit>
     <unit id="cultureNameArTn">
       <segment state="translated">
         <source>Arabic (Tunisia)</source>
-        <target>ערבית (Tunisia)</target>
+        <target>ערבית (תוניסיה)</target>
       </segment>
     </unit>
     <unit id="cultureNameArYe">
       <segment state="translated">
         <source>Arabic (Yemen)</source>
-        <target>ערבית (Yemen)</target>
+        <target>ערבית (תימן)</target>
       </segment>
     </unit>
     <unit id="cultureNameAy">
       <segment state="translated">
         <source>Aymara</source>
-        <target>Aymara</target>
+        <target>איימארה</target>
       </segment>
     </unit>
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>אזרבייג'ן</target>
+        <target>אזרית</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
       <segment state="translated">
         <source>Belarusian</source>
-        <target>בלארוסian</target>
+        <target>בלארוסית</target>
       </segment>
     </unit>
     <unit id="cultureNameBg">
       <segment state="translated">
         <source>Bulgarian</source>
-        <target>בולגריה</target>
+        <target>בולגרית</target>
       </segment>
     </unit>
     <unit id="cultureNameBi">
       <segment state="translated">
         <source>Bislama</source>
-        <target>ביסלמה</target>
+        <target>ביסלאמה</target>
       </segment>
     </unit>
     <unit id="cultureNameBn">
       <segment state="translated">
         <source>Bengali</source>
-        <target>Bengali</target>
+        <target>בנגלית</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
       <segment state="translated">
         <source>Bosnian</source>
-        <target>בוסניה</target>
+        <target>בוסנית</target>
       </segment>
     </unit>
     <unit id="cultureNameCa">
       <segment state="translated">
         <source>Catalan</source>
-        <target>קטלוניה</target>
+        <target>קטלאנית</target>
       </segment>
     </unit>
     <unit id="cultureNameCs">
       <segment state="translated">
         <source>Czech</source>
-        <target>צ'כיה</target>
+        <target>צ׳כית</target>
       </segment>
     </unit>
     <unit id="cultureNameDa">
       <segment state="translated">
         <source>Danish</source>
-        <target>דנמרק</target>
+        <target>דנית</target>
       </segment>
     </unit>
     <unit id="cultureNameDe">
       <segment state="translated">
         <source>German</source>
-        <target>גרמניה גרמנית</target>
+        <target>גרמנית</target>
       </segment>
     </unit>
     <unit id="cultureNameDeAt">
       <segment state="translated">
         <source>German (Austria)</source>
-        <target>גרמניה (אוסטריה)</target>
+        <target>גרמנית (אוסטריה)</target>
       </segment>
     </unit>
     <unit id="cultureNameDeCh">
       <segment state="translated">
         <source>German (Switzerland)</source>
-        <target>גרמניה (שווייץ)</target>
+        <target>גרמנית (שווייץ)</target>
       </segment>
     </unit>
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Maldivian</target>
+        <target>דיבהי</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
       <segment state="translated">
         <source>Dzongkha</source>
-        <target>Dzongkha</target>
+        <target>דזונקה</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
       <segment state="translated">
         <source>Greek</source>
-        <target>יווני</target>
+        <target>יוונית</target>
       </segment>
     </unit>
     <unit id="cultureNameEn">
@@ -418,13 +418,13 @@
     <unit id="cultureNameEnGb">
       <segment state="translated">
         <source>English (United Kingdom)</source>
-        <target>אנגלית (בריטניה)</target>
+        <target>אנגלית (הממלכה המאוחדת)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnIn">
       <segment state="translated">
         <source>English (India)</source>
-        <target>אנגלית (India)</target>
+        <target>אנגלית (הודו)</target>
       </segment>
     </unit>
     <unit id="cultureNameEs">
@@ -436,61 +436,61 @@
     <unit id="cultureNameEsAr">
       <segment state="translated">
         <source>Spanish (Argentina)</source>
-        <target>ספרד (ארגנטינה)</target>
+        <target>ספרדית (ארגנטינה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsBo">
       <segment state="translated">
         <source>Spanish (Bolivia)</source>
-        <target>ספרדית (Bolivia)</target>
+        <target>ספרדית (בוליביה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCl">
       <segment state="translated">
         <source>Spanish (Chile)</source>
-        <target>ספרדית (Chile)</target>
+        <target>ספרדית (צ׳ילה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCo">
       <segment state="translated">
         <source>Spanish (Colombia)</source>
-        <target>ספרדית (Colombia)</target>
+        <target>ספרדית (קולומביה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCr">
       <segment state="translated">
         <source>Spanish (Costa Rica)</source>
-        <target>קוסטה ספרדית (ריקה)</target>
+        <target>ספרדית (קוסטה ריקה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCu">
       <segment state="translated">
         <source>Spanish (Cuba)</source>
-        <target>ספרדית (Cuba)</target>
+        <target>ספרדית (קובה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsDo">
       <segment state="translated">
         <source>Spanish (Dominican Republic)</source>
-        <target>הרפובליקה הספרדית (Dominican Republic)</target>
+        <target>ספרדית (הרפובליקה הדומיניקנית)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsEc">
       <segment state="translated">
         <source>Spanish (Ecuador)</source>
-        <target>ספרדית (Ecuador)</target>
+        <target>ספרדית (אקוודור)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsGt">
       <segment state="translated">
         <source>Spanish (Guatemala)</source>
-        <target>ספרדית (Guatemala)</target>
+        <target>ספרדית (גואטמלה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsHn">
       <segment state="translated">
         <source>Spanish (Honduras)</source>
-        <target>ספרדית (Honduras)</target>
+        <target>ספרדית (הונדורס)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsMx">
@@ -502,25 +502,25 @@
     <unit id="cultureNameEsNi">
       <segment state="translated">
         <source>Spanish (Nicaragua)</source>
-        <target>ספרדית (Nicaragua)</target>
+        <target>ספרדית (ניקרגואה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPa">
       <segment state="translated">
         <source>Spanish (Panama)</source>
-        <target>ספרדית (Panama)</target>
+        <target>ספרדית (פנמה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPe">
       <segment state="translated">
         <source>Spanish (Peru)</source>
-        <target>ספרדית (Peru)</target>
+        <target>ספרדית (פרו)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPy">
       <segment state="translated">
         <source>Spanish (Paraguay)</source>
-        <target>ספרדית (Paraguay)</target>
+        <target>ספרדית (פרגוואי)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsSv">
@@ -532,49 +532,49 @@
     <unit id="cultureNameEsUy">
       <segment state="translated">
         <source>Spanish (Uruguay)</source>
-        <target>ספרדית (Uruguay)</target>
+        <target>ספרדית (אורוגוואי)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsVe">
       <segment state="translated">
         <source>Spanish (Venezuela)</source>
-        <target>ספרדית (Venezuela)</target>
+        <target>ספרדית (ונצואלה)</target>
       </segment>
     </unit>
     <unit id="cultureNameEt">
       <segment state="translated">
         <source>Estonian</source>
-        <target>אסטוניה</target>
+        <target>אסטונית</target>
       </segment>
     </unit>
     <unit id="cultureNameFa">
       <segment state="translated">
         <source>Persian (Farsi)</source>
-        <target>פרסי (Farsi)</target>
+        <target>פרסית</target>
       </segment>
     </unit>
     <unit id="cultureNameFaAf">
       <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>פרסי (פארסי) (אפגניסטאן)</target>
+        <target>פרסית (אפגניסטן)</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
       <segment state="translated">
         <source>Finnish</source>
-        <target>הפינית</target>
+        <target>פינית</target>
       </segment>
     </unit>
     <unit id="cultureNameFil">
       <segment state="translated">
         <source>Filipino</source>
-        <target>הפיליפינים</target>
+        <target>פיליפינית</target>
       </segment>
     </unit>
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>פיג'י</target>
+        <target>פיג׳ית</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
@@ -592,25 +592,25 @@
     <unit id="cultureNameGa">
       <segment state="translated">
         <source>Irish</source>
-        <target>אירי</target>
+        <target>אירית</target>
       </segment>
     </unit>
     <unit id="cultureNameGn">
       <segment state="translated">
         <source>Guaraní</source>
-        <target>גאוריאן</target>
+        <target>גוארני</target>
       </segment>
     </unit>
     <unit id="cultureNameGu">
       <segment state="translated">
         <source>Gujarati</source>
-        <target>Gujarati</target>
+        <target>גוג׳ארטי</target>
       </segment>
     </unit>
     <unit id="cultureNameHa">
       <segment state="translated">
         <source>Hausa</source>
-        <target>האוזרה</target>
+        <target>האוסה</target>
       </segment>
     </unit>
     <unit id="cultureNameHe">
@@ -622,121 +622,121 @@
     <unit id="cultureNameHi">
       <segment state="translated">
         <source>Hindi</source>
-        <target>הינד</target>
+        <target>הינדי</target>
       </segment>
     </unit>
     <unit id="cultureNameHo">
       <segment state="translated">
         <source>Hiri Motu</source>
-        <target>Hiri Motu</target>
+        <target>הירי מוטו</target>
       </segment>
     </unit>
     <unit id="cultureNameHr">
       <segment state="translated">
         <source>Croatian</source>
-        <target>קרואטיה</target>
+        <target>קרואטית</target>
       </segment>
     </unit>
     <unit id="cultureNameHt">
       <segment state="translated">
         <source>Haitian Creole</source>
-        <target>האיטי קריאולי</target>
+        <target>קריאולית האיטית</target>
       </segment>
     </unit>
     <unit id="cultureNameHu">
       <segment state="translated">
         <source>Hungarian</source>
-        <target>הונגריה</target>
+        <target>הונגרית</target>
       </segment>
     </unit>
     <unit id="cultureNameHy">
       <segment state="translated">
         <source>Armenian</source>
-        <target>ארמני</target>
+        <target>ארמנית</target>
       </segment>
     </unit>
     <unit id="cultureNameHz">
       <segment state="translated">
         <source>Herero</source>
-        <target>והנה</target>
+        <target>הררו</target>
       </segment>
     </unit>
     <unit id="cultureNameId">
       <segment state="translated">
         <source>Indonesian</source>
-        <target>אינדונזיה</target>
+        <target>אינדונזית</target>
       </segment>
     </unit>
     <unit id="cultureNameIs">
       <segment state="translated">
         <source>Icelandic</source>
-        <target>איסלנד</target>
+        <target>איסלנדית</target>
       </segment>
     </unit>
     <unit id="cultureNameIt">
       <segment state="translated">
         <source>Italian</source>
-        <target>איטלקי</target>
+        <target>איטלקית</target>
       </segment>
     </unit>
     <unit id="cultureNameJa">
       <segment state="translated">
         <source>Japanese</source>
-        <target>יפן יפנית</target>
+        <target>יפנית</target>
       </segment>
     </unit>
     <unit id="cultureNameJv">
       <segment state="translated">
         <source>Javanese</source>
-        <target>ג'אווה</target>
+        <target>יאוואנית</target>
       </segment>
     </unit>
     <unit id="cultureNameKa">
       <segment state="translated">
         <source>Georgian</source>
-        <target>גאורגיה</target>
+        <target>גאורגית</target>
       </segment>
     </unit>
     <unit id="cultureNameKg">
       <segment state="translated">
         <source>Kikongo</source>
-        <target>קיקוננגו</target>
+        <target>קיקונגו</target>
       </segment>
     </unit>
     <unit id="cultureNameKk">
       <segment state="translated">
         <source>Kazakh</source>
-        <target>קזחסטן</target>
+        <target>קזחית</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
       <segment state="translated">
         <source>Khmer</source>
-        <target>Khmer</target>
+        <target>חמרית</target>
       </segment>
     </unit>
     <unit id="cultureNameKn">
       <segment state="translated">
         <source>Kannada</source>
-        <target>קננדה</target>
+        <target>קנאדה</target>
       </segment>
     </unit>
     <unit id="cultureNameKo">
       <segment state="translated">
         <source>Korean</source>
-        <target>קוריאה הקוריאנית</target>
+        <target>קוריאנית</target>
       </segment>
     </unit>
     <unit id="cultureNameKu">
       <segment state="translated">
         <source>Kurdish</source>
-        <target>הכורדי</target>
+        <target>כורדית</target>
       </segment>
     </unit>
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Kyrgyz</target>
+        <target>קירגיזית</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
@@ -748,157 +748,157 @@
     <unit id="cultureNameLb">
       <segment state="translated">
         <source>Luxembourgish</source>
-        <target>לוקסמבורג</target>
+        <target>לוקסמבורגית</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
       <segment state="translated">
         <source>Lingala</source>
-        <target>Lingala</target>
+        <target>לינגלה</target>
       </segment>
     </unit>
     <unit id="cultureNameLo">
       <segment state="translated">
         <source>Lao</source>
-        <target>Lao</target>
+        <target>לאו</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
       <segment state="translated">
         <source>Lithuanian</source>
-        <target>ליטא</target>
+        <target>ליטאית</target>
       </segment>
     </unit>
     <unit id="cultureNameLv">
       <segment state="translated">
         <source>Latvian</source>
-        <target>לטביה</target>
+        <target>לטבית</target>
       </segment>
     </unit>
     <unit id="cultureNameMg">
       <segment state="translated">
         <source>Malagasy</source>
-        <target>ממזר</target>
+        <target>מלגשית</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
       <segment state="translated">
         <source>Marshallese</source>
-        <target>מרשל</target>
+        <target>מרשלית</target>
       </segment>
     </unit>
     <unit id="cultureNameMi">
       <segment state="translated">
         <source>Māori</source>
-        <target>Māori</target>
+        <target>מאורית</target>
       </segment>
     </unit>
     <unit id="cultureNameMk">
       <segment state="translated">
         <source>Macedonian</source>
-        <target>מקדוניה</target>
+        <target>מקדונית</target>
       </segment>
     </unit>
     <unit id="cultureNameMn">
       <segment state="translated">
         <source>Mongolian</source>
-        <target>מונגוליה</target>
+        <target>מונגולית</target>
       </segment>
     </unit>
     <unit id="cultureNameMr">
       <segment state="translated">
         <source>Marathi</source>
-        <target>Marthi</target>
+        <target>מראטהי</target>
       </segment>
     </unit>
     <unit id="cultureNameMs">
       <segment state="translated">
         <source>Malay</source>
-        <target>מלאי המלאי</target>
+        <target>מלאית</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
       <segment state="translated">
         <source>Maltese</source>
-        <target>Maltese</target>
+        <target>מלטזית</target>
       </segment>
     </unit>
     <unit id="cultureNameMy">
       <segment state="translated">
         <source>Burmese</source>
-        <target>המונחים</target>
+        <target>בורמזית</target>
       </segment>
     </unit>
     <unit id="cultureNameNa">
       <segment state="translated">
         <source>Nauru</source>
-        <target>נאורו</target>
+        <target>נאורואית</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
       <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>Norwegian Bokmål</target>
+        <target>נורווגית בוקמול</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
       <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>צפון Ndebele</target>
+        <target>נדבלה צפונית</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
       <segment state="translated">
         <source>Nepali</source>
-        <target>נפאל</target>
+        <target>נפאלית</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
       <segment state="translated">
         <source>Ndonga</source>
-        <target>Ndonga</target>
+        <target>נדונגה</target>
       </segment>
     </unit>
     <unit id="cultureNameNl">
       <segment state="translated">
         <source>Dutch</source>
-        <target>הולנד הולנדית</target>
+        <target>הולנדית</target>
       </segment>
     </unit>
     <unit id="cultureNameNn">
       <segment state="translated">
         <source>Norwegian Nynorsk</source>
-        <target>Norwegian Nynorsk</target>
+        <target>נורווגית ניינורסק</target>
       </segment>
     </unit>
     <unit id="cultureNameNr">
       <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>דרום Ndebele</target>
+        <target>נדבלה דרומית</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
       <segment state="translated">
         <source>Chewa</source>
-        <target>צ'ו</target>
+        <target>צ׳יצ׳ווה</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
       <segment state="translated">
         <source>Punjabi</source>
-        <target>Punjabi</target>
+        <target>פנג׳אבית</target>
       </segment>
     </unit>
     <unit id="cultureNamePl">
       <segment state="translated">
         <source>Polish</source>
-        <target>פולני</target>
+        <target>פולנית</target>
       </segment>
     </unit>
     <unit id="cultureNamePs">
       <segment state="translated">
         <source>Pashto</source>
-        <target>Pashto</target>
+        <target>פשטו</target>
       </segment>
     </unit>
     <unit id="cultureNamePt">
@@ -910,235 +910,235 @@
     <unit id="cultureNamePtAo">
       <segment state="translated">
         <source>Portuguese (Angola)</source>
-        <target>פורטוגזית (Angola)</target>
+        <target>פורטוגזית (אנגולה)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtBr">
       <segment state="translated">
         <source>Portuguese (Brazil)</source>
-        <target>פורטוגזית (Brazil)</target>
+        <target>פורטוגזית (ברזיל)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtMz">
       <segment state="translated">
         <source>Portuguese (Mozambique)</source>
-        <target>פורטוגזית (Mozambique)</target>
+        <target>פורטוגזית (מוזמביק)</target>
       </segment>
     </unit>
     <unit id="cultureNameQu">
       <segment state="translated">
         <source>Quechua</source>
-        <target>Quechua</target>
+        <target>קצ׳ואה</target>
       </segment>
     </unit>
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>רומנית</target>
+        <target>רומאנש</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
       <segment state="translated">
         <source>Kirundi</source>
-        <target>קירוני</target>
+        <target>קירונדי</target>
       </segment>
     </unit>
     <unit id="cultureNameRo">
       <segment state="translated">
         <source>Romanian</source>
-        <target>רומניה</target>
+        <target>רומנית</target>
       </segment>
     </unit>
     <unit id="cultureNameRu">
       <segment state="translated">
         <source>Russian</source>
-        <target>רוסיה</target>
+        <target>רוסית</target>
       </segment>
     </unit>
     <unit id="cultureNameRw">
       <segment state="translated">
         <source>Kinyarwanda</source>
-        <target>Kinyarwanda</target>
+        <target>קיניארואנדה</target>
       </segment>
     </unit>
     <unit id="cultureNameSg">
       <segment state="translated">
         <source>Sango</source>
-        <target>סןגו</target>
+        <target>סנגו</target>
       </segment>
     </unit>
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>Sinhala</target>
+        <target>סינהלה</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
       <segment state="translated">
         <source>Slovak</source>
-        <target>סלובקיה</target>
+        <target>סלובקית</target>
       </segment>
     </unit>
     <unit id="cultureNameSl">
       <segment state="translated">
         <source>Slovene</source>
-        <target>אהוב</target>
+        <target>סלובנית</target>
       </segment>
     </unit>
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>סמואן</target>
+        <target>סמואנית</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
       <segment state="translated">
         <source>Shona</source>
-        <target>Shona</target>
+        <target>שונה</target>
       </segment>
     </unit>
     <unit id="cultureNameSo">
       <segment state="translated">
         <source>Somali</source>
-        <target>סומלי</target>
+        <target>סומלית</target>
       </segment>
     </unit>
     <unit id="cultureNameSq">
       <segment state="translated">
         <source>Albanian</source>
-        <target>אלב האלבני</target>
+        <target>אלבנית</target>
       </segment>
     </unit>
     <unit id="cultureNameSr">
       <segment state="translated">
         <source>Serbian</source>
-        <target>סרבי</target>
+        <target>סרבית</target>
       </segment>
     </unit>
     <unit id="cultureNameSs">
       <segment state="translated">
         <source>Swazi</source>
-        <target>סווצי</target>
+        <target>סוואזי</target>
       </segment>
     </unit>
     <unit id="cultureNameSt">
       <segment state="translated">
         <source>Sotho</source>
-        <target>Sotho</target>
+        <target>סותו</target>
       </segment>
     </unit>
     <unit id="cultureNameSu">
       <segment state="translated">
         <source>Sundanese</source>
-        <target>סונדי</target>
+        <target>סונדנזית</target>
       </segment>
     </unit>
     <unit id="cultureNameSv">
       <segment state="translated">
         <source>Swedish</source>
-        <target>שוודיה</target>
+        <target>שוודית</target>
       </segment>
     </unit>
     <unit id="cultureNameSw">
       <segment state="translated">
         <source>Swahili</source>
-        <target>Swahili</target>
+        <target>סווהילי</target>
       </segment>
     </unit>
     <unit id="cultureNameTa">
       <segment state="translated">
         <source>Tamil</source>
-        <target>טמיל</target>
+        <target>טמילית</target>
       </segment>
     </unit>
     <unit id="cultureNameTe">
       <segment state="translated">
         <source>Telugu</source>
-        <target>Telugu</target>
+        <target>טלוגו</target>
       </segment>
     </unit>
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>טג'יק</target>
+        <target>טג׳יקית</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
       <segment state="translated">
         <source>Thai</source>
-        <target>תאילנד</target>
+        <target>תאית</target>
       </segment>
     </unit>
     <unit id="cultureNameTi">
       <segment state="translated">
         <source>Tigrinya</source>
-        <target>Tigrinya</target>
+        <target>תיגרינית</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>טורקמן</target>
+        <target>טורקמנית</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
       <segment state="translated">
         <source>Tswana</source>
-        <target>Tswana</target>
+        <target>צוואנה</target>
       </segment>
     </unit>
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>טונגאן</target>
+        <target>טונגאנית</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
       <segment state="translated">
         <source>Turkish</source>
-        <target>טורקיה</target>
+        <target>טורקית</target>
       </segment>
     </unit>
     <unit id="cultureNameTs">
       <segment state="translated">
         <source>Tsonga</source>
-        <target>Tsonga</target>
+        <target>צונגה</target>
       </segment>
     </unit>
     <unit id="cultureNameUk">
       <segment state="translated">
         <source>Ukrainian</source>
-        <target>אוקראינה</target>
+        <target>אוקראינית</target>
       </segment>
     </unit>
     <unit id="cultureNameUr">
       <segment state="translated">
         <source>Urdu</source>
-        <target>Urdu</target>
+        <target>אורדו</target>
       </segment>
     </unit>
     <unit id="cultureNameUz">
       <segment state="translated">
         <source>Uzbek</source>
-        <target>Uzbek</target>
+        <target>אוזבקית</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
       <segment state="translated">
         <source>Venda</source>
-        <target>Venda</target>
+        <target>וונדה</target>
       </segment>
     </unit>
     <unit id="cultureNameVi">
       <segment state="translated">
         <source>Vietnamese</source>
-        <target>וייטנאם</target>
+        <target>וייטנאמית</target>
       </segment>
     </unit>
     <unit id="cultureNameXh">
       <segment state="translated">
         <source>Xhosa</source>
-        <target>Xhosa</target>
+        <target>קוסה</target>
       </segment>
     </unit>
     <unit id="cultureNameZh">
@@ -1150,13 +1150,91 @@
     <unit id="cultureNameZhSg">
       <segment state="translated">
         <source>Chinese (Singapore)</source>
-        <target>סינית (Singapore)</target>
+        <target>סינית (סינגפור)</target>
       </segment>
     </unit>
     <unit id="cultureNameZu">
       <segment state="translated">
         <source>Zulu</source>
-        <target>Zulu</target>
+        <target>זולו</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>כתובת</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>הצגת מצלמות</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>מצלמות</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>בשרת הזה אין מצלמות.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>ניסיון חוזר</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>במצב המתנה</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>מקליטה</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>לא זמינה</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>לא ידוע</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>אין תצוגה מקדימה</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

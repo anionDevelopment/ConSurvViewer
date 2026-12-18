@@ -1159,5 +1159,83 @@
         <target>Zulu</target>
       </segment>
     </unit>
+    <unit id="serverAddress">
+      <segment state="initial" subState="sc:fallback">
+        <source>Address</source>
+        <target>Address</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="initial" subState="sc:fallback">
+        <source>List cameras</source>
+        <target>List cameras</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="initial" subState="sc:fallback">
+        <source>Cameras</source>
+        <target>Cameras</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="initial" subState="sc:fallback">
+        <source>This server has no cameras.</source>
+        <target>This server has no cameras.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="initial" subState="sc:fallback">
+        <source>Try again</source>
+        <target>Try again</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="initial" subState="sc:fallback">
+        <source>Idle</source>
+        <target>Idle</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="initial" subState="sc:fallback">
+        <source>Recording</source>
+        <target>Recording</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="initial" subState="sc:fallback">
+        <source>Unavailable</source>
+        <target>Unavailable</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="initial" subState="sc:fallback">
+        <source>Unknown</source>
+        <target>Unknown</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="initial" subState="sc:fallback">
+        <source>No preview</source>
+        <target>No preview</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
+      </segment>
+    </unit>
   </file>
 </xliff>

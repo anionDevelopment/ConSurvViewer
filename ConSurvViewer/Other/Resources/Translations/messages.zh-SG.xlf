@@ -16,7 +16,7 @@
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>尚未配置服务器。请在设置页面上添加一个。</target>
+        <target>尚未配置服务器。请在设置页面中添加。</target>
       </segment>
     </unit>
     <unit id="theme">
@@ -136,7 +136,7 @@
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>请在服务器 Web 界面的设置页面上生成它。</target>
+        <target>请在服务器 Web 界面的设置页面中生成。</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
@@ -178,7 +178,7 @@
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>访问令牌未被接受或 TLS 问题</target>
+        <target>访问令牌未被接受或 TLS 出现问题</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
@@ -202,7 +202,7 @@
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>服务器未接受访问令牌</target>
+        <target>服务器不接受该访问令牌</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
@@ -236,927 +236,1005 @@
       </segment>
     </unit>
     <unit id="cultureNameAf">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Afrikaans</source>
-        <target>Afrikaans</target>
+        <target>南非荷兰语</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Amharic</source>
-        <target>Amharic</target>
+        <target>阿姆哈拉语</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic</source>
-        <target>Arabic</target>
+        <target>阿拉伯语</target>
       </segment>
     </unit>
     <unit id="cultureNameArDz">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Algeria)</source>
-        <target>Arabic (Algeria)</target>
+        <target>阿拉伯语（阿尔及利亚）</target>
       </segment>
     </unit>
     <unit id="cultureNameArEg">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Egypt)</source>
-        <target>Arabic (Egypt)</target>
+        <target>阿拉伯语（埃及）</target>
       </segment>
     </unit>
     <unit id="cultureNameArIq">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Iraq)</source>
-        <target>Arabic (Iraq)</target>
+        <target>阿拉伯语（伊拉克）</target>
       </segment>
     </unit>
     <unit id="cultureNameArLy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Libya)</source>
-        <target>Arabic (Libya)</target>
+        <target>阿拉伯语（利比亚）</target>
       </segment>
     </unit>
     <unit id="cultureNameArMa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Morocco)</source>
-        <target>Arabic (Morocco)</target>
+        <target>阿拉伯语（摩洛哥）</target>
       </segment>
     </unit>
     <unit id="cultureNameArSd">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Sudan)</source>
-        <target>Arabic (Sudan)</target>
+        <target>阿拉伯语（苏丹）</target>
       </segment>
     </unit>
     <unit id="cultureNameArSy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Syria)</source>
-        <target>Arabic (Syria)</target>
+        <target>阿拉伯语（叙利亚）</target>
       </segment>
     </unit>
     <unit id="cultureNameArTn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Tunisia)</source>
-        <target>Arabic (Tunisia)</target>
+        <target>阿拉伯语（突尼斯）</target>
       </segment>
     </unit>
     <unit id="cultureNameArYe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Arabic (Yemen)</source>
-        <target>Arabic (Yemen)</target>
+        <target>阿拉伯语（也门）</target>
       </segment>
     </unit>
     <unit id="cultureNameAy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Aymara</source>
-        <target>Aymara</target>
+        <target>艾马拉语</target>
       </segment>
     </unit>
     <unit id="cultureNameAz">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Azerbaijani</source>
-        <target>Azerbaijani</target>
+        <target>阿塞拜疆语</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Belarusian</source>
-        <target>Belarusian</target>
+        <target>白俄罗斯语</target>
       </segment>
     </unit>
     <unit id="cultureNameBg">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Bulgarian</source>
-        <target>Bulgarian</target>
+        <target>保加利亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameBi">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Bislama</source>
-        <target>Bislama</target>
+        <target>比斯拉马语</target>
       </segment>
     </unit>
     <unit id="cultureNameBn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Bengali</source>
-        <target>Bengali</target>
+        <target>孟加拉语</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Bosnian</source>
-        <target>Bosnian</target>
+        <target>波斯尼亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameCa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Catalan</source>
-        <target>Catalan</target>
+        <target>加泰罗尼亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameCs">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Czech</source>
-        <target>Czech</target>
+        <target>捷克语</target>
       </segment>
     </unit>
     <unit id="cultureNameDa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Danish</source>
-        <target>Danish</target>
+        <target>丹麦语</target>
       </segment>
     </unit>
     <unit id="cultureNameDe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>German</source>
-        <target>German</target>
+        <target>德语</target>
       </segment>
     </unit>
     <unit id="cultureNameDeAt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>German (Austria)</source>
-        <target>German (Austria)</target>
+        <target>德语（奥地利）</target>
       </segment>
     </unit>
     <unit id="cultureNameDeCh">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>German (Switzerland)</source>
-        <target>German (Switzerland)</target>
+        <target>德语（瑞士）</target>
       </segment>
     </unit>
     <unit id="cultureNameDv">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Maldivian</source>
-        <target>Maldivian</target>
+        <target>迪维希语</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Dzongkha</source>
-        <target>Dzongkha</target>
+        <target>宗卡语</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Greek</source>
-        <target>Greek</target>
+        <target>希腊语</target>
       </segment>
     </unit>
     <unit id="cultureNameEn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>English</source>
-        <target>English</target>
+        <target>英语</target>
       </segment>
     </unit>
     <unit id="cultureNameEnCa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>English (Canada)</source>
-        <target>English (Canada)</target>
+        <target>英语（加拿大）</target>
       </segment>
     </unit>
     <unit id="cultureNameEnGb">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>English (United Kingdom)</source>
-        <target>English (United Kingdom)</target>
+        <target>英语（英国）</target>
       </segment>
     </unit>
     <unit id="cultureNameEnIn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>English (India)</source>
-        <target>English (India)</target>
+        <target>英语（印度）</target>
       </segment>
     </unit>
     <unit id="cultureNameEs">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish</source>
-        <target>Spanish</target>
+        <target>西班牙语</target>
       </segment>
     </unit>
     <unit id="cultureNameEsAr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Argentina)</source>
-        <target>Spanish (Argentina)</target>
+        <target>西班牙语（阿根廷）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsBo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Bolivia)</source>
-        <target>Spanish (Bolivia)</target>
+        <target>西班牙语（玻利维亚）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCl">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Chile)</source>
-        <target>Spanish (Chile)</target>
+        <target>西班牙语（智利）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Colombia)</source>
-        <target>Spanish (Colombia)</target>
+        <target>西班牙语（哥伦比亚）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Costa Rica)</source>
-        <target>Spanish (Costa Rica)</target>
+        <target>西班牙语（哥斯达黎加）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCu">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Cuba)</source>
-        <target>Spanish (Cuba)</target>
+        <target>西班牙语（古巴）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsDo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Dominican Republic)</source>
-        <target>Spanish (Dominican Republic)</target>
+        <target>西班牙语（多米尼加共和国）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsEc">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Ecuador)</source>
-        <target>Spanish (Ecuador)</target>
+        <target>西班牙语（厄瓜多尔）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsGt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Guatemala)</source>
-        <target>Spanish (Guatemala)</target>
+        <target>西班牙语（危地马拉）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsHn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Honduras)</source>
-        <target>Spanish (Honduras)</target>
+        <target>西班牙语（洪都拉斯）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsMx">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Mexico)</source>
-        <target>Spanish (Mexico)</target>
+        <target>西班牙语（墨西哥）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsNi">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Nicaragua)</source>
-        <target>Spanish (Nicaragua)</target>
+        <target>西班牙语（尼加拉瓜）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Panama)</source>
-        <target>Spanish (Panama)</target>
+        <target>西班牙语（巴拿马）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Peru)</source>
-        <target>Spanish (Peru)</target>
+        <target>西班牙语（秘鲁）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Paraguay)</source>
-        <target>Spanish (Paraguay)</target>
+        <target>西班牙语（巴拉圭）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsSv">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (El Salvador)</source>
-        <target>Spanish (El Salvador)</target>
+        <target>西班牙语（萨尔瓦多）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsUy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Uruguay)</source>
-        <target>Spanish (Uruguay)</target>
+        <target>西班牙语（乌拉圭）</target>
       </segment>
     </unit>
     <unit id="cultureNameEsVe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Spanish (Venezuela)</source>
-        <target>Spanish (Venezuela)</target>
+        <target>西班牙语（委内瑞拉）</target>
       </segment>
     </unit>
     <unit id="cultureNameEt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Estonian</source>
-        <target>Estonian</target>
+        <target>爱沙尼亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameFa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Persian (Farsi)</source>
-        <target>Persian (Farsi)</target>
+        <target>波斯语</target>
       </segment>
     </unit>
     <unit id="cultureNameFaAf">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>Persian (Farsi) (Afghanistan)</target>
+        <target>波斯语（阿富汗）</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Finnish</source>
-        <target>Finnish</target>
+        <target>芬兰语</target>
       </segment>
     </unit>
     <unit id="cultureNameFil">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Filipino</source>
-        <target>Filipino</target>
+        <target>菲律宾语</target>
       </segment>
     </unit>
     <unit id="cultureNameFj">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Fijian</source>
-        <target>Fijian</target>
+        <target>斐济语</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>French</source>
-        <target>French</target>
+        <target>法语</target>
       </segment>
     </unit>
     <unit id="cultureNameFrCa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>French (Canada)</source>
-        <target>French (Canada)</target>
+        <target>法语（加拿大）</target>
       </segment>
     </unit>
     <unit id="cultureNameGa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Irish</source>
-        <target>Irish</target>
+        <target>爱尔兰语</target>
       </segment>
     </unit>
     <unit id="cultureNameGn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Guaraní</source>
-        <target>Guaraní</target>
+        <target>瓜拉尼语</target>
       </segment>
     </unit>
     <unit id="cultureNameGu">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Gujarati</source>
-        <target>Gujarati</target>
+        <target>古吉拉特语</target>
       </segment>
     </unit>
     <unit id="cultureNameHa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hausa</source>
-        <target>Hausa</target>
+        <target>豪萨语</target>
       </segment>
     </unit>
     <unit id="cultureNameHe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hebrew</source>
-        <target>Hebrew</target>
+        <target>希伯来语</target>
       </segment>
     </unit>
     <unit id="cultureNameHi">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hindi</source>
-        <target>Hindi</target>
+        <target>印地语</target>
       </segment>
     </unit>
     <unit id="cultureNameHo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hiri Motu</source>
-        <target>Hiri Motu</target>
+        <target>希里莫图语</target>
       </segment>
     </unit>
     <unit id="cultureNameHr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Croatian</source>
-        <target>Croatian</target>
+        <target>克罗地亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameHt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Haitian Creole</source>
-        <target>Haitian Creole</target>
+        <target>海地克里奥尔语</target>
       </segment>
     </unit>
     <unit id="cultureNameHu">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hungarian</source>
-        <target>Hungarian</target>
+        <target>匈牙利语</target>
       </segment>
     </unit>
     <unit id="cultureNameHy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Armenian</source>
-        <target>Armenian</target>
+        <target>亚美尼亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameHz">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Herero</source>
-        <target>Herero</target>
+        <target>赫雷罗语</target>
       </segment>
     </unit>
     <unit id="cultureNameId">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Indonesian</source>
-        <target>Indonesian</target>
+        <target>印度尼西亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameIs">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Icelandic</source>
-        <target>Icelandic</target>
+        <target>冰岛语</target>
       </segment>
     </unit>
     <unit id="cultureNameIt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Italian</source>
-        <target>Italian</target>
+        <target>意大利语</target>
       </segment>
     </unit>
     <unit id="cultureNameJa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Japanese</source>
-        <target>Japanese</target>
+        <target>日语</target>
       </segment>
     </unit>
     <unit id="cultureNameJv">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Javanese</source>
-        <target>Javanese</target>
+        <target>爪哇语</target>
       </segment>
     </unit>
     <unit id="cultureNameKa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Georgian</source>
-        <target>Georgian</target>
+        <target>格鲁吉亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameKg">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Kikongo</source>
-        <target>Kikongo</target>
+        <target>刚果语</target>
       </segment>
     </unit>
     <unit id="cultureNameKk">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Kazakh</source>
-        <target>Kazakh</target>
+        <target>哈萨克语</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Khmer</source>
-        <target>Khmer</target>
+        <target>高棉语</target>
       </segment>
     </unit>
     <unit id="cultureNameKn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Kannada</source>
-        <target>Kannada</target>
+        <target>卡纳达语</target>
       </segment>
     </unit>
     <unit id="cultureNameKo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Korean</source>
-        <target>Korean</target>
+        <target>韩语</target>
       </segment>
     </unit>
     <unit id="cultureNameKu">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Kurdish</source>
-        <target>Kurdish</target>
+        <target>库尔德语</target>
       </segment>
     </unit>
     <unit id="cultureNameKy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Kyrgyz</target>
+        <target>吉尔吉斯语</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Latin</source>
-        <target>Latin</target>
+        <target>拉丁语</target>
       </segment>
     </unit>
     <unit id="cultureNameLb">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Luxembourgish</source>
-        <target>Luxembourgish</target>
+        <target>卢森堡语</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Lingala</source>
-        <target>Lingala</target>
+        <target>林加拉语</target>
       </segment>
     </unit>
     <unit id="cultureNameLo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Lao</source>
-        <target>Lao</target>
+        <target>老挝语</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Lithuanian</source>
-        <target>Lithuanian</target>
+        <target>立陶宛语</target>
       </segment>
     </unit>
     <unit id="cultureNameLv">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Latvian</source>
-        <target>Latvian</target>
+        <target>拉脱维亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameMg">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Malagasy</source>
-        <target>Malagasy</target>
+        <target>马达加斯加语</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Marshallese</source>
-        <target>Marshallese</target>
+        <target>马绍尔语</target>
       </segment>
     </unit>
     <unit id="cultureNameMi">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Māori</source>
-        <target>Māori</target>
+        <target>毛利语</target>
       </segment>
     </unit>
     <unit id="cultureNameMk">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Macedonian</source>
-        <target>Macedonian</target>
+        <target>马其顿语</target>
       </segment>
     </unit>
     <unit id="cultureNameMn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Mongolian</source>
-        <target>Mongolian</target>
+        <target>蒙古语</target>
       </segment>
     </unit>
     <unit id="cultureNameMr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Marathi</source>
-        <target>Marathi</target>
+        <target>马拉地语</target>
       </segment>
     </unit>
     <unit id="cultureNameMs">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Malay</source>
-        <target>Malay</target>
+        <target>马来语</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Maltese</source>
-        <target>Maltese</target>
+        <target>马耳他语</target>
       </segment>
     </unit>
     <unit id="cultureNameMy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Burmese</source>
-        <target>Burmese</target>
+        <target>缅甸语</target>
       </segment>
     </unit>
     <unit id="cultureNameNa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Nauru</source>
-        <target>Nauru</target>
+        <target>瑙鲁语</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>Norwegian Bokmål</target>
+        <target>书面挪威语</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>Northern Ndebele</target>
+        <target>北恩德贝莱语</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Nepali</source>
-        <target>Nepali</target>
+        <target>尼泊尔语</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Ndonga</source>
-        <target>Ndonga</target>
+        <target>恩东加语</target>
       </segment>
     </unit>
     <unit id="cultureNameNl">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Dutch</source>
-        <target>Dutch</target>
+        <target>荷兰语</target>
       </segment>
     </unit>
     <unit id="cultureNameNn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Norwegian Nynorsk</source>
-        <target>Norwegian Nynorsk</target>
+        <target>新挪威语</target>
       </segment>
     </unit>
     <unit id="cultureNameNr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>Southern Ndebele</target>
+        <target>南恩德贝莱语</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Chewa</source>
-        <target>Chewa</target>
+        <target>切瓦语</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Punjabi</source>
-        <target>Punjabi</target>
+        <target>旁遮普语</target>
       </segment>
     </unit>
     <unit id="cultureNamePl">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Polish</source>
-        <target>Polish</target>
+        <target>波兰语</target>
       </segment>
     </unit>
     <unit id="cultureNamePs">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Pashto</source>
-        <target>Pashto</target>
+        <target>普什图语</target>
       </segment>
     </unit>
     <unit id="cultureNamePt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Portuguese</source>
-        <target>Portuguese</target>
+        <target>葡萄牙语</target>
       </segment>
     </unit>
     <unit id="cultureNamePtAo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Portuguese (Angola)</source>
-        <target>Portuguese (Angola)</target>
+        <target>葡萄牙语（安哥拉）</target>
       </segment>
     </unit>
     <unit id="cultureNamePtBr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Portuguese (Brazil)</source>
-        <target>Portuguese (Brazil)</target>
+        <target>葡萄牙语（巴西）</target>
       </segment>
     </unit>
     <unit id="cultureNamePtMz">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Portuguese (Mozambique)</source>
-        <target>Portuguese (Mozambique)</target>
+        <target>葡萄牙语（莫桑比克）</target>
       </segment>
     </unit>
     <unit id="cultureNameQu">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Quechua</source>
-        <target>Quechua</target>
+        <target>克丘亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameRm">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Romansh</source>
-        <target>Romansh</target>
+        <target>罗曼什语</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Kirundi</source>
-        <target>Kirundi</target>
+        <target>基隆迪语</target>
       </segment>
     </unit>
     <unit id="cultureNameRo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Romanian</source>
-        <target>Romanian</target>
+        <target>罗马尼亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameRu">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Russian</source>
-        <target>Russian</target>
+        <target>俄语</target>
       </segment>
     </unit>
     <unit id="cultureNameRw">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Kinyarwanda</source>
-        <target>Kinyarwanda</target>
+        <target>卢旺达语</target>
       </segment>
     </unit>
     <unit id="cultureNameSg">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Sango</source>
-        <target>Sango</target>
+        <target>桑戈语</target>
       </segment>
     </unit>
     <unit id="cultureNameSi">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Sinhala</source>
-        <target>Sinhala</target>
+        <target>僧伽罗语</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Slovak</source>
-        <target>Slovak</target>
+        <target>斯洛伐克语</target>
       </segment>
     </unit>
     <unit id="cultureNameSl">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Slovene</source>
-        <target>Slovene</target>
+        <target>斯洛文尼亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameSm">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Samoan</source>
-        <target>Samoan</target>
+        <target>萨摩亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Shona</source>
-        <target>Shona</target>
+        <target>绍纳语</target>
       </segment>
     </unit>
     <unit id="cultureNameSo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Somali</source>
-        <target>Somali</target>
+        <target>索马里语</target>
       </segment>
     </unit>
     <unit id="cultureNameSq">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Albanian</source>
-        <target>Albanian</target>
+        <target>阿尔巴尼亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameSr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Serbian</source>
-        <target>Serbian</target>
+        <target>塞尔维亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameSs">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Swazi</source>
-        <target>Swazi</target>
+        <target>斯瓦蒂语</target>
       </segment>
     </unit>
     <unit id="cultureNameSt">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Sotho</source>
-        <target>Sotho</target>
+        <target>索托语</target>
       </segment>
     </unit>
     <unit id="cultureNameSu">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Sundanese</source>
-        <target>Sundanese</target>
+        <target>巽他语</target>
       </segment>
     </unit>
     <unit id="cultureNameSv">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Swedish</source>
-        <target>Swedish</target>
+        <target>瑞典语</target>
       </segment>
     </unit>
     <unit id="cultureNameSw">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Swahili</source>
-        <target>Swahili</target>
+        <target>斯瓦希里语</target>
       </segment>
     </unit>
     <unit id="cultureNameTa">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tamil</source>
-        <target>Tamil</target>
+        <target>泰米尔语</target>
       </segment>
     </unit>
     <unit id="cultureNameTe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Telugu</source>
-        <target>Telugu</target>
+        <target>泰卢固语</target>
       </segment>
     </unit>
     <unit id="cultureNameTg">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tajik</source>
-        <target>Tajik</target>
+        <target>塔吉克语</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Thai</source>
-        <target>Thai</target>
+        <target>泰语</target>
       </segment>
     </unit>
     <unit id="cultureNameTi">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tigrinya</source>
-        <target>Tigrinya</target>
+        <target>提格里尼亚语</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Turkmen</source>
-        <target>Turkmen</target>
+        <target>土库曼语</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tswana</source>
-        <target>Tswana</target>
+        <target>茨瓦纳语</target>
       </segment>
     </unit>
     <unit id="cultureNameTo">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tongan</source>
-        <target>Tongan</target>
+        <target>汤加语</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Turkish</source>
-        <target>Turkish</target>
+        <target>土耳其语</target>
       </segment>
     </unit>
     <unit id="cultureNameTs">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tsonga</source>
-        <target>Tsonga</target>
+        <target>聪加语</target>
       </segment>
     </unit>
     <unit id="cultureNameUk">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Ukrainian</source>
-        <target>Ukrainian</target>
+        <target>乌克兰语</target>
       </segment>
     </unit>
     <unit id="cultureNameUr">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Urdu</source>
-        <target>Urdu</target>
+        <target>乌尔都语</target>
       </segment>
     </unit>
     <unit id="cultureNameUz">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Uzbek</source>
-        <target>Uzbek</target>
+        <target>乌兹别克语</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Venda</source>
-        <target>Venda</target>
+        <target>文达语</target>
       </segment>
     </unit>
     <unit id="cultureNameVi">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Vietnamese</source>
-        <target>Vietnamese</target>
+        <target>越南语</target>
       </segment>
     </unit>
     <unit id="cultureNameXh">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Xhosa</source>
-        <target>Xhosa</target>
+        <target>科萨语</target>
       </segment>
     </unit>
     <unit id="cultureNameZh">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Chinese</source>
-        <target>Chinese</target>
+        <target>中文</target>
       </segment>
     </unit>
     <unit id="cultureNameZhSg">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Chinese (Singapore)</source>
-        <target>Chinese (Singapore)</target>
+        <target>中文（新加坡）</target>
       </segment>
     </unit>
     <unit id="cultureNameZu">
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Zulu</source>
-        <target>Zulu</target>
+        <target>祖鲁语</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>地址</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>列出摄像头</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>摄像头</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>此服务器没有摄像头。</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>重试</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>空闲</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>录制中</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>不可用</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>未知</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>无预览</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

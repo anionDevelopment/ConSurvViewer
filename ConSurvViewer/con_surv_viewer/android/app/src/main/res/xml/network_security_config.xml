@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android's media-player (which plays the live streams of the cameras) trusts the certificate-authorities which the
+     user installed on the device only if the app allows it. The app already lets its own connections trust them (see
+     lib/security/user_certificates.dart), so that a server with a certificate of an own certificate-authority (for
+     example of a company) can be used; this lets the live stream trust the same authorities. -->
+<network-security-config>
+    <base-config>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

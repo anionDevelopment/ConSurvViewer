@@ -10,7 +10,7 @@
     <unit id="settings">
       <segment state="translated">
         <source>Settings</source>
-        <target>Impostazioni impostazioni</target>
+        <target>Impostazioni</target>
       </segment>
     </unit>
     <unit id="noServerConfigured">
@@ -28,13 +28,13 @@
     <unit id="themeSystem">
       <segment state="translated">
         <source>Follow system</source>
-        <target>Seguire il sistema</target>
+        <target>Segui il sistema</target>
       </segment>
     </unit>
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>Luce</target>
+        <target>Chiaro</target>
       </segment>
     </unit>
     <unit id="themeDark">
@@ -52,7 +52,7 @@
     <unit id="languageSystem">
       <segment state="translated">
         <source>System default</source>
-        <target>Di default del sistema</target>
+        <target>Predefinita del sistema</target>
       </segment>
     </unit>
     <unit id="servers">
@@ -70,19 +70,19 @@
     <unit id="editServer">
       <segment state="translated">
         <source>Edit server</source>
-        <target>Modifica del server</target>
+        <target>Modifica server</target>
       </segment>
     </unit>
     <unit id="deleteServer">
       <segment state="translated">
         <source>Delete server</source>
-        <target>Cancella server</target>
+        <target>Elimina server</target>
       </segment>
     </unit>
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Eliminare questo server e il suo accesso da questo dispositivo?</target>
+        <target>Eliminare questo server e il suo token di accesso da questo dispositivo?</target>
       </segment>
     </unit>
     <unit id="cancel">
@@ -94,7 +94,7 @@
     <unit id="delete">
       <segment state="translated">
         <source>Delete</source>
-        <target>Cancella</target>
+        <target>Elimina</target>
       </segment>
     </unit>
     <unit id="save">
@@ -124,31 +124,31 @@
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Url</target>
+        <target>URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>Accesso diretto</target>
+        <target>Token di accesso</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Generarlo nella pagina delle impostazioni del web-ui del server.</target>
+        <target>Generalo nella pagina delle impostazioni dell'interfaccia web del server.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>Mostra l'accesso-token</target>
+        <target>Mostra token di accesso</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
       <segment state="translated">
         <source>Hide access-token</source>
-        <target>Nascondi l'accesso</target>
+        <target>Nascondi token di accesso</target>
       </segment>
     </unit>
     <unit id="nameRequired">
@@ -166,7 +166,7 @@
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>È richiesto un accesso.</target>
+        <target>È richiesto un token di accesso.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
@@ -178,7 +178,7 @@
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Accesso non accettato o tls-problem</target>
+        <target>Token di accesso non accettato o problema TLS</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
@@ -190,31 +190,31 @@
     <unit id="serverChecking">
       <segment state="translated">
         <source>Checking</source>
-        <target>Controllo</target>
+        <target>Verifica in corso</target>
       </segment>
     </unit>
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>L'url del server non è un valido http- o https-url</target>
+        <target>L'URL del server non è un URL http o https valido</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>Il server non ha accettato l'accesso-token</target>
+        <target>Il server non ha accettato il token di accesso</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
       <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>Il server ha risposto con uno stato inaspettato</target>
+        <target>Il server ha risposto con uno stato imprevisto</target>
       </segment>
     </unit>
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>La connessione tls non poteva essere stabilita</target>
+        <target>Impossibile stabilire la connessione TLS</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
@@ -232,7 +232,7 @@
     <unit id="problemRequestFailed">
       <segment state="translated">
         <source>The request failed</source>
-        <target>La richiesta è fallita</target>
+        <target>La richiesta non è riuscita</target>
       </segment>
     </unit>
     <unit id="cultureNameAf">
@@ -244,7 +244,7 @@
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>Amharic</target>
+        <target>Amarico</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
@@ -316,7 +316,7 @@
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>Azerbaigian</target>
+        <target>Azero</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
@@ -340,7 +340,7 @@
     <unit id="cultureNameBn">
       <segment state="translated">
         <source>Bengali</source>
-        <target>Bengali</target>
+        <target>Bengalese</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
@@ -370,7 +370,7 @@
     <unit id="cultureNameDe">
       <segment state="translated">
         <source>German</source>
-        <target>Germania</target>
+        <target>Tedesco</target>
       </segment>
     </unit>
     <unit id="cultureNameDeAt">
@@ -388,7 +388,7 @@
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Maldivian</target>
+        <target>Maldiviano</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
@@ -562,7 +562,7 @@
     <unit id="cultureNameFi">
       <segment state="translated">
         <source>Finnish</source>
-        <target>Finlandia</target>
+        <target>Finlandese</target>
       </segment>
     </unit>
     <unit id="cultureNameFil">
@@ -574,7 +574,7 @@
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>Fijian</target>
+        <target>Figiano</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
@@ -592,7 +592,7 @@
     <unit id="cultureNameGa">
       <segment state="translated">
         <source>Irish</source>
-        <target>Irlanda</target>
+        <target>Irlandese</target>
       </segment>
     </unit>
     <unit id="cultureNameGn">
@@ -634,7 +634,7 @@
     <unit id="cultureNameHr">
       <segment state="translated">
         <source>Croatian</source>
-        <target>Croazia</target>
+        <target>Croato</target>
       </segment>
     </unit>
     <unit id="cultureNameHt">
@@ -646,7 +646,7 @@
     <unit id="cultureNameHu">
       <segment state="translated">
         <source>Hungarian</source>
-        <target>Ungheria</target>
+        <target>Ungherese</target>
       </segment>
     </unit>
     <unit id="cultureNameHy">
@@ -658,7 +658,7 @@
     <unit id="cultureNameHz">
       <segment state="translated">
         <source>Herero</source>
-        <target>Qui</target>
+        <target>Herero</target>
       </segment>
     </unit>
     <unit id="cultureNameId">
@@ -682,13 +682,13 @@
     <unit id="cultureNameJa">
       <segment state="translated">
         <source>Japanese</source>
-        <target>Giappone</target>
+        <target>Giapponese</target>
       </segment>
     </unit>
     <unit id="cultureNameJv">
       <segment state="translated">
         <source>Javanese</source>
-        <target>Javanese</target>
+        <target>Giavanese</target>
       </segment>
     </unit>
     <unit id="cultureNameKa">
@@ -706,7 +706,7 @@
     <unit id="cultureNameKk">
       <segment state="translated">
         <source>Kazakh</source>
-        <target>Kazakh</target>
+        <target>Kazako</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
@@ -730,13 +730,13 @@
     <unit id="cultureNameKu">
       <segment state="translated">
         <source>Kurdish</source>
-        <target>Kurdi</target>
+        <target>Curdo</target>
       </segment>
     </unit>
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>Kyrgyz</target>
+        <target>Kirghiso</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
@@ -748,7 +748,7 @@
     <unit id="cultureNameLb">
       <segment state="translated">
         <source>Luxembourgish</source>
-        <target>Lussemburgo</target>
+        <target>Lussemburghese</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
@@ -772,7 +772,7 @@
     <unit id="cultureNameLv">
       <segment state="translated">
         <source>Latvian</source>
-        <target>Lettonia</target>
+        <target>Lettone</target>
       </segment>
     </unit>
     <unit id="cultureNameMg">
@@ -802,7 +802,7 @@
     <unit id="cultureNameMn">
       <segment state="translated">
         <source>Mongolian</source>
-        <target>Mongolia</target>
+        <target>Mongolo</target>
       </segment>
     </unit>
     <unit id="cultureNameMr">
@@ -814,7 +814,7 @@
     <unit id="cultureNameMs">
       <segment state="translated">
         <source>Malay</source>
-        <target>Malay</target>
+        <target>Malese</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
@@ -826,7 +826,7 @@
     <unit id="cultureNameMy">
       <segment state="translated">
         <source>Burmese</source>
-        <target>Burmese</target>
+        <target>Birmano</target>
       </segment>
     </unit>
     <unit id="cultureNameNa">
@@ -838,7 +838,7 @@
     <unit id="cultureNameNb">
       <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>Norvegia Bokmål</target>
+        <target>Norvegese Bokmål</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
@@ -850,7 +850,7 @@
     <unit id="cultureNameNe">
       <segment state="translated">
         <source>Nepali</source>
-        <target>Nepalesi</target>
+        <target>Nepalese</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
@@ -862,7 +862,7 @@
     <unit id="cultureNameNl">
       <segment state="translated">
         <source>Dutch</source>
-        <target>Paesi Bassi</target>
+        <target>Olandese</target>
       </segment>
     </unit>
     <unit id="cultureNameNn">
@@ -934,7 +934,7 @@
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>Romanzo</target>
+        <target>Romancio</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
@@ -970,13 +970,13 @@
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>Sinhala</target>
+        <target>Singalese</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
       <segment state="translated">
         <source>Slovak</source>
-        <target>Slovacchia</target>
+        <target>Slovacco</target>
       </segment>
     </unit>
     <unit id="cultureNameSl">
@@ -988,7 +988,7 @@
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>Samoan</target>
+        <target>Samoano</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
@@ -1000,7 +1000,7 @@
     <unit id="cultureNameSo">
       <segment state="translated">
         <source>Somali</source>
-        <target>Soma</target>
+        <target>Somalo</target>
       </segment>
     </unit>
     <unit id="cultureNameSq">
@@ -1012,7 +1012,7 @@
     <unit id="cultureNameSr">
       <segment state="translated">
         <source>Serbian</source>
-        <target>Serbia</target>
+        <target>Serbo</target>
       </segment>
     </unit>
     <unit id="cultureNameSs">
@@ -1036,13 +1036,13 @@
     <unit id="cultureNameSv">
       <segment state="translated">
         <source>Swedish</source>
-        <target>Svezia</target>
+        <target>Svedese</target>
       </segment>
     </unit>
     <unit id="cultureNameSw">
       <segment state="translated">
         <source>Swahili</source>
-        <target>DISPOSIZIONE</target>
+        <target>Swahili</target>
       </segment>
     </unit>
     <unit id="cultureNameTa">
@@ -1054,13 +1054,13 @@
     <unit id="cultureNameTe">
       <segment state="translated">
         <source>Telugu</source>
-        <target>Tel</target>
+        <target>Telugu</target>
       </segment>
     </unit>
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>Tajik</target>
+        <target>Tagico</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
@@ -1072,13 +1072,13 @@
     <unit id="cultureNameTi">
       <segment state="translated">
         <source>Tigrinya</source>
-        <target>Tigri</target>
+        <target>Tigrino</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>Turchi</target>
+        <target>Turkmeno</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
@@ -1090,7 +1090,7 @@
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>Tongan</target>
+        <target>Tongano</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
@@ -1120,7 +1120,7 @@
     <unit id="cultureNameUz">
       <segment state="translated">
         <source>Uzbek</source>
-        <target>Uzbek</target>
+        <target>Uzbeco</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
@@ -1157,6 +1157,84 @@
       <segment state="translated">
         <source>Zulu</source>
         <target>Zulu</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>Indirizzo</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>Elenca telecamere</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>Telecamere</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>Questo server non ha telecamere.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>Riprova</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>Inattiva</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>In registrazione</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>Non disponibile</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>Sconosciuto</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>Nessuna anteprima</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

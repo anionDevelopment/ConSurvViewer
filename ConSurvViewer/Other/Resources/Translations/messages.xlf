@@ -966,5 +966,70 @@
         <source>Zulu</source>
       </segment>
     </unit>
+    <unit id="serverAddress">
+      <segment state="initial">
+        <source>Address</source>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="initial">
+        <source>List cameras</source>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="initial">
+        <source>Cameras</source>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="initial">
+        <source>This server has no cameras.</source>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial">
+        <source>The cameras could not be loaded</source>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="initial">
+        <source>Try again</source>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="initial">
+        <source>Idle</source>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="initial">
+        <source>Recording</source>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="initial">
+        <source>Unavailable</source>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="initial">
+        <source>Unknown</source>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial">
+        <source>State</source>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="initial">
+        <source>No preview</source>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial">
+        <source>The live stream could not be played</source>
+      </segment>
+    </unit>
   </file>
 </xliff>

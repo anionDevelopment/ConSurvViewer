@@ -4,7 +4,7 @@
     <unit id="home">
       <segment state="translated">
         <source>Home</source>
-        <target>Begin</target>
+        <target>Start</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -16,7 +16,7 @@
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>Er is nog geen server ingesteld. Voeg er een toe aan de instellingen-pagina.</target>
+        <target>Er is nog geen server ingesteld. Voeg er een toe op de instellingenpagina.</target>
       </segment>
     </unit>
     <unit id="theme">
@@ -82,7 +82,7 @@
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>Deze server en de access-token van dit apparaat verwijderen?</target>
+        <target>Deze server en het toegangstoken van dit apparaat verwijderen?</target>
       </segment>
     </unit>
     <unit id="cancel">
@@ -124,49 +124,49 @@
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>Url</target>
+        <target>URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>Toegangstoets</target>
+        <target>Toegangstoken</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>Genereer het op de instellingen-pagina van het web-ui van de server.</target>
+        <target>Genereer het op de instellingenpagina van de webinterface van de server.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>Access-token tonen</target>
+        <target>Toegangstoken tonen</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
       <segment state="translated">
         <source>Hide access-token</source>
-        <target>Access-token verbergen</target>
+        <target>Toegangstoken verbergen</target>
       </segment>
     </unit>
     <unit id="nameRequired">
       <segment state="translated">
         <source>A name is required.</source>
-        <target>Een naam is vereist.</target>
+        <target>Een naam is verplicht.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>Een url die begint met "https://" of "http://" is vereist.</target>
+        <target>Een URL die begint met "https://" of "http://" is verplicht.</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>Een toegangskaart is vereist.</target>
+        <target>Een toegangstoken is verplicht.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
@@ -178,7 +178,7 @@
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>Toegankelijkheid niet geaccepteerd of problemen</target>
+        <target>Toegangstoken niet geaccepteerd of TLS-probleem</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
@@ -190,31 +190,31 @@
     <unit id="serverChecking">
       <segment state="translated">
         <source>Checking</source>
-        <target>Controle</target>
+        <target>Wordt gecontroleerd</target>
       </segment>
     </unit>
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>De url van de server is geen geldig http- of https-url</target>
+        <target>De URL van de server is geen geldige http- of https-URL</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>De server heeft de toegangstoets niet geaccepteerd</target>
+        <target>De server heeft het toegangstoken niet geaccepteerd</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
       <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>De server beantwoordde met een onverwachte status</target>
+        <target>De server antwoordde met een onverwachte status</target>
       </segment>
     </unit>
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>De tls-connectie kon niet worden vastgesteld</target>
+        <target>De TLS-verbinding kon niet worden opgezet</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
@@ -244,7 +244,7 @@
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>Amharic</target>
+        <target>Amhaars</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
@@ -316,13 +316,13 @@
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>Azerbeidzjan</target>
+        <target>Azerbeidzjaans</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
       <segment state="translated">
         <source>Belarusian</source>
-        <target>Belarussisch</target>
+        <target>Wit-Russisch</target>
       </segment>
     </unit>
     <unit id="cultureNameBg">
@@ -388,7 +388,7 @@
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Maldiviaans</target>
+        <target>Divehi</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
@@ -574,7 +574,7 @@
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>Fiji-eilanden</target>
+        <target>Fijisch</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
@@ -634,13 +634,13 @@
     <unit id="cultureNameHr">
       <segment state="translated">
         <source>Croatian</source>
-        <target>Kroatië</target>
+        <target>Kroatisch</target>
       </segment>
     </unit>
     <unit id="cultureNameHt">
       <segment state="translated">
         <source>Haitian Creole</source>
-        <target>Haïtiaanse Creools</target>
+        <target>Haïtiaans Creools</target>
       </segment>
     </unit>
     <unit id="cultureNameHu">
@@ -706,7 +706,7 @@
     <unit id="cultureNameKk">
       <segment state="translated">
         <source>Kazakh</source>
-        <target>Kazakhstan</target>
+        <target>Kazachs</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
@@ -778,7 +778,7 @@
     <unit id="cultureNameMg">
       <segment state="translated">
         <source>Malagasy</source>
-        <target>Malagassische</target>
+        <target>Malagassisch</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
@@ -880,7 +880,7 @@
     <unit id="cultureNameNy">
       <segment state="translated">
         <source>Chewa</source>
-        <target>Chewa</target>
+        <target>Chichewa</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
@@ -934,7 +934,7 @@
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>Romantisch</target>
+        <target>Reto-Romaans</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
@@ -1006,7 +1006,7 @@
     <unit id="cultureNameSq">
       <segment state="translated">
         <source>Albanian</source>
-        <target>Albanezen</target>
+        <target>Albanees</target>
       </segment>
     </unit>
     <unit id="cultureNameSr">
@@ -1030,7 +1030,7 @@
     <unit id="cultureNameSu">
       <segment state="translated">
         <source>Sundanese</source>
-        <target>Sundanese</target>
+        <target>Soendanees</target>
       </segment>
     </unit>
     <unit id="cultureNameSv">
@@ -1060,7 +1060,7 @@
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>Tajik</target>
+        <target>Tadzjieks</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
@@ -1078,7 +1078,7 @@
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>Turkmenen</target>
+        <target>Turkmeens</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
@@ -1090,7 +1090,7 @@
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>Tongan</target>
+        <target>Tongaans</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
@@ -1157,6 +1157,84 @@
       <segment state="translated">
         <source>Zulu</source>
         <target>Zulu</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>Adres</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>Camera's weergeven</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>Camera's</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>Deze server heeft geen camera's.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>Opnieuw proberen</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>Inactief</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>Neemt op</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>Niet beschikbaar</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>Onbekend</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>Geen voorbeeld</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>

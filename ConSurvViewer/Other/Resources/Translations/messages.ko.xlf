@@ -4,55 +4,55 @@
     <unit id="home">
       <segment state="translated">
         <source>Home</source>
-        <target>(주)</target>
+        <target>홈</target>
       </segment>
     </unit>
     <unit id="settings">
       <segment state="translated">
         <source>Settings</source>
-        <target>지원하다</target>
+        <target>설정</target>
       </segment>
     </unit>
     <unit id="noServerConfigured">
       <segment state="translated">
         <source>No server is configured yet. Add one on the settings-page.</source>
-        <target>서버가 아직 구성되지 않습니다. 설정 페이지에 하나 추가.</target>
+        <target>아직 구성된 서버가 없습니다. 설정 페이지에서 서버를 추가하세요.</target>
       </segment>
     </unit>
     <unit id="theme">
       <segment state="translated">
         <source>Theme</source>
-        <target>이름 *</target>
+        <target>테마</target>
       </segment>
     </unit>
     <unit id="themeSystem">
       <segment state="translated">
         <source>Follow system</source>
-        <target>시스템</target>
+        <target>시스템 설정 따르기</target>
       </segment>
     </unit>
     <unit id="themeLight">
       <segment state="translated">
         <source>Light</source>
-        <target>제품 정보</target>
+        <target>라이트</target>
       </segment>
     </unit>
     <unit id="themeDark">
       <segment state="translated">
         <source>Dark</source>
-        <target>한국어</target>
+        <target>다크</target>
       </segment>
     </unit>
     <unit id="language">
       <segment state="translated">
         <source>Language</source>
-        <target>* 이름</target>
+        <target>언어</target>
       </segment>
     </unit>
     <unit id="languageSystem">
       <segment state="translated">
         <source>System default</source>
-        <target>시스템 기본</target>
+        <target>시스템 기본값</target>
       </segment>
     </unit>
     <unit id="servers">
@@ -82,67 +82,67 @@
     <unit id="deleteServerQuestion">
       <segment state="translated">
         <source>Delete this server and its access-token from this device?</source>
-        <target>이 서버와 이 장치에서 액세스 토큰을 삭제?</target>
+        <target>이 서버와 이 기기에 저장된 액세스 토큰을 삭제하시겠습니까?</target>
       </segment>
     </unit>
     <unit id="cancel">
       <segment state="translated">
         <source>Cancel</source>
-        <target>이름 *</target>
+        <target>취소</target>
       </segment>
     </unit>
     <unit id="delete">
       <segment state="translated">
         <source>Delete</source>
-        <target>기타 제품</target>
+        <target>삭제</target>
       </segment>
     </unit>
     <unit id="save">
       <segment state="translated">
         <source>Save</source>
-        <target>제품 정보</target>
+        <target>저장</target>
       </segment>
     </unit>
     <unit id="copy">
       <segment state="translated">
         <source>Copy</source>
-        <target>관련 기사</target>
+        <target>복사</target>
       </segment>
     </unit>
     <unit id="close">
       <segment state="translated">
         <source>Close</source>
-        <target>뚱 베어</target>
+        <target>닫기</target>
       </segment>
     </unit>
     <unit id="serverName">
       <segment state="translated">
         <source>Name</source>
-        <target>이름 *</target>
+        <target>이름</target>
       </segment>
     </unit>
     <unit id="serverUrl">
       <segment state="translated">
         <source>Url</source>
-        <target>뚱 베어</target>
+        <target>URL</target>
       </segment>
     </unit>
     <unit id="accessToken">
       <segment state="translated">
         <source>Access-token</source>
-        <target>오시는 길</target>
+        <target>액세스 토큰</target>
       </segment>
     </unit>
     <unit id="accessTokenHelp">
       <segment state="translated">
         <source>Generate it on the settings-page of the web-ui of the server.</source>
-        <target>서버의 web-ui의 설정 페이지에 생성.</target>
+        <target>서버 웹 UI의 설정 페이지에서 생성하세요.</target>
       </segment>
     </unit>
     <unit id="showAccessToken">
       <segment state="translated">
         <source>Show access-token</source>
-        <target>오시는 길</target>
+        <target>액세스 토큰 표시</target>
       </segment>
     </unit>
     <unit id="hideAccessToken">
@@ -154,301 +154,301 @@
     <unit id="nameRequired">
       <segment state="translated">
         <source>A name is required.</source>
-        <target>이름이 필요합니다.</target>
+        <target>이름을 입력해야 합니다.</target>
       </segment>
     </unit>
     <unit id="urlRequired">
       <segment state="translated">
         <source>An url which begins with "https://" or "http://" is required.</source>
-        <target>"https://"또는 "http://"가 필요합니다.</target>
+        <target>"https://" 또는 "http://"로 시작하는 URL을 입력해야 합니다.</target>
       </segment>
     </unit>
     <unit id="accessTokenRequired">
       <segment state="translated">
         <source>An access-token is required.</source>
-        <target>액세스 토큰이 필요합니다.</target>
+        <target>액세스 토큰을 입력해야 합니다.</target>
       </segment>
     </unit>
     <unit id="serverAvailable">
       <segment state="translated">
         <source>Available</source>
-        <target>지원하다</target>
+        <target>사용 가능</target>
       </segment>
     </unit>
     <unit id="serverAccessFailed">
       <segment state="translated">
         <source>Access-token not accepted or tls-problem</source>
-        <target>액세스 토큰은 허용되지 않거나 tls-problem</target>
+        <target>액세스 토큰이 거부되었거나 TLS 문제 발생</target>
       </segment>
     </unit>
     <unit id="serverNotReachable">
       <segment state="translated">
         <source>Not reachable</source>
-        <target>지원하다</target>
+        <target>연결할 수 없음</target>
       </segment>
     </unit>
     <unit id="serverChecking">
       <segment state="translated">
         <source>Checking</source>
-        <target>Check</target>
+        <target>확인 중</target>
       </segment>
     </unit>
     <unit id="problemInvalidUrl">
       <segment state="translated">
         <source>The url of the server is not a valid http- or https-url</source>
-        <target>서버의 URL은 유효하지 않습니다 http- 또는 https-url</target>
+        <target>서버의 URL이 올바른 http 또는 https URL이 아닙니다</target>
       </segment>
     </unit>
     <unit id="problemAccessTokenNotAccepted">
       <segment state="translated">
         <source>The server did not accept the access-token</source>
-        <target>서버는 액세스 토큰을받지 않았습니다</target>
+        <target>서버가 액세스 토큰을 거부했습니다</target>
       </segment>
     </unit>
     <unit id="problemUnexpectedStatus">
       <segment state="translated">
         <source>The server answered with an unexpected status</source>
-        <target>서버는 예상치 못한 상태에 응답</target>
+        <target>서버가 예상치 못한 상태로 응답했습니다</target>
       </segment>
     </unit>
     <unit id="problemTls">
       <segment state="translated">
         <source>The tls-connection could not be established</source>
-        <target>Tls 연결은 설치될 수 없습니다</target>
+        <target>TLS 연결을 설정할 수 없습니다</target>
       </segment>
     </unit>
     <unit id="problemTimeout">
       <segment state="translated">
         <source>The server did not answer in time</source>
-        <target>서버는 시간에 응답하지 않았다</target>
+        <target>서버가 제시간에 응답하지 않았습니다</target>
       </segment>
     </unit>
     <unit id="problemNotReachable">
       <segment state="translated">
         <source>The server is not reachable</source>
-        <target>서버는 접근할 수 없습니다</target>
+        <target>서버에 연결할 수 없습니다</target>
       </segment>
     </unit>
     <unit id="problemRequestFailed">
       <segment state="translated">
         <source>The request failed</source>
-        <target>요청이 실패</target>
+        <target>요청에 실패했습니다</target>
       </segment>
     </unit>
     <unit id="cultureNameAf">
       <segment state="translated">
         <source>Afrikaans</source>
-        <target>한국어</target>
+        <target>아프리칸스어</target>
       </segment>
     </unit>
     <unit id="cultureNameAm">
       <segment state="translated">
         <source>Amharic</source>
-        <target>아모레닉</target>
+        <target>암하라어</target>
       </segment>
     </unit>
     <unit id="cultureNameAr">
       <segment state="translated">
         <source>Arabic</source>
-        <target>주요 특징</target>
+        <target>아랍어</target>
       </segment>
     </unit>
     <unit id="cultureNameArDz">
       <segment state="translated">
         <source>Arabic (Algeria)</source>
-        <target>아랍어 (Algeria)</target>
+        <target>아랍어 (알제리)</target>
       </segment>
     </unit>
     <unit id="cultureNameArEg">
       <segment state="translated">
         <source>Arabic (Egypt)</source>
-        <target>아랍 (Egypt)</target>
+        <target>아랍어 (이집트)</target>
       </segment>
     </unit>
     <unit id="cultureNameArIq">
       <segment state="translated">
         <source>Arabic (Iraq)</source>
-        <target>아랍어 (Iraq)</target>
+        <target>아랍어 (이라크)</target>
       </segment>
     </unit>
     <unit id="cultureNameArLy">
       <segment state="translated">
         <source>Arabic (Libya)</source>
-        <target>아랍어 (Libya)</target>
+        <target>아랍어 (리비아)</target>
       </segment>
     </unit>
     <unit id="cultureNameArMa">
       <segment state="translated">
         <source>Arabic (Morocco)</source>
-        <target>아랍어 (Morocco)</target>
+        <target>아랍어 (모로코)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSd">
       <segment state="translated">
         <source>Arabic (Sudan)</source>
-        <target>아랍어 (Sudan)</target>
+        <target>아랍어 (수단)</target>
       </segment>
     </unit>
     <unit id="cultureNameArSy">
       <segment state="translated">
         <source>Arabic (Syria)</source>
-        <target>아랍 (Syria)</target>
+        <target>아랍어 (시리아)</target>
       </segment>
     </unit>
     <unit id="cultureNameArTn">
       <segment state="translated">
         <source>Arabic (Tunisia)</source>
-        <target>아랍어 (Tunisia)</target>
+        <target>아랍어 (튀니지)</target>
       </segment>
     </unit>
     <unit id="cultureNameArYe">
       <segment state="translated">
         <source>Arabic (Yemen)</source>
-        <target>아랍어 (Yemen)</target>
+        <target>아랍어 (예멘)</target>
       </segment>
     </unit>
     <unit id="cultureNameAy">
       <segment state="translated">
         <source>Aymara</source>
-        <target>인기 카테고리</target>
+        <target>아이마라어</target>
       </segment>
     </unit>
     <unit id="cultureNameAz">
       <segment state="translated">
         <source>Azerbaijani</source>
-        <target>한국어</target>
+        <target>아제르바이잔어</target>
       </segment>
     </unit>
     <unit id="cultureNameBe">
       <segment state="translated">
         <source>Belarusian</source>
-        <target>벨라루스</target>
+        <target>벨라루스어</target>
       </segment>
     </unit>
     <unit id="cultureNameBg">
       <segment state="translated">
         <source>Bulgarian</source>
-        <target>한국어</target>
+        <target>불가리아어</target>
       </segment>
     </unit>
     <unit id="cultureNameBi">
       <segment state="translated">
         <source>Bislama</source>
-        <target>스낵 바</target>
+        <target>비슬라마어</target>
       </segment>
     </unit>
     <unit id="cultureNameBn">
       <segment state="translated">
         <source>Bengali</source>
-        <target>채용정보</target>
+        <target>벵골어</target>
       </segment>
     </unit>
     <unit id="cultureNameBs">
       <segment state="translated">
         <source>Bosnian</source>
-        <target>뚱 베어</target>
+        <target>보스니아어</target>
       </segment>
     </unit>
     <unit id="cultureNameCa">
       <segment state="translated">
         <source>Catalan</source>
-        <target>카테고리</target>
+        <target>카탈루냐어</target>
       </segment>
     </unit>
     <unit id="cultureNameCs">
       <segment state="translated">
         <source>Czech</source>
-        <target>뚱 베어</target>
+        <target>체코어</target>
       </segment>
     </unit>
     <unit id="cultureNameDa">
       <segment state="translated">
         <source>Danish</source>
-        <target>담당자: Ms</target>
+        <target>덴마크어</target>
       </segment>
     </unit>
     <unit id="cultureNameDe">
       <segment state="translated">
         <source>German</source>
-        <target>한국어</target>
+        <target>독일어</target>
       </segment>
     </unit>
     <unit id="cultureNameDeAt">
       <segment state="translated">
         <source>German (Austria)</source>
-        <target>독일 (Austria)</target>
+        <target>독일어 (오스트리아)</target>
       </segment>
     </unit>
     <unit id="cultureNameDeCh">
       <segment state="translated">
         <source>German (Switzerland)</source>
-        <target>독일 (스위스)</target>
+        <target>독일어 (스위스)</target>
       </segment>
     </unit>
     <unit id="cultureNameDv">
       <segment state="translated">
         <source>Maldivian</source>
-        <target>Maldivian의</target>
+        <target>디베히어</target>
       </segment>
     </unit>
     <unit id="cultureNameDz">
       <segment state="translated">
         <source>Dzongkha</source>
-        <target>주 메뉴</target>
+        <target>종카어</target>
       </segment>
     </unit>
     <unit id="cultureNameEl">
       <segment state="translated">
         <source>Greek</source>
-        <target>담당자: Ms</target>
+        <target>그리스어</target>
       </segment>
     </unit>
     <unit id="cultureNameEn">
       <segment state="translated">
         <source>English</source>
-        <target>한국어</target>
+        <target>영어</target>
       </segment>
     </unit>
     <unit id="cultureNameEnCa">
       <segment state="translated">
         <source>English (Canada)</source>
-        <target>한국어 (Korean)</target>
+        <target>영어 (캐나다)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnGb">
       <segment state="translated">
         <source>English (United Kingdom)</source>
-        <target>한국어 (대한민국)</target>
+        <target>영어 (영국)</target>
       </segment>
     </unit>
     <unit id="cultureNameEnIn">
       <segment state="translated">
         <source>English (India)</source>
-        <target>한국어 (Korean)</target>
+        <target>영어 (인도)</target>
       </segment>
     </unit>
     <unit id="cultureNameEs">
       <segment state="translated">
         <source>Spanish</source>
-        <target>담당자: Ms</target>
+        <target>스페인어</target>
       </segment>
     </unit>
     <unit id="cultureNameEsAr">
       <segment state="translated">
         <source>Spanish (Argentina)</source>
-        <target>스페인어 (Argentina)</target>
+        <target>스페인어 (아르헨티나)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsBo">
       <segment state="translated">
         <source>Spanish (Bolivia)</source>
-        <target>스페인어 (Bolivia)</target>
+        <target>스페인어 (볼리비아)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCl">
       <segment state="translated">
         <source>Spanish (Chile)</source>
-        <target>스페인어 (Chile)</target>
+        <target>스페인어 (칠레)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCo">
@@ -460,37 +460,37 @@
     <unit id="cultureNameEsCr">
       <segment state="translated">
         <source>Spanish (Costa Rica)</source>
-        <target>스페인어 (Costa Rica)</target>
+        <target>스페인어 (코스타리카)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsCu">
       <segment state="translated">
         <source>Spanish (Cuba)</source>
-        <target>스페인어 (Cuba)</target>
+        <target>스페인어 (쿠바)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsDo">
       <segment state="translated">
         <source>Spanish (Dominican Republic)</source>
-        <target>스페인어 (Dominican Republic)</target>
+        <target>스페인어 (도미니카 공화국)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsEc">
       <segment state="translated">
         <source>Spanish (Ecuador)</source>
-        <target>스페인어 (Ecuador)</target>
+        <target>스페인어 (에콰도르)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsGt">
       <segment state="translated">
         <source>Spanish (Guatemala)</source>
-        <target>스페인어 (Guatemala)</target>
+        <target>스페인어 (과테말라)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsHn">
       <segment state="translated">
         <source>Spanish (Honduras)</source>
-        <target>스페인어 (Honduras)</target>
+        <target>스페인어 (온두라스)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsMx">
@@ -502,85 +502,85 @@
     <unit id="cultureNameEsNi">
       <segment state="translated">
         <source>Spanish (Nicaragua)</source>
-        <target>스페인어 (Nicaragua)</target>
+        <target>스페인어 (니카라과)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPa">
       <segment state="translated">
         <source>Spanish (Panama)</source>
-        <target>스페인어 (Panama)</target>
+        <target>스페인어 (파나마)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPe">
       <segment state="translated">
         <source>Spanish (Peru)</source>
-        <target>스페인어 (Peru)</target>
+        <target>스페인어 (페루)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsPy">
       <segment state="translated">
         <source>Spanish (Paraguay)</source>
-        <target>스페인어 (Paraguay)</target>
+        <target>스페인어 (파라과이)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsSv">
       <segment state="translated">
         <source>Spanish (El Salvador)</source>
-        <target>스페인어 (El Salvador)</target>
+        <target>스페인어 (엘살바도르)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsUy">
       <segment state="translated">
         <source>Spanish (Uruguay)</source>
-        <target>스페인어 (Uruguay)</target>
+        <target>스페인어 (우루과이)</target>
       </segment>
     </unit>
     <unit id="cultureNameEsVe">
       <segment state="translated">
         <source>Spanish (Venezuela)</source>
-        <target>스페인어 (Venezuela)</target>
+        <target>스페인어 (베네수엘라)</target>
       </segment>
     </unit>
     <unit id="cultureNameEt">
       <segment state="translated">
         <source>Estonian</source>
-        <target>에스토니아</target>
+        <target>에스토니아어</target>
       </segment>
     </unit>
     <unit id="cultureNameFa">
       <segment state="translated">
         <source>Persian (Farsi)</source>
-        <target>페르시아 인 (Farsi)</target>
+        <target>페르시아어(파르시)</target>
       </segment>
     </unit>
     <unit id="cultureNameFaAf">
       <segment state="translated">
         <source>Persian (Farsi) (Afghanistan)</source>
-        <target>페르시아 인 (Farsi) (Afghanistan)</target>
+        <target>페르시아어(파르시) (아프가니스탄)</target>
       </segment>
     </unit>
     <unit id="cultureNameFi">
       <segment state="translated">
         <source>Finnish</source>
-        <target>한국어</target>
+        <target>핀란드어</target>
       </segment>
     </unit>
     <unit id="cultureNameFil">
       <segment state="translated">
         <source>Filipino</source>
-        <target>뚱 베어</target>
+        <target>필리핀어</target>
       </segment>
     </unit>
     <unit id="cultureNameFj">
       <segment state="translated">
         <source>Fijian</source>
-        <target>짐바란</target>
+        <target>피지어</target>
       </segment>
     </unit>
     <unit id="cultureNameFr">
       <segment state="translated">
         <source>French</source>
-        <target>담당자: Mr. Li</target>
+        <target>프랑스어</target>
       </segment>
     </unit>
     <unit id="cultureNameFrCa">
@@ -592,133 +592,133 @@
     <unit id="cultureNameGa">
       <segment state="translated">
         <source>Irish</source>
-        <target>담당자: Ms</target>
+        <target>아일랜드어</target>
       </segment>
     </unit>
     <unit id="cultureNameGn">
       <segment state="translated">
         <source>Guaraní</source>
-        <target>언어: 한국어</target>
+        <target>과라니어</target>
       </segment>
     </unit>
     <unit id="cultureNameGu">
       <segment state="translated">
         <source>Gujarati</source>
-        <target>사이트맵</target>
+        <target>구자라트어</target>
       </segment>
     </unit>
     <unit id="cultureNameHa">
       <segment state="translated">
         <source>Hausa</source>
-        <target>하우사</target>
+        <target>하우사어</target>
       </segment>
     </unit>
     <unit id="cultureNameHe">
       <segment state="translated">
         <source>Hebrew</source>
-        <target>한국어</target>
+        <target>히브리어</target>
       </segment>
     </unit>
     <unit id="cultureNameHi">
       <segment state="translated">
         <source>Hindi</source>
-        <target>한국어</target>
+        <target>힌디어</target>
       </segment>
     </unit>
     <unit id="cultureNameHo">
       <segment state="translated">
         <source>Hiri Motu</source>
-        <target>채용 정보</target>
+        <target>히리모투어</target>
       </segment>
     </unit>
     <unit id="cultureNameHr">
       <segment state="translated">
         <source>Croatian</source>
-        <target>사이트 맵</target>
+        <target>크로아티아어</target>
       </segment>
     </unit>
     <unit id="cultureNameHt">
       <segment state="translated">
         <source>Haitian Creole</source>
-        <target>아이안 크레울</target>
+        <target>아이티 크리올어</target>
       </segment>
     </unit>
     <unit id="cultureNameHu">
       <segment state="translated">
         <source>Hungarian</source>
-        <target>뚱 베어</target>
+        <target>헝가리어</target>
       </segment>
     </unit>
     <unit id="cultureNameHy">
       <segment state="translated">
         <source>Armenian</source>
-        <target>아르메니아</target>
+        <target>아르메니아어</target>
       </segment>
     </unit>
     <unit id="cultureNameHz">
       <segment state="translated">
         <source>Herero</source>
-        <target>현재 위치</target>
+        <target>헤레로어</target>
       </segment>
     </unit>
     <unit id="cultureNameId">
       <segment state="translated">
         <source>Indonesian</source>
-        <target>담당자: Ms</target>
+        <target>인도네시아어</target>
       </segment>
     </unit>
     <unit id="cultureNameIs">
       <segment state="translated">
         <source>Icelandic</source>
-        <target>아이슬란드</target>
+        <target>아이슬란드어</target>
       </segment>
     </unit>
     <unit id="cultureNameIt">
       <segment state="translated">
         <source>Italian</source>
-        <target>담당자: Mr. Li</target>
+        <target>이탈리아어</target>
       </segment>
     </unit>
     <unit id="cultureNameJa">
       <segment state="translated">
         <source>Japanese</source>
-        <target>한국어</target>
+        <target>일본어</target>
       </segment>
     </unit>
     <unit id="cultureNameJv">
       <segment state="translated">
         <source>Javanese</source>
-        <target>다운로드</target>
+        <target>자바어</target>
       </segment>
     </unit>
     <unit id="cultureNameKa">
       <segment state="translated">
         <source>Georgian</source>
-        <target>조지아</target>
+        <target>조지아어</target>
       </segment>
     </unit>
     <unit id="cultureNameKg">
       <segment state="translated">
         <source>Kikongo</source>
-        <target>스낵 바</target>
+        <target>키콩고어</target>
       </segment>
     </unit>
     <unit id="cultureNameKk">
       <segment state="translated">
         <source>Kazakh</source>
-        <target>스낵 바</target>
+        <target>카자흐어</target>
       </segment>
     </unit>
     <unit id="cultureNameKm">
       <segment state="translated">
         <source>Khmer</source>
-        <target>한국어</target>
+        <target>크메르어</target>
       </segment>
     </unit>
     <unit id="cultureNameKn">
       <segment state="translated">
         <source>Kannada</source>
-        <target>스낵 바</target>
+        <target>칸나다어</target>
       </segment>
     </unit>
     <unit id="cultureNameKo">
@@ -730,187 +730,187 @@
     <unit id="cultureNameKu">
       <segment state="translated">
         <source>Kurdish</source>
-        <target>언어 선택</target>
+        <target>쿠르드어</target>
       </segment>
     </unit>
     <unit id="cultureNameKy">
       <segment state="translated">
         <source>Kyrgyz</source>
-        <target>키르기스</target>
+        <target>키르기스어</target>
       </segment>
     </unit>
     <unit id="cultureNameLa">
       <segment state="translated">
         <source>Latin</source>
-        <target>뚱 베어</target>
+        <target>라틴어</target>
       </segment>
     </unit>
     <unit id="cultureNameLb">
       <segment state="translated">
         <source>Luxembourgish</source>
-        <target>룩셈부르크</target>
+        <target>룩셈부르크어</target>
       </segment>
     </unit>
     <unit id="cultureNameLn">
       <segment state="translated">
         <source>Lingala</source>
-        <target>언어 선택</target>
+        <target>링갈라어</target>
       </segment>
     </unit>
     <unit id="cultureNameLo">
       <segment state="translated">
         <source>Lao</source>
-        <target>라오</target>
+        <target>라오어</target>
       </segment>
     </unit>
     <unit id="cultureNameLt">
       <segment state="translated">
         <source>Lithuanian</source>
-        <target>한국어</target>
+        <target>리투아니아어</target>
       </segment>
     </unit>
     <unit id="cultureNameLv">
       <segment state="translated">
         <source>Latvian</source>
-        <target>라트비아</target>
+        <target>라트비아어</target>
       </segment>
     </unit>
     <unit id="cultureNameMg">
       <segment state="translated">
         <source>Malagasy</source>
-        <target>스낵 바</target>
+        <target>말라가시어</target>
       </segment>
     </unit>
     <unit id="cultureNameMh">
       <segment state="translated">
         <source>Marshallese</source>
-        <target>팟캐스트</target>
+        <target>마셜어</target>
       </segment>
     </unit>
     <unit id="cultureNameMi">
       <segment state="translated">
         <source>Māori</source>
-        <target>마하리</target>
+        <target>마오리어</target>
       </segment>
     </unit>
     <unit id="cultureNameMk">
       <segment state="translated">
         <source>Macedonian</source>
-        <target>콜롬비아</target>
+        <target>마케도니아어</target>
       </segment>
     </unit>
     <unit id="cultureNameMn">
       <segment state="translated">
         <source>Mongolian</source>
-        <target>아프리카</target>
+        <target>몽골어</target>
       </segment>
     </unit>
     <unit id="cultureNameMr">
       <segment state="translated">
         <source>Marathi</source>
-        <target>마라톤</target>
+        <target>마라티어</target>
       </segment>
     </unit>
     <unit id="cultureNameMs">
       <segment state="translated">
         <source>Malay</source>
-        <target>담당자: Ms</target>
+        <target>말레이어</target>
       </segment>
     </unit>
     <unit id="cultureNameMt">
       <segment state="translated">
         <source>Maltese</source>
-        <target>팟캐스트</target>
+        <target>몰타어</target>
       </segment>
     </unit>
     <unit id="cultureNameMy">
       <segment state="translated">
         <source>Burmese</source>
-        <target>Burmese, 영국</target>
+        <target>미얀마어</target>
       </segment>
     </unit>
     <unit id="cultureNameNa">
       <segment state="translated">
         <source>Nauru</source>
-        <target>나루</target>
+        <target>나우루어</target>
       </segment>
     </unit>
     <unit id="cultureNameNb">
       <segment state="translated">
         <source>Norwegian Bokmål</source>
-        <target>노르웨이 Bokmål</target>
+        <target>노르웨이어(보크몰)</target>
       </segment>
     </unit>
     <unit id="cultureNameNd">
       <segment state="translated">
         <source>Northern Ndebele</source>
-        <target>북부 Ndebele</target>
+        <target>북부 은데벨레어</target>
       </segment>
     </unit>
     <unit id="cultureNameNe">
       <segment state="translated">
         <source>Nepali</source>
-        <target>네팔</target>
+        <target>네팔어</target>
       </segment>
     </unit>
     <unit id="cultureNameNg">
       <segment state="translated">
         <source>Ndonga</source>
-        <target>채용정보</target>
+        <target>은동가어</target>
       </segment>
     </unit>
     <unit id="cultureNameNl">
       <segment state="translated">
         <source>Dutch</source>
-        <target>담당자: Ms</target>
+        <target>네덜란드어</target>
       </segment>
     </unit>
     <unit id="cultureNameNn">
       <segment state="translated">
         <source>Norwegian Nynorsk</source>
-        <target>노르웨이 Nynorsk</target>
+        <target>노르웨이어(뉘노르스크)</target>
       </segment>
     </unit>
     <unit id="cultureNameNr">
       <segment state="translated">
         <source>Southern Ndebele</source>
-        <target>남부 Ndebele</target>
+        <target>남부 은데벨레어</target>
       </segment>
     </unit>
     <unit id="cultureNameNy">
       <segment state="translated">
         <source>Chewa</source>
-        <target>뚱 베어</target>
+        <target>체와어</target>
       </segment>
     </unit>
     <unit id="cultureNamePa">
       <segment state="translated">
         <source>Punjabi</source>
-        <target>뚱 베어</target>
+        <target>펀자브어</target>
       </segment>
     </unit>
     <unit id="cultureNamePl">
       <segment state="translated">
         <source>Polish</source>
-        <target>담당자: Ms</target>
+        <target>폴란드어</target>
       </segment>
     </unit>
     <unit id="cultureNamePs">
       <segment state="translated">
         <source>Pashto</source>
-        <target>스낵 바</target>
+        <target>파슈토어</target>
       </segment>
     </unit>
     <unit id="cultureNamePt">
       <segment state="translated">
         <source>Portuguese</source>
-        <target>한국어</target>
+        <target>포르투갈어</target>
       </segment>
     </unit>
     <unit id="cultureNamePtAo">
       <segment state="translated">
         <source>Portuguese (Angola)</source>
-        <target>포르투갈 (Angola)</target>
+        <target>포르투갈어 (앙골라)</target>
       </segment>
     </unit>
     <unit id="cultureNamePtBr">
@@ -922,127 +922,127 @@
     <unit id="cultureNamePtMz">
       <segment state="translated">
         <source>Portuguese (Mozambique)</source>
-        <target>포르투갈 (Mozambique)</target>
+        <target>포르투갈어 (모잠비크)</target>
       </segment>
     </unit>
     <unit id="cultureNameQu">
       <segment state="translated">
         <source>Quechua</source>
-        <target>스낵 바</target>
+        <target>케추아어</target>
       </segment>
     </unit>
     <unit id="cultureNameRm">
       <segment state="translated">
         <source>Romansh</source>
-        <target>한국어</target>
+        <target>로만슈어</target>
       </segment>
     </unit>
     <unit id="cultureNameRn">
       <segment state="translated">
         <source>Kirundi</source>
-        <target>키룬디</target>
+        <target>룬디어</target>
       </segment>
     </unit>
     <unit id="cultureNameRo">
       <segment state="translated">
         <source>Romanian</source>
-        <target>한국어</target>
+        <target>루마니아어</target>
       </segment>
     </unit>
     <unit id="cultureNameRu">
       <segment state="translated">
         <source>Russian</source>
-        <target>담당자: Ms</target>
+        <target>러시아어</target>
       </segment>
     </unit>
     <unit id="cultureNameRw">
       <segment state="translated">
         <source>Kinyarwanda</source>
-        <target>Kinyarwanda, 인도</target>
+        <target>키냐르완다어</target>
       </segment>
     </unit>
     <unit id="cultureNameSg">
       <segment state="translated">
         <source>Sango</source>
-        <target>스낵 바</target>
+        <target>상고어</target>
       </segment>
     </unit>
     <unit id="cultureNameSi">
       <segment state="translated">
         <source>Sinhala</source>
-        <target>사이트맵</target>
+        <target>싱할라어</target>
       </segment>
     </unit>
     <unit id="cultureNameSk">
       <segment state="translated">
         <source>Slovak</source>
-        <target>슬로바키아</target>
+        <target>슬로바키아어</target>
       </segment>
     </unit>
     <unit id="cultureNameSl">
       <segment state="translated">
         <source>Slovene</source>
-        <target>한국어</target>
+        <target>슬로베니아어</target>
       </segment>
     </unit>
     <unit id="cultureNameSm">
       <segment state="translated">
         <source>Samoan</source>
-        <target>카테고리</target>
+        <target>사모아어</target>
       </segment>
     </unit>
     <unit id="cultureNameSn">
       <segment state="translated">
         <source>Shona</source>
-        <target>쇼나</target>
+        <target>쇼나어</target>
       </segment>
     </unit>
     <unit id="cultureNameSo">
       <segment state="translated">
         <source>Somali</source>
-        <target>스낵 바</target>
+        <target>소말리어</target>
       </segment>
     </unit>
     <unit id="cultureNameSq">
       <segment state="translated">
         <source>Albanian</source>
-        <target>알바니아</target>
+        <target>알바니아어</target>
       </segment>
     </unit>
     <unit id="cultureNameSr">
       <segment state="translated">
         <source>Serbian</source>
-        <target>담당자: Mr. Li</target>
+        <target>세르비아어</target>
       </segment>
     </unit>
     <unit id="cultureNameSs">
       <segment state="translated">
         <source>Swazi</source>
-        <target>스낵 바</target>
+        <target>스와티어</target>
       </segment>
     </unit>
     <unit id="cultureNameSt">
       <segment state="translated">
         <source>Sotho</source>
-        <target>소토</target>
+        <target>소토어</target>
       </segment>
     </unit>
     <unit id="cultureNameSu">
       <segment state="translated">
         <source>Sundanese</source>
-        <target>주 메뉴</target>
+        <target>순다어</target>
       </segment>
     </unit>
     <unit id="cultureNameSv">
       <segment state="translated">
         <source>Swedish</source>
-        <target>한국어</target>
+        <target>스웨덴어</target>
       </segment>
     </unit>
     <unit id="cultureNameSw">
       <segment state="translated">
         <source>Swahili</source>
-        <target>스낵 바</target>
+        <target>스와힐리어</target>
       </segment>
     </unit>
     <unit id="cultureNameTa">
@@ -1054,109 +1054,187 @@
     <unit id="cultureNameTe">
       <segment state="translated">
         <source>Telugu</source>
-        <target>주 메뉴</target>
+        <target>텔루구어</target>
       </segment>
     </unit>
     <unit id="cultureNameTg">
       <segment state="translated">
         <source>Tajik</source>
-        <target>타지크</target>
+        <target>타지크어</target>
       </segment>
     </unit>
     <unit id="cultureNameTh">
       <segment state="translated">
         <source>Thai</source>
-        <target>뚱 베어</target>
+        <target>태국어</target>
       </segment>
     </unit>
     <unit id="cultureNameTi">
       <segment state="translated">
         <source>Tigrinya</source>
-        <target>카테고리</target>
+        <target>티그리냐어</target>
       </segment>
     </unit>
     <unit id="cultureNameTk">
       <segment state="translated">
         <source>Turkmen</source>
-        <target>체류 시간</target>
+        <target>투르크멘어</target>
       </segment>
     </unit>
     <unit id="cultureNameTn">
       <segment state="translated">
         <source>Tswana</source>
-        <target>스낵 바</target>
+        <target>츠와나어</target>
       </segment>
     </unit>
     <unit id="cultureNameTo">
       <segment state="translated">
         <source>Tongan</source>
-        <target>체류 시간</target>
+        <target>통가어</target>
       </segment>
     </unit>
     <unit id="cultureNameTr">
       <segment state="translated">
         <source>Turkish</source>
-        <target>뚱 베어</target>
+        <target>튀르키예어</target>
       </segment>
     </unit>
     <unit id="cultureNameTs">
       <segment state="translated">
         <source>Tsonga</source>
-        <target>슨가</target>
+        <target>총가어</target>
       </segment>
     </unit>
     <unit id="cultureNameUk">
       <segment state="translated">
         <source>Ukrainian</source>
-        <target>—— 크리스</target>
+        <target>우크라이나어</target>
       </segment>
     </unit>
     <unit id="cultureNameUr">
       <segment state="translated">
         <source>Urdu</source>
-        <target>채용 정보</target>
+        <target>우르두어</target>
       </segment>
     </unit>
     <unit id="cultureNameUz">
       <segment state="translated">
         <source>Uzbek</source>
-        <target>우즈베크</target>
+        <target>우즈베크어</target>
       </segment>
     </unit>
     <unit id="cultureNameVe">
       <segment state="translated">
         <source>Venda</source>
-        <target>채용 정보</target>
+        <target>벤다어</target>
       </segment>
     </unit>
     <unit id="cultureNameVi">
       <segment state="translated">
         <source>Vietnamese</source>
-        <target>담당자: Mr. Chen</target>
+        <target>베트남어</target>
       </segment>
     </unit>
     <unit id="cultureNameXh">
       <segment state="translated">
         <source>Xhosa</source>
-        <target>사이트맵</target>
+        <target>코사어</target>
       </segment>
     </unit>
     <unit id="cultureNameZh">
       <segment state="translated">
         <source>Chinese</source>
-        <target>한국어</target>
+        <target>중국어</target>
       </segment>
     </unit>
     <unit id="cultureNameZhSg">
       <segment state="translated">
         <source>Chinese (Singapore)</source>
-        <target>중국 (싱가포르)</target>
+        <target>중국어 (싱가포르)</target>
       </segment>
     </unit>
     <unit id="cultureNameZu">
       <segment state="translated">
         <source>Zulu</source>
-        <target>사이트맵</target>
+        <target>줄루어</target>
+      </segment>
+    </unit>
+    <unit id="serverAddress">
+      <segment state="translated">
+        <source>Address</source>
+        <target>주소</target>
+      </segment>
+    </unit>
+    <unit id="actionListCameras">
+      <segment state="translated">
+        <source>List cameras</source>
+        <target>카메라 목록</target>
+      </segment>
+    </unit>
+    <unit id="cameraListTitle">
+      <segment state="translated">
+        <source>Cameras</source>
+        <target>카메라</target>
+      </segment>
+    </unit>
+    <unit id="noCameras">
+      <segment state="translated">
+        <source>This server has no cameras.</source>
+        <target>이 서버에는 카메라가 없습니다.</target>
+      </segment>
+    </unit>
+    <unit id="cameraListLoadingFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The cameras could not be loaded</source>
+        <target>The cameras could not be loaded</target>
+      </segment>
+    </unit>
+    <unit id="tryAgain">
+      <segment state="translated">
+        <source>Try again</source>
+        <target>다시 시도</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateIdle">
+      <segment state="translated">
+        <source>Idle</source>
+        <target>대기 중</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateRecording">
+      <segment state="translated">
+        <source>Recording</source>
+        <target>녹화 중</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnavailable">
+      <segment state="translated">
+        <source>Unavailable</source>
+        <target>사용 불가</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateUnknown">
+      <segment state="translated">
+        <source>Unknown</source>
+        <target>알 수 없음</target>
+      </segment>
+    </unit>
+    <unit id="cameraStateLabel">
+      <segment state="initial" subState="sc:fallback">
+        <source>State</source>
+        <target>State</target>
+      </segment>
+    </unit>
+    <unit id="previewNotAvailable">
+      <segment state="translated">
+        <source>No preview</source>
+        <target>미리보기 없음</target>
+      </segment>
+    </unit>
+    <unit id="liveStreamPlaybackFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The live stream could not be played</source>
+        <target>The live stream could not be played</target>
       </segment>
     </unit>
   </file>
