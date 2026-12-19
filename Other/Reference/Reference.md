@@ -16,6 +16,7 @@ The ids `feat-1` to `feat-26` were used by ConSurv, from which this product was 
 | feat-33 | available | Showing the complete error of a failed server-check, selectable and copyable.                                                                                                                                                                                      |
 | feat-34 | available | Showing the version of the app and the start of the id of the commit it is built from in the hamburger-menu.                                                                                                                                                       |
 | feat-35 | available | Selectable language (follow the system or one of the available languages), stored on the device.                                                                                                                                                                   |
+| feat-36 | available | Moving and zooming a camera via ONVIF with buttons below its live stream, shown only for cameras which support PTZ via ONVIF.                                                                                                                                      |
 
 ## Findings
 

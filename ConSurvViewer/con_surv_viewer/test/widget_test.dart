@@ -1,4 +1,5 @@
 import 'package:con_surv_viewer/app_state.dart';
+import 'package:con_surv_viewer/cameras/onvif_command.dart';
 import 'package:con_surv_viewer/codeunit_commit_id.dart';
 import 'package:con_surv_viewer/codeunit_version.dart';
 import 'package:con_surv_viewer/l10n/generated/app_localizations.dart';
@@ -203,6 +204,40 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Live stream: https://surveillance.example.com/stream/c2.m3u8'), findsOneWidget);
+    expect(find.byTooltip('Move up'), findsNothing);
+  });
+
+  Future<void> openLiveStreamOfFrontDoor(WidgetTester tester, FakeCameraApi api) async {
+    final AppState state = await createTestAppState(servers: exampleServers, statuses: exampleStatuses, cameraApi: api);
+    await tester.pumpWidget(ConSurvViewer(state: state));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Home'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('List cameras'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Front door'));
+    await tester.pumpAndSettle();
+  }
+
+  testWidgets('a camera which supports ONVIF shows buttons which run the commands', (WidgetTester tester) async {
+    final FakeCameraApi api = FakeCameraApi();
+    await openLiveStreamOfFrontDoor(tester, api);
+
+    await tester.tap(find.byTooltip('Move left'));
+    await tester.tap(find.byTooltip('Zoom in'));
+    await tester.pumpAndSettle();
+
+    expect(api.runCommands, <OnvifCommand>[OnvifCommand.moveLeft, OnvifCommand.zoomIn]);
+  });
+
+  testWidgets('a command which the server does not accept is reported', (WidgetTester tester) async {
+    final FakeCameraApi api = FakeCameraApi()..commandError = 'Unexpected status 500';
+    await openLiveStreamOfFrontDoor(tester, api);
+
+    await tester.tap(find.byTooltip('Move up'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('The command could not be sent to the camera: Unexpected status 500'), findsOneWidget);
   });
 
   testWidgets('the camera-list shows why the cameras could not be loaded and loads them again on request', (WidgetTester tester) async {

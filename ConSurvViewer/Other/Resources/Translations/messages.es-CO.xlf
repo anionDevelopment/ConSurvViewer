@@ -1237,5 +1237,47 @@
         <target>The live stream could not be played</target>
       </segment>
     </unit>
+    <unit id="cameraMoveUp">
+      <segment state="initial" subState="sc:fallback">
+        <source>Move up</source>
+        <target>Move up</target>
+      </segment>
+    </unit>
+    <unit id="cameraMoveDown">
+      <segment state="initial" subState="sc:fallback">
+        <source>Move down</source>
+        <target>Move down</target>
+      </segment>
+    </unit>
+    <unit id="cameraMoveLeft">
+      <segment state="initial" subState="sc:fallback">
+        <source>Move left</source>
+        <target>Move left</target>
+      </segment>
+    </unit>
+    <unit id="cameraMoveRight">
+      <segment state="initial" subState="sc:fallback">
+        <source>Move right</source>
+        <target>Move right</target>
+      </segment>
+    </unit>
+    <unit id="cameraZoomIn">
+      <segment state="initial" subState="sc:fallback">
+        <source>Zoom in</source>
+        <target>Zoom in</target>
+      </segment>
+    </unit>
+    <unit id="cameraZoomOut">
+      <segment state="initial" subState="sc:fallback">
+        <source>Zoom out</source>
+        <target>Zoom out</target>
+      </segment>
+    </unit>
+    <unit id="cameraCommandFailed">
+      <segment state="initial" subState="sc:fallback">
+        <source>The command could not be sent to the camera</source>
+        <target>The command could not be sent to the camera</target>
+      </segment>
+    </unit>
   </file>
 </xliff>

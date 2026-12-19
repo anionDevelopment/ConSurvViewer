@@ -6,6 +6,7 @@ import 'dart:typed_data';
 import '../servers/con_surv_api.dart';
 import '../servers/con_surv_server.dart';
 import 'camera.dart';
+import 'onvif_command.dart';
 
 /// Where and how a live stream can be played.
 class LiveStreamSource {
@@ -73,6 +74,10 @@ abstract interface class CameraApi {
 
   /// Where the live stream of a camera is played from.
   LiveStreamSource liveStreamOf(String cameraId);
+
+  /// Runs an ONVIF-command (for example moving or zooming) on a camera. Throws a [ConSurvApiException] if the server
+  /// does not accept it.
+  Future<void> runOnvifCommand(String cameraId, OnvifCommand command);
 }
 
 /// Creates the [CameraApi] of a server.
@@ -106,6 +111,11 @@ class ConSurvCameraApi implements CameraApi {
     );
   }
 
+  @override
+  Future<void> runOnvifCommand(String cameraId, OnvifCommand command) async {
+    await _send('POST', 'CameraController/RunONVIFCommand/${Uri.encodeComponent(cameraId)}', body: command.toJson());
+  }
+
   Uri _uriOf(String relativePath) {
     final Uri? uri = conSurvApiUri(server, relativePath);
     if (uri == null) {
@@ -114,20 +124,26 @@ class ConSurvCameraApi implements CameraApi {
     return uri;
   }
 
-  Future<Uint8List> _get(String relativePath) async {
+  Future<Uint8List> _get(String relativePath) => _send('GET', relativePath);
+
+  Future<Uint8List> _send(String method, String relativePath, {Map<String, Object?>? body}) async {
     try {
-      final HttpClientRequest request = await _client.getUrl(_uriOf(relativePath)).timeout(timeout);
+      final HttpClientRequest request = await _client.openUrl(method, _uriOf(relativePath)).timeout(timeout);
       request.headers.set(accessTokenHeaderName, server.accessToken);
+      if (body != null) {
+        request.headers.contentType = ContentType.json;
+        request.write(jsonEncode(body));
+      }
       final HttpClientResponse response = await request.close().timeout(timeout);
       if (response.statusCode != HttpStatus.ok) {
         await response.drain<void>();
         throw ConSurvApiException('Unexpected status ${response.statusCode}');
       }
-      final BytesBuilder body = BytesBuilder(copy: false);
+      final BytesBuilder answer = BytesBuilder(copy: false);
       await for (final List<int> chunk in response.timeout(timeout)) {
-        body.add(chunk);
+        answer.add(chunk);
       }
-      return body.takeBytes();
+      return answer.takeBytes();
     } on TimeoutException {
       throw ConSurvApiException('No answer within ${timeout.inSeconds} s');
     } on IOException catch (exception) {

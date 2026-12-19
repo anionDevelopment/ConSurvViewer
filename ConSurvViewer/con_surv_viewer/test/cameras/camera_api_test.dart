@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:con_surv_viewer/cameras/camera.dart';
 import 'package:con_surv_viewer/cameras/camera_api.dart';
+import 'package:con_surv_viewer/cameras/onvif_command.dart';
 import 'package:con_surv_viewer/servers/con_surv_server.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -12,6 +13,7 @@ void main() {
   late int answeredStatus;
   late String answeredBody;
   late List<HttpRequest> receivedRequests;
+  late List<String> receivedBodies;
 
   setUp(() async {
     // See "server_status_checker_test.dart": the test-binding replaces every HttpClient.
@@ -21,12 +23,14 @@ void main() {
     answeredStatus = HttpStatus.ok;
     answeredBody = '[]';
     receivedRequests = <HttpRequest>[];
+    receivedBodies = <String>[];
     server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
-    server.listen((HttpRequest request) {
+    server.listen((HttpRequest request) async {
       receivedRequests.add(request);
+      receivedBodies.add(await utf8.decoder.bind(request).join());
       request.response.statusCode = answeredStatus;
       request.response.write(answeredBody);
-      request.response.close();
+      await request.response.close();
     });
   });
 
@@ -55,6 +59,30 @@ void main() {
     expect(receivedRequests.single.headers.value('X-AccessToken'), 'consurv_0123456789abcdef');
     expect(cameras.single.name, 'Front door');
     expect(cameras.single.state, CameraState.idle);
+  });
+
+  test('the support of ONVIF is read from the video-information of a camera', () async {
+    answeredBody = jsonEncode(<Object>[
+      <String, Object>{
+        'cameraId': 'c1',
+        'name': 'Front door',
+        'videoInformationDTO': <String, Object>{'supportsPTZViaONVIF': true},
+      },
+      <String, Object>{'cameraId': 'c2', 'name': 'Garden'},
+    ]);
+
+    final List<Camera> cameras = await apiOfTheServer().listCameras();
+
+    expect(cameras.map((Camera camera) => camera.supportsPtzViaOnvif), <bool>[true, false]);
+  });
+
+  test('an ONVIF-command is posted as json with the access-token', () async {
+    await apiOfTheServer().runOnvifCommand('c1', OnvifCommand.zoomOut);
+
+    expect(receivedRequests.single.method, 'POST');
+    expect(receivedRequests.single.uri.path, '/API/v3/CameraController/RunONVIFCommand/c1');
+    expect(receivedRequests.single.headers.value('X-AccessToken'), 'consurv_0123456789abcdef');
+    expect(jsonDecode(receivedBodies.single), <String, String>{'commandType': 'Zoom', 'direction': 'ZoomOut'});
   });
 
   test('the preview is decoded from the base64-string of the answer', () async {

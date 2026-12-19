@@ -5,6 +5,7 @@ import 'package:con_surv_viewer/app_settings.dart';
 import 'package:con_surv_viewer/app_state.dart';
 import 'package:con_surv_viewer/cameras/camera.dart';
 import 'package:con_surv_viewer/cameras/camera_api.dart';
+import 'package:con_surv_viewer/cameras/onvif_command.dart';
 import 'package:con_surv_viewer/servers/con_surv_server.dart';
 import 'package:con_surv_viewer/servers/server_repository.dart';
 import 'package:con_surv_viewer/servers/server_status.dart';
@@ -61,7 +62,7 @@ final Map<String, ServerStatus> exampleStatuses = <String, ServerStatus>{
 
 /// The cameras which [FakeCameraApi] reports: one in every state which the camera-list can show.
 const List<Camera> exampleCameras = <Camera>[
-  Camera(id: 'c1', name: 'Front door', state: CameraState.currentlyRecording),
+  Camera(id: 'c1', name: 'Front door', state: CameraState.currentlyRecording, supportsPtzViaOnvif: true),
   Camera(id: 'c2', name: 'Garden', state: CameraState.idle),
   Camera(id: 'c3', name: 'Garage', state: CameraState.unavailable),
 ];
@@ -97,6 +98,20 @@ class FakeCameraApi implements CameraApi {
   @override
   LiveStreamSource liveStreamOf(String cameraId) {
     return LiveStreamSource(uri: Uri.parse('https://surveillance.example.com/stream/$cameraId.m3u8'), headers: const <String, String>{});
+  }
+
+  /// The commands which were run, in the order of their execution.
+  final List<OnvifCommand> runCommands = <OnvifCommand>[];
+
+  /// If set, running a command fails with this message.
+  String? commandError;
+
+  @override
+  Future<void> runOnvifCommand(String cameraId, OnvifCommand command) async {
+    if (commandError != null) {
+      throw ConSurvApiException(commandError!);
+    }
+    runCommands.add(command);
   }
 }
 
