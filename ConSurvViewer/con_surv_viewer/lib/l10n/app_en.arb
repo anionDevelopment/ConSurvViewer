@@ -823,5 +823,33 @@
   "liveStreamPlaybackFailed": "The live stream could not be played",
   "@liveStreamPlaybackFailed": {
     "description": "Shown on the camera-view if the live stream could not be played. The app shows the technical reason behind it, separated by a colon."
+  },
+  "cameraMoveUp": "Move up",
+  "@cameraMoveUp": {
+    "description": "Tooltip of the button on the camera-view which moves the camera upwards."
+  },
+  "cameraMoveDown": "Move down",
+  "@cameraMoveDown": {
+    "description": "Tooltip of the button on the camera-view which moves the camera downwards."
+  },
+  "cameraMoveLeft": "Move left",
+  "@cameraMoveLeft": {
+    "description": "Tooltip of the button on the camera-view which moves the camera to the left."
+  },
+  "cameraMoveRight": "Move right",
+  "@cameraMoveRight": {
+    "description": "Tooltip of the button on the camera-view which moves the camera to the right."
+  },
+  "cameraZoomIn": "Zoom in",
+  "@cameraZoomIn": {
+    "description": "Tooltip of the button on the camera-view which zooms the camera in."
+  },
+  "cameraZoomOut": "Zoom out",
+  "@cameraZoomOut": {
+    "description": "Tooltip of the button on the camera-view which zooms the camera out."
+  },
+  "cameraCommandFailed": "The command could not be sent to the camera",
+  "@cameraCommandFailed": {
+    "description": "Shown on the camera-view if a movement- or zoom-command was not accepted by the server. The app shows the technical reason behind it, separated by a colon."
   }
 }

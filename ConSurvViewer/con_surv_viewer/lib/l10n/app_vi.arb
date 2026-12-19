@@ -205,5 +205,12 @@
   "cameraStateUnknown": "Không rõ",
   "cameraStateLabel": "State",
   "previewNotAvailable": "Không có bản xem trước",
-  "liveStreamPlaybackFailed": "The live stream could not be played"
+  "liveStreamPlaybackFailed": "The live stream could not be played",
+  "cameraMoveUp": "Move up",
+  "cameraMoveDown": "Move down",
+  "cameraMoveLeft": "Move left",
+  "cameraMoveRight": "Move right",
+  "cameraZoomIn": "Zoom in",
+  "cameraZoomOut": "Zoom out",
+  "cameraCommandFailed": "The command could not be sent to the camera"
 }

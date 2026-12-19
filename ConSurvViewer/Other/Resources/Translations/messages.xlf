@@ -1031,5 +1031,40 @@
         <source>The live stream could not be played</source>
       </segment>
     </unit>
+    <unit id="cameraMoveUp">
+      <segment state="initial">
+        <source>Move up</source>
+      </segment>
+    </unit>
+    <unit id="cameraMoveDown">
+      <segment state="initial">
+        <source>Move down</source>
+      </segment>
+    </unit>
+    <unit id="cameraMoveLeft">
+      <segment state="initial">
+        <source>Move left</source>
+      </segment>
+    </unit>
+    <unit id="cameraMoveRight">
+      <segment state="initial">
+        <source>Move right</source>
+      </segment>
+    </unit>
+    <unit id="cameraZoomIn">
+      <segment state="initial">
+        <source>Zoom in</source>
+      </segment>
+    </unit>
+    <unit id="cameraZoomOut">
+      <segment state="initial">
+        <source>Zoom out</source>
+      </segment>
+    </unit>
+    <unit id="cameraCommandFailed">
+      <segment state="initial">
+        <source>The command could not be sent to the camera</source>
+      </segment>
+    </unit>
   </file>
 </xliff>
